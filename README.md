@@ -35,15 +35,27 @@ python3 planner.py tasks/<video>__<step_id>.input.json -o tasks/<video>__<step_i
 - `task_from_method_e.py`:取 Method E 在这个 step 上的全部 sub-goal(按开始时间排序)。goal 默认用 Method E 的 overall_goal(比官方原文抽象,不含用量 / 时长),`--official-goal` 改用官方原文;官方原文总是留在 `official_step`。给 `--annot` 时顺带标出每个 sub-goal 里的外部声音 cue(beep / sizzling / appliance,排除本人按按钮触发的),只用于查看。
 - `planner.py` + `prompts/hdepic.md`:与 v33i 一致——planner 只收到 v33i 合约实际给它的 10 个 skill(object_recognition、spatial_near / side、action_recognition、event_object_role、action_temporal_order、sound_action_binding、sound_movement_binding、sound_anchored_spatial_near / side)和 2 种关系(causal_prerequisite、hidden_state);其余 skill 由程序从标注生成,object_continuity 由程序派生。prompt 相比 v33i §8 多两条:event 写具体物体(不写 items / ingredients,对应 v33i 的 event_specific);因声音开始的 sub-goal 把声音列成 sound event,决策点 why 写明声音 cue。
 
-## 三个 audio 重要的 task(11-08,`out/` + `tasks/`)
+## 可选:audio gap(`--audio-gaps`,默认关)
 
-`out/<video>/` = Method E 对整段录像的输出(每段的原始返回 + merged.json);`tasks/<task_id>.input.json` / `.plan.json` = 第二步的输入 / 输出。
+Method E 只取 step 时间窗里的 narration,「在做别的事时听到 alarm → 回来处理」那段常落进 no-step 窗口,声音 cue 和响应被拆开。打开 `--audio-gaps` 后:
+- 外部声音 cue(beep / sizzling / appliance,开始前 2.5 s 内没有按按钮 / 拧旋钮的 narration)落在这个 step 的两段窗口之间(或第一段前 30 s 内),且人在 cue 结束后 30 s 内回到这个 step:把 [cue − 5 s, 下一段开始] 里还没归入任何 step 的 narration 并进这个 step;
+- 这一段的外部 cue 列进 user message,并加一句「sub-goal 因声音开始时在描述里写出来」;system prompt 不变。
+`--only-steps S1 S2` 只跑指定 step(不跑 no-step 窗口),用于快速测试。
 
-| task | Method E goal | sub-goal | event | 外部声音 cue 落在 sub-goal 里 |
-|---|---|---|---|---|
-| `P05-20240426-085333__P05_R02_S02`(porridge,微波炉 beep) | Stir the porridge and microwave it for additional time. | 3 | 11 | 1 / 2 |
-| `P02-20240211-182630__P02_R10_S05`(mushroom kebab,oven 计时器) | Drizzle the roasted mushrooms with sauce and roast them again | 4 | 10 | 5 / 7 |
-| `P03-20240216-185832__P03_R04_S02`(tortilla,sizzling) | Fry the potatoes in oil, add salt, stir frequently, and split larger chunks | 9 | 20 | 42 / 89 |
+`ground_events.py`(sg.match_events 的简化版)把 planner event 对到标注拿时间:action / placement / state → 同 sub-goal 内物体和动词都对得上的 narration(open / close 等反义不算);sound → sub-goal 时间段内类别对得上的声音标注。
+
+## 三个 audio 重要的 task(11-08)
+
+`out/` = Method E(整段录像),`out_gap/` = + audio gap(只跑目标 step);`tasks/`、`tasks_gap/` = 对应的 task input、planner 输出(`.plan.json`)和对到标注的 event(`.grounded.json`)。
+
+| task | Method E:sub-goal · 对上 / event(sound) | + audio gap:sub-goal · 对上 / event(sound) |
+|---|---|---|
+| `P05-20240426-085333__P05_R02_S02` porridge(微波炉 beep) | 3 · 8/11(1/2) | 3 · 8/9(2/2) |
+| `P02-20240211-182630__P02_R10_S05` mushroom kebab(oven 计时器) | 4 · 6/10(0/0) | 5 · 7/12(2/3) |
+| `P03-20240216-185832__P03_R04_S02` tortilla(sizzling) | 9 · 13/20(1/1) | 14 · 16/20(5/5) |
+| 合计 | 27/41(2/3) | 31/41(9/10) |
+
+可视化(两种做法并排,event 落在视频时间轴上):Space `WitneyWW/hdepic-audio-subgoals`(私有)。
 
 ## 例子(`examples/`)
 

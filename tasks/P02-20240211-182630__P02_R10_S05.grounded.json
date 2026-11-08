@@ -1,0 +1,156 @@
+{
+ "task_id": "P02-20240211-182630__P02_R10_S05",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person mixes the sauce in a bowl.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": false
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person pours the sauce from the bowl over the mushrooms.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 88.12,
+   "t1": 90.66,
+   "record": "narration:P02-20240211-182630-37",
+   "record_text": "pour the mixture from the saucepan over the mushrooms",
+   "score": 4.5
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "state",
+   "description": "The person opens the oven door.",
+   "skills": [
+    "object_recognition",
+    "action_recognition"
+   ],
+   "matched": false
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person removes the baking tray with mushrooms from the oven.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 54.05,
+   "t1": 55.45,
+   "record": "narration:P02-20240211-182630-27",
+   "record_text": "Shake the foil to remove any excess mushrooms from it.",
+   "score": 3.5
+  },
+  {
+   "event_id": "s2e3",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person takes the cover off the baking tray.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 57.33,
+   "t1": 59.28,
+   "record": "narration:P02-20240211-182630-29",
+   "record_text": "Gently push the baking tray down so that it uncovers the dial for the hob, taking care not to burn the finger.",
+   "score": 6.5
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person places the cover back onto the baking tray.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 100.78,
+   "t1": 102.57,
+   "record": "narration:P02-20240211-182630-43",
+   "record_text": "Place the baking tray on top of the foil using the left hand.",
+   "score": 6.0
+  },
+  {
+   "event_id": "s3e2",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person puts the baking tray back into the oven.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": false
+  },
+  {
+   "event_id": "s3e3",
+   "sub_goal": 3,
+   "type": "state",
+   "description": "The person closes the oven door.",
+   "skills": [
+    "object_recognition",
+    "action_recognition"
+   ],
+   "matched": true,
+   "t0": 110.57,
+   "t1": 111.44,
+   "record": "narration:P02-20240211-182630-49",
+   "record_text": "Close the oven door using the right hand.",
+   "score": 6.0
+  },
+  {
+   "event_id": "s4e1",
+   "sub_goal": 4,
+   "type": "state",
+   "description": "The person opens the oven door.",
+   "skills": [
+    "object_recognition",
+    "action_recognition"
+   ],
+   "matched": true,
+   "t0": 451.43,
+   "t1": 452.77,
+   "record": "narration:P02-20240211-182630-242",
+   "record_text": "Open up the oven door using the right hand.",
+   "score": 6.5
+  },
+  {
+   "event_id": "s4e2",
+   "sub_goal": 4,
+   "type": "action",
+   "description": "The person pulls the baking trays out of the oven.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": false
+  }
+ ],
+ "n_events": 10,
+ "n_matched": 6,
+ "n_sound": 0,
+ "n_sound_matched": 0
+}

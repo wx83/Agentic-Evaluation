@@ -1,0 +1,280 @@
+{
+ "overall_goal": "Fry the potatoes in abundant oil, adding salt, stirring frequently, and splitting larger chunks",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Prepare the frying pan and add olive oil",
+   "action_ids": [
+    "P03-20240216-185832-490",
+    "P03-20240216-185832-491",
+    "P03-20240216-185832-492",
+    "P03-20240216-185832-637",
+    "P03-20240216-185832-638",
+    "P03-20240216-185832-639",
+    "P03-20240216-185832-640",
+    "P03-20240216-185832-645",
+    "P03-20240216-185832-646",
+    "P03-20240216-185832-647",
+    "P03-20240216-185832-648"
+   ],
+   "rationale": "The person dries the frying pan, places it on the hob, and pours an abundant amount of olive oil into it."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Get salt and stir the potatoes to distribute the oil",
+   "action_ids": [
+    "P03-20240216-185832-641",
+    "P03-20240216-185832-642",
+    "P03-20240216-185832-643",
+    "P03-20240216-185832-644",
+    "P03-20240216-185832-654",
+    "P03-20240216-185832-655",
+    "P03-20240216-185832-656",
+    "P03-20240216-185832-657",
+    "P03-20240216-185832-659",
+    "P03-20240216-185832-660"
+   ],
+   "rationale": "The person retrieves the salt container, makes room on the counter, and stirs the potatoes to distribute the oil evenly."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Add salt to the potatoes and stir to distribute",
+   "action_ids": [
+    "P03-20240216-185832-665",
+    "P03-20240216-185832-666",
+    "P03-20240216-185832-667",
+    "P03-20240216-185832-668",
+    "P03-20240216-185832-669",
+    "P03-20240216-185832-670",
+    "P03-20240216-185832-671",
+    "P03-20240216-185832-672",
+    "P03-20240216-185832-673",
+    "P03-20240216-185832-674",
+    "P03-20240216-185832-675",
+    "P03-20240216-185832-676",
+    "P03-20240216-185832-677",
+    "P03-20240216-185832-678",
+    "P03-20240216-185832-679"
+   ],
+   "rationale": "The person sprinkles salt onto the potatoes in two batches and stirs them thoroughly to ensure the salt is evenly distributed."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Stir the potatoes and cover the pan with a lid",
+   "action_ids": [
+    "P03-20240216-185832-714",
+    "P03-20240216-185832-715",
+    "P03-20240216-185832-716",
+    "P03-20240216-185832-717",
+    "P03-20240216-185832-718"
+   ],
+   "rationale": "The person stirs the potatoes to cook them evenly and places a glass lid on the pan to prevent oil from spilling."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Hear sizzling, remove the lid, and stir the potatoes",
+   "action_ids": [
+    "P03-20240216-185832-745",
+    "P03-20240216-185832-746",
+    "P03-20240216-185832-747",
+    "P03-20240216-185832-748",
+    "P03-20240216-185832-749",
+    "P03-20240216-185832-750",
+    "P03-20240216-185832-751"
+   ],
+   "rationale": "The person removes the glass lid and stirs the potatoes to ensure they cook evenly without sticking."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Remove the lid, stir the potatoes, and adjust the heat",
+   "action_ids": [
+    "P03-20240216-185832-783",
+    "P03-20240216-185832-784",
+    "P03-20240216-185832-785",
+    "P03-20240216-185832-786",
+    "P03-20240216-185832-787",
+    "P03-20240216-185832-788",
+    "P03-20240216-185832-789",
+    "P03-20240216-185832-790"
+   ],
+   "rationale": "The person removes the lid, stirs the potatoes, and lowers the heat setting on the hob."
+  },
+  {
+   "goal_id": "e7",
+   "description": "Clean up spilled oil and return a spilled potato chunk to the pan",
+   "action_ids": [
+    "P03-20240216-185832-798",
+    "P03-20240216-185832-799",
+    "P03-20240216-185832-802",
+    "P03-20240216-185832-803",
+    "P03-20240216-185832-804",
+    "P03-20240216-185832-805",
+    "P03-20240216-185832-806"
+   ],
+   "rationale": "The person wipes the hob, adjusts the heat settings, and uses the spatula to return a spilled potato chunk to the frying pan while stirring."
+  },
+  {
+   "goal_id": "e8",
+   "description": "Stir the potatoes and adjust the heat",
+   "action_ids": [
+    "P03-20240216-185832-853",
+    "P03-20240216-185832-854",
+    "P03-20240216-185832-855",
+    "P03-20240216-185832-856",
+    "P03-20240216-185832-857"
+   ],
+   "rationale": "The person stirs the potatoes, turns down the heat on the hob, and taps the spatula to remove stuck potato bits."
+  },
+  {
+   "goal_id": "e9",
+   "description": "Hear sizzling, remove the lid, stir the potatoes, and return a spilled chunk",
+   "action_ids": [
+    "P03-20240216-185832-898",
+    "P03-20240216-185832-899",
+    "P03-20240216-185832-900",
+    "P03-20240216-185832-901",
+    "P03-20240216-185832-902",
+    "P03-20240216-185832-903",
+    "P03-20240216-185832-904",
+    "P03-20240216-185832-905",
+    "P03-20240216-185832-906"
+   ],
+   "rationale": "The person removes the lid, stirs the potatoes, and retrieves a potato chunk that spilled onto the hob, returning it to the pan."
+  },
+  {
+   "goal_id": "e10",
+   "description": "Remove the lid, stir the potatoes, and return spilled chunks",
+   "action_ids": [
+    "P03-20240216-185832-934",
+    "P03-20240216-185832-935",
+    "P03-20240216-185832-936",
+    "P03-20240216-185832-937",
+    "P03-20240216-185832-938",
+    "P03-20240216-185832-939",
+    "P03-20240216-185832-940",
+    "P03-20240216-185832-941",
+    "P03-20240216-185832-942",
+    "P03-20240216-185832-943"
+   ],
+   "rationale": "The person removes the lid, stirs the potatoes, and carefully returns multiple spilled potato chunks from the hob and counter back into the pan."
+  },
+  {
+   "goal_id": "e11",
+   "description": "Turn on the hob, remove the lid, stir, and split potato chunks",
+   "action_ids": [
+    "P03-20240216-185832-1006",
+    "P03-20240216-185832-1007",
+    "P03-20240216-185832-1008",
+    "P03-20240216-185832-1009",
+    "P03-20240216-185832-1010",
+    "P03-20240216-185832-1011",
+    "P03-20240216-185832-1012",
+    "P03-20240216-185832-1013",
+    "P03-20240216-185832-1014",
+    "P03-20240216-185832-1015",
+    "P03-20240216-185832-1016"
+   ],
+   "rationale": "The person turns the hob back on, removes the lid, stirs the potatoes, and splits a few chunks to check if they are cooked."
+  },
+  {
+   "goal_id": "e12",
+   "description": "Hear sizzling, remove the lid, and stir the potatoes",
+   "action_ids": [
+    "P03-20240216-185832-1045",
+    "P03-20240216-185832-1046",
+    "P03-20240216-185832-1047",
+    "P03-20240216-185832-1048"
+   ],
+   "rationale": "The person removes the glass lid and stirs the potatoes to prevent them from burning."
+  },
+  {
+   "goal_id": "e13",
+   "description": "Remove the lid and stir the potatoes",
+   "action_ids": [
+    "P03-20240216-185832-1104",
+    "P03-20240216-185832-1105",
+    "P03-20240216-185832-1106",
+    "P03-20240216-185832-1107",
+    "P03-20240216-185832-1108",
+    "P03-20240216-185832-1109"
+   ],
+   "rationale": "The person removes the glass lid, stirs the potatoes to ensure even cooking, and taps the spatula to remove residue."
+  },
+  {
+   "goal_id": "e14",
+   "description": "Hear sizzling, stir the potatoes, and split chunks to check doneness",
+   "action_ids": [
+    "P03-20240216-185832-1134",
+    "P03-20240216-185832-1135",
+    "P03-20240216-185832-1136",
+    "P03-20240216-185832-1137",
+    "P03-20240216-185832-1182",
+    "P03-20240216-185832-1183",
+    "P03-20240216-185832-1240",
+    "P03-20240216-185832-1241"
+   ],
+   "rationale": "The person stirs the potatoes and splits several chunks with the spatula to check if they are thoroughly cooked."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P03-20240216-185832-740",
+  "P03-20240216-185832-741",
+  "P03-20240216-185832-742",
+  "P03-20240216-185832-743",
+  "P03-20240216-185832-744",
+  "P03-20240216-185832-768",
+  "P03-20240216-185832-769",
+  "P03-20240216-185832-770",
+  "P03-20240216-185832-771",
+  "P03-20240216-185832-772",
+  "P03-20240216-185832-773",
+  "P03-20240216-185832-774",
+  "P03-20240216-185832-775",
+  "P03-20240216-185832-776",
+  "P03-20240216-185832-777",
+  "P03-20240216-185832-778",
+  "P03-20240216-185832-779",
+  "P03-20240216-185832-780",
+  "P03-20240216-185832-781",
+  "P03-20240216-185832-782",
+  "P03-20240216-185832-795",
+  "P03-20240216-185832-796",
+  "P03-20240216-185832-797",
+  "P03-20240216-185832-800",
+  "P03-20240216-185832-801",
+  "P03-20240216-185832-880",
+  "P03-20240216-185832-881",
+  "P03-20240216-185832-882",
+  "P03-20240216-185832-883",
+  "P03-20240216-185832-884",
+  "P03-20240216-185832-891",
+  "P03-20240216-185832-892",
+  "P03-20240216-185832-893",
+  "P03-20240216-185832-894",
+  "P03-20240216-185832-895",
+  "P03-20240216-185832-896",
+  "P03-20240216-185832-897",
+  "P03-20240216-185832-996",
+  "P03-20240216-185832-997",
+  "P03-20240216-185832-998",
+  "P03-20240216-185832-999",
+  "P03-20240216-185832-1000",
+  "P03-20240216-185832-1001",
+  "P03-20240216-185832-1002",
+  "P03-20240216-185832-1003",
+  "P03-20240216-185832-1004",
+  "P03-20240216-185832-1005",
+  "P03-20240216-185832-1096",
+  "P03-20240216-185832-1097",
+  "P03-20240216-185832-1098",
+  "P03-20240216-185832-1099",
+  "P03-20240216-185832-1100",
+  "P03-20240216-185832-1101",
+  "P03-20240216-185832-1102",
+  "P03-20240216-185832-1103"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

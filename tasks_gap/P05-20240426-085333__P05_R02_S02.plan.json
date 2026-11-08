@@ -1,0 +1,306 @@
+{
+ "task_id": "P05-20240426-085333__P05_R02_S02",
+ "prompt_hash": "25f5272ec5",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-08T21:40:29",
+ "input": {
+  "task_id": "P05-20240426-085333__P05_R02_S02",
+  "goal": "Stir the porridge and microwave it for additional minutes",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Hear the microwave beep, get a spoon, stir the porridge, and microwave for another minute"
+   },
+   {
+    "idx": 2,
+    "text": "Hear the microwave beep, stir the porridge again, and microwave for another minute"
+   },
+   {
+    "idx": 3,
+    "text": "Take the porridge out of the microwave and stir it"
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L1: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L1: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L2: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L2: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 3
+ },
+ "plan": {
+  "task_id": "P05-20240426-085333__P05_R02_S02",
+  "goal": "Stir the porridge and microwave it for additional minutes",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "sound",
+      "description": "The microwave emits a beep sound.",
+      "objects": [
+       "microwave"
+      ],
+      "verbs": [
+       "beep"
+      ],
+      "skills": [
+       "sound_action_binding",
+       "sound_anchored_spatial_near"
+      ],
+      "relevance": "signals that the initial microwave cycle is complete",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "A spoon is picked up from the counter.",
+      "objects": [
+       "spoon",
+       "counter"
+      ],
+      "verbs": [
+       "pick"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "spatial_near"
+      ],
+      "relevance": "provides the tool needed to stir the porridge",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e3",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The spoon stirs the porridge inside the bowl.",
+      "objects": [
+       "spoon",
+       "porridge",
+       "bowl"
+      ],
+      "verbs": [
+       "stir"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "mixes the porridge to ensure even heating",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e4",
+      "sub_goal": 1,
+      "type": "state",
+      "description": "The microwave door is closed and the start button is pressed.",
+      "objects": [
+       "microwave",
+       "door",
+       "button"
+      ],
+      "verbs": [
+       "close",
+       "press"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "initiates the next minute of heating",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "sound",
+      "description": "The microwave emits another beep sound.",
+      "objects": [
+       "microwave"
+      ],
+      "verbs": [
+       "beep"
+      ],
+      "skills": [
+       "sound_action_binding",
+       "sound_anchored_spatial_side"
+      ],
+      "relevance": "signals that the first additional minute of heating is done",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The spoon stirs the porridge in the bowl again.",
+      "objects": [
+       "spoon",
+       "porridge",
+       "bowl"
+      ],
+      "verbs": [
+       "stir"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "mixes the porridge further for consistency",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e3",
+      "sub_goal": 2,
+      "type": "state",
+      "description": "The microwave is started for another minute.",
+      "objects": [
+       "microwave",
+       "button"
+      ],
+      "verbs": [
+       "start",
+       "press"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "resumes the heating process for the final minute",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The bowl of porridge is removed from the microwave.",
+      "objects": [
+       "bowl",
+       "porridge",
+       "microwave"
+      ],
+      "verbs": [
+       "remove",
+       "take"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "spatial_near"
+      ],
+      "relevance": "brings the heated food out for the final stir",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The spoon stirs the porridge in the bowl one last time.",
+      "objects": [
+       "spoon",
+       "porridge",
+       "bowl"
+      ],
+      "verbs": [
+       "stir"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "completes the preparation of the porridge",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e4",
+     "s2e1"
+    ],
+    "ask": "What caused the beep heard at the beginning of this segment?",
+    "answer_hint": "The microwave was started in the previous segment and has just finished its cycle."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e2"
+    ],
+    "ask": "Where did the tool used for stirring in this segment come from?",
+    "answer_hint": "The spoon was picked up during the first segment."
+   },
+   {
+    "rel_id": "r3",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s2e3",
+     "s3e1"
+    ],
+    "ask": "What state was the microwave in right before the bowl was taken out?",
+    "answer_hint": "It had just finished running the heating cycle started in the previous segment."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The microwave beep acts as an auditory cue signaling that the first additional minute of cooking is complete, prompting the user to stir again."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The microwave beep acts as an auditory cue signaling that the second additional minute is complete, prompting the user to remove the bowl."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "The porridge has been stirred after its final heating cycle, completing the overall goal."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 1518,
+  "tok_out": 3501,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 6169,
+ "prompt_variant": "hdepic"
+}

@@ -1,0 +1,172 @@
+{
+ "task_id": "P05-20240426-085333__P05_R02_S02",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The spoon stirs the porridge in the bowl.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 257.86,
+   "t1": 260.14,
+   "record": "narration:P05-20240426-085333-130",
+   "record_text": "Stir the porridge in the microwave with the spoon in my right hand.",
+   "score": 6.5
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "placement",
+   "description": "The bowl of porridge is placed inside the microwave.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role",
+    "spatial_near"
+   ],
+   "matched": false
+  },
+  {
+   "event_id": "s1e3",
+   "sub_goal": 1,
+   "type": "state",
+   "description": "The microwave door is closed.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 261.98,
+   "t1": 262.63,
+   "record": "narration:P05-20240426-085333-132",
+   "record_text": "Close the microwave door with my left hand.",
+   "score": 6.0
+  },
+  {
+   "event_id": "s1e4",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The microwave button is pressed to start the timer.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "matched": true,
+   "t0": 263.52,
+   "t1": 264.91,
+   "record": "narration:P05-20240426-085333-134",
+   "record_text": "add a minute to the microwave timer by pressing the start button with my thumb twice in my left hand.",
+   "score": 8.5
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "sound",
+   "description": "The microwave beeps to indicate the first minute is up.",
+   "skills": [
+    "sound_action_binding"
+   ],
+   "matched": true,
+   "t0": 324.11,
+   "t1": 326.34,
+   "record": "sound:beep"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The spoon stirs the porridge while the bowl remains in the microwave.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 327.38,
+   "t1": 329.9,
+   "record": "narration:P05-20240426-085333-163",
+   "record_text": "Stir the porridge in the microwave with my right hand.",
+   "score": 6.5
+  },
+  {
+   "event_id": "s2e3",
+   "sub_goal": 2,
+   "type": "state",
+   "description": "The microwave door is closed again.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 332.27,
+   "t1": 333.21,
+   "record": "narration:P05-20240426-085333-165",
+   "record_text": "close the microwave door with my left hand",
+   "score": 6.0
+  },
+  {
+   "event_id": "s2e4",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The microwave button is pressed to add another minute.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "matched": true,
+   "t0": 333.28,
+   "t1": 334.59,
+   "record": "narration:P05-20240426-085333-166",
+   "record_text": "add one minute to the microwave timer by pressing the start button twice with my left hand",
+   "score": 8.5
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "sound",
+   "description": "The microwave beeps to indicate the second minute is up.",
+   "skills": [
+    "sound_action_binding"
+   ],
+   "matched": false
+  },
+  {
+   "event_id": "s3e2",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The bowl of hot porridge is removed from the microwave.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "spatial_near"
+   ],
+   "matched": false
+  },
+  {
+   "event_id": "s3e3",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The spoon gives the porridge a final stir.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 416.77,
+   "t1": 423.94,
+   "record": "narration:P05-20240426-085333-189",
+   "record_text": "stir porridge using spoon in my right hand",
+   "score": 6.5
+  }
+ ],
+ "n_events": 11,
+ "n_matched": 8,
+ "n_sound": 2,
+ "n_sound_matched": 1
+}

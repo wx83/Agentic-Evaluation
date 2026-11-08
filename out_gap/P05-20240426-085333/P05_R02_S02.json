@@ -1,0 +1,68 @@
+{
+ "overall_goal": "Stir the porridge and microwave it for additional minutes",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Hear the microwave beep, get a spoon, stir the porridge, and microwave for another minute",
+   "action_ids": [
+    "P05-20240426-085333-124",
+    "P05-20240426-085333-125",
+    "P05-20240426-085333-126",
+    "P05-20240426-085333-127",
+    "P05-20240426-085333-128",
+    "P05-20240426-085333-129",
+    "P05-20240426-085333-130",
+    "P05-20240426-085333-131",
+    "P05-20240426-085333-132",
+    "P05-20240426-085333-133",
+    "P05-20240426-085333-134"
+   ],
+   "rationale": "The person retrieves a spoon from the drawer, opens the microwave to stir the porridge, and then adds another minute to the cooking time."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Hear the microwave beep, stir the porridge again, and microwave for another minute",
+   "action_ids": [
+    "P05-20240426-085333-161",
+    "P05-20240426-085333-162",
+    "P05-20240426-085333-163",
+    "P05-20240426-085333-164",
+    "P05-20240426-085333-165",
+    "P05-20240426-085333-166"
+   ],
+   "rationale": "Prompted by the microwave beep, the person opens the microwave, stirs the porridge a second time, and sets it to cook for one more minute."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Take the porridge out of the microwave and stir it",
+   "action_ids": [
+    "P05-20240426-085333-185",
+    "P05-20240426-085333-186",
+    "P05-20240426-085333-187",
+    "P05-20240426-085333-188",
+    "P05-20240426-085333-189",
+    "P05-20240426-085333-190",
+    "P05-20240426-085333-191",
+    "P05-20240426-085333-192",
+    "P05-20240426-085333-193",
+    "P05-20240426-085333-194"
+   ],
+   "rationale": "The person removes the hot bowl of porridge from the microwave, places it on the counter, and gives it a final stir."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P05-20240426-085333-121",
+  "P05-20240426-085333-122",
+  "P05-20240426-085333-123",
+  "P05-20240426-085333-155",
+  "P05-20240426-085333-156",
+  "P05-20240426-085333-157",
+  "P05-20240426-085333-158",
+  "P05-20240426-085333-159",
+  "P05-20240426-085333-160"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

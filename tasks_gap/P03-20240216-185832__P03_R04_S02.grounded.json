@@ -1,0 +1,310 @@
+{
+ "task_id": "P03-20240216-185832__P03_R04_S02",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "placement",
+   "description": "The frying pan is placed on the hob.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": false
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "Olive oil is poured into the frying pan.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 1529.31,
+   "t1": 1537.16,
+   "record": "narration:P03-20240216-185832-648",
+   "record_text": "Pour an abundant amount of olive oil from the can into the frying pan, tilting the can above the pan with my right hand.",
+   "score": 11.5
+  },
+  {
+   "event_id": "s1e3",
+   "sub_goal": 1,
+   "type": "sound",
+   "description": "The sound of oil pouring into the pan is heard.",
+   "skills": [
+    "sound_action_binding",
+    "sound_movement_binding"
+   ],
+   "matched": true,
+   "t0": 1529.13,
+   "t1": 1529.52,
+   "record": "sound:pour"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The potatoes in the frying pan are stirred with a utensil.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 1560.09,
+   "t1": 1566.46,
+   "record": "narration:P03-20240216-185832-659",
+   "record_text": "While holding the frying pan by its handle with my left hand, using the spatula that I'm holding in my right hand, stir the potatoes in the frying pan to distribute the oil evenly.",
+   "score": 8.5
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "Salt is sprinkled over the potatoes in the frying pan.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 1575.31,
+   "t1": 1576.1,
+   "record": "narration:P03-20240216-185832-666",
+   "record_text": "Sprinkle salt onto the potatoes in the frying pan by shaking the salt container with my right hand, tilting it downwards so that salt comes off the container.",
+   "score": 11.0
+  },
+  {
+   "event_id": "s3e2",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The potatoes are stirred again to distribute the salt.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 1579.95,
+   "t1": 1587.2,
+   "record": "narration:P03-20240216-185832-669",
+   "record_text": "while holding the frying pan with my left hand using the spatula that i'm holding in my right hand stir the potatoes so that the salt is evenly distributed",
+   "score": 8.0
+  },
+  {
+   "event_id": "s4e1",
+   "sub_goal": 4,
+   "type": "placement",
+   "description": "A lid is placed on the frying pan.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 1688.37,
+   "t1": 1689.81,
+   "record": "narration:P03-20240216-185832-718",
+   "record_text": "I place the lid on top of the frying pan with my right hand so that the oil doesn't spill over from the pan.",
+   "score": 8.5
+  },
+  {
+   "event_id": "s5e1",
+   "sub_goal": 5,
+   "type": "sound",
+   "description": "A sizzling sound is heard from the frying pan.",
+   "skills": [
+    "sound_action_binding"
+   ],
+   "matched": true,
+   "t0": 1742.84,
+   "t1": 1774.64,
+   "record": "sound:sizzling / boiling"
+  },
+  {
+   "event_id": "s5e2",
+   "sub_goal": 5,
+   "type": "action",
+   "description": "The lid is removed from the frying pan.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": false
+  },
+  {
+   "event_id": "s6e1",
+   "sub_goal": 6,
+   "type": "state",
+   "description": "The hob knob is adjusted to change the heat.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": false
+  },
+  {
+   "event_id": "s7e1",
+   "sub_goal": 7,
+   "type": "action",
+   "description": "A spilled potato chunk is picked up and returned to the frying pan.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 1888.63,
+   "t1": 1889.65,
+   "record": "narration:P03-20240216-185832-804",
+   "record_text": "Pick up another chunk of potato that I accidentally spilled over the frying pan onto the lower part of the kitchen hob. This time I use the spatula to collect the potato chunk, helping myself with my left hand by pushing the potato chunk onto the spatula.",
+   "score": 12.0
+  },
+  {
+   "event_id": "s8e1",
+   "sub_goal": 8,
+   "type": "state",
+   "description": "The hob knob is adjusted again.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": false
+  },
+  {
+   "event_id": "s9e1",
+   "sub_goal": 9,
+   "type": "sound",
+   "description": "A sizzling sound is heard from the frying pan.",
+   "skills": [
+    "sound_action_binding"
+   ],
+   "matched": true,
+   "t0": 2127.04,
+   "t1": 2163.99,
+   "record": "sound:sizzling / boiling"
+  },
+  {
+   "event_id": "s9e2",
+   "sub_goal": 9,
+   "type": "action",
+   "description": "A spilled potato chunk is picked up and returned to the frying pan.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 2139.16,
+   "t1": 2140.41,
+   "record": "narration:P03-20240216-185832-903",
+   "record_text": "I pick up a chunk of potato that I accidentally spilled from the frying pan onto the hob while I was stirring the potatoes. I pick up the potato chunk with the spatula that I'm holding in my right hand while pushing the potato onto the spatula with my left hand.",
+   "score": 12.0
+  },
+  {
+   "event_id": "s10e1",
+   "sub_goal": 10,
+   "type": "action",
+   "description": "Spilled potato chunks are picked up and returned to the frying pan.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 2289.06,
+   "t1": 2289.47,
+   "record": "narration:P03-20240216-185832-942",
+   "record_text": "Flip the spatula above the frying pan to return the potato chunk to the frying pan.",
+   "score": 11.5
+  },
+  {
+   "event_id": "s11e1",
+   "sub_goal": 11,
+   "type": "state",
+   "description": "The hob knob is turned on.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 2746.97,
+   "t1": 2752.13,
+   "record": "narration:P03-20240216-185832-1006",
+   "record_text": "Now that the dough is resting, I can continue cooking the potatoes. So I turn the hob back on by pressing the buttons at the bottom of the hob.",
+   "score": 4.0
+  },
+  {
+   "event_id": "s11e2",
+   "sub_goal": 11,
+   "type": "action",
+   "description": "Potato chunks in the frying pan are split with a utensil.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 2762.62,
+   "t1": 2765.1,
+   "record": "narration:P03-20240216-185832-1014",
+   "record_text": "Split a few potato chunks using the spatula to check if the potatoes are cooked thoroughly, which is not the case yet.",
+   "score": 7.0
+  },
+  {
+   "event_id": "s12e1",
+   "sub_goal": 12,
+   "type": "sound",
+   "description": "A sizzling sound is heard from the frying pan.",
+   "skills": [
+    "sound_action_binding"
+   ],
+   "matched": true,
+   "t0": 2839.54,
+   "t1": 2855.08,
+   "record": "sound:sizzling / boiling"
+  },
+  {
+   "event_id": "s14e1",
+   "sub_goal": 14,
+   "type": "sound",
+   "description": "A sizzling sound is heard from the frying pan.",
+   "skills": [
+    "sound_action_binding"
+   ],
+   "matched": true,
+   "t0": 3073.13,
+   "t1": 3092.4,
+   "record": "sound:sizzling / boiling"
+  },
+  {
+   "event_id": "s14e2",
+   "sub_goal": 14,
+   "type": "action",
+   "description": "Potato chunks in the frying pan are split with a utensil to check doneness.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 3072.24,
+   "t1": 3085.32,
+   "record": "narration:P03-20240216-185832-1134",
+   "record_text": "Stir the potatoes in the frying pan using the spatula that I'm holding in my right hand while holding the pan with my left hand. As I stir the potatoes, I also split a few chunks to check if they are ready, which is not the case yet.",
+   "score": 13.5
+  }
+ ],
+ "n_events": 20,
+ "n_matched": 16,
+ "n_sound": 5,
+ "n_sound_matched": 5
+}

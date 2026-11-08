@@ -1,0 +1,100 @@
+{
+ "overall_goal": "Drizzle the roasted mushrooms with the prepared mixture and roast them again.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Stir the mixture in the saucepan and check the recipe.",
+   "action_ids": [
+    "P02-20240211-182630-4",
+    "P02-20240211-182630-5",
+    "P02-20240211-182630-11",
+    "P02-20240211-182630-12"
+   ],
+   "rationale": "The person stirs the sauce mixture and checks the recipe instructions before taking the mushrooms out."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Hear the oven alarm and take the baking trays out of the oven.",
+   "action_ids": [
+    "P02-20240211-182630-9",
+    "P02-20240211-182630-10",
+    "P02-20240211-182630-13",
+    "P02-20240211-182630-14",
+    "P02-20240211-182630-15",
+    "P02-20240211-182630-16",
+    "P02-20240211-182630-17",
+    "P02-20240211-182630-19",
+    "P02-20240211-182630-20",
+    "P02-20240211-182630-21",
+    "P02-20240211-182630-22",
+    "P02-20240211-182630-23"
+   ],
+   "rationale": "Prompted by the oven alarm, the person puts on oven gloves and removes the baking trays from the oven."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Uncover the mushrooms and pour the mixture over them.",
+   "action_ids": [
+    "P02-20240211-182630-24",
+    "P02-20240211-182630-25",
+    "P02-20240211-182630-26",
+    "P02-20240211-182630-27",
+    "P02-20240211-182630-28",
+    "P02-20240211-182630-29",
+    "P02-20240211-182630-32",
+    "P02-20240211-182630-36",
+    "P02-20240211-182630-37",
+    "P02-20240211-182630-38"
+   ],
+   "rationale": "The person removes the foil from the baking tray and pours the prepared sauce mixture over the roasted mushrooms."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Cover the mushrooms, return them to the oven, and set the timer.",
+   "action_ids": [
+    "P02-20240211-182630-40",
+    "P02-20240211-182630-41",
+    "P02-20240211-182630-42",
+    "P02-20240211-182630-43",
+    "P02-20240211-182630-44",
+    "P02-20240211-182630-45",
+    "P02-20240211-182630-46",
+    "P02-20240211-182630-47",
+    "P02-20240211-182630-48",
+    "P02-20240211-182630-51",
+    "P02-20240211-182630-49",
+    "P02-20240211-182630-50"
+   ],
+   "rationale": "The person covers the mushrooms with foil again, places the trays back into the oven, and sets the timer for fifteen minutes."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Hear the oven alarm, remove the baking trays from the oven, and return one tray to the oven.",
+   "action_ids": [
+    "P02-20240211-182630-238",
+    "P02-20240211-182630-239",
+    "P02-20240211-182630-240",
+    "P02-20240211-182630-241",
+    "P02-20240211-182630-242",
+    "P02-20240211-182630-243",
+    "P02-20240211-182630-244",
+    "P02-20240211-182630-245",
+    "P02-20240211-182630-246",
+    "P02-20240211-182630-247",
+    "P02-20240211-182630-262",
+    "P02-20240211-182630-263",
+    "P02-20240211-182630-264"
+   ],
+   "rationale": "After the timer goes off, the person takes the baking trays out of the oven and then places one tray back inside."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P02-20240211-182630-234",
+  "P02-20240211-182630-235",
+  "P02-20240211-182630-248"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "task_id": "P02-20240211-182630__P02_R10_S05",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "A spoon stirs the mixture inside the saucepan.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 5.32,
+   "t1": 9.5,
+   "record": "narration:P02-20240211-182630-4",
+   "record_text": "Stir through the food in the saucepan using the large plastic spoon in the right hand, holding the handle in the left hand to make sure it doesn't move too much.",
+   "score": 6.5
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "sound",
+   "description": "The oven alarm beeps.",
+   "skills": [
+    "sound_action_binding",
+    "sound_anchored_spatial_near"
+   ],
+   "matched": true,
+   "t0": 22.46,
+   "t1": 22.95,
+   "record": "sound:beep"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "Hands pull the baking trays out of the oven.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": false
+  },
+  {
+   "event_id": "s2e3",
+   "sub_goal": 2,
+   "type": "placement",
+   "description": "The baking trays are placed onto the counter.",
+   "skills": [
+    "spatial_near",
+    "spatial_side"
+   ],
+   "matched": true,
+   "t0": 44.32,
+   "t1": 45.82,
+   "record": "narration:P02-20240211-182630-23",
+   "record_text": "Place the baking trays down onto the hob using both hands.",
+   "score": 6.0
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "Hands remove the cover from the mushrooms on the baking tray.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 57.33,
+   "t1": 59.28,
+   "record": "narration:P02-20240211-182630-29",
+   "record_text": "Gently push the baking tray down so that it uncovers the dial for the hob, taking care not to burn the finger.",
+   "score": 6.0
+  },
+  {
+   "event_id": "s3e2",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The saucepan pours the mixture over the mushrooms.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role",
+    "action_temporal_order"
+   ],
+   "matched": true,
+   "t0": 88.12,
+   "t1": 90.66,
+   "record": "narration:P02-20240211-182630-37",
+   "record_text": "pour the mixture from the saucepan over the mushrooms",
+   "score": 9.5
+  },
+  {
+   "event_id": "s4e1",
+   "sub_goal": 4,
+   "type": "action",
+   "description": "Hands place the cover back over the mushrooms on the baking tray.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 100.78,
+   "t1": 102.57,
+   "record": "narration:P02-20240211-182630-43",
+   "record_text": "Place the baking tray on top of the foil using the left hand.",
+   "score": 6.5
+  },
+  {
+   "event_id": "s4e2",
+   "sub_goal": 4,
+   "type": "action",
+   "description": "Hands push the baking trays back into the oven.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": false
+  },
+  {
+   "event_id": "s4e3",
+   "sub_goal": 4,
+   "type": "sound",
+   "description": "The timer beeps as it is set.",
+   "skills": [
+    "sound_action_binding",
+    "sound_anchored_spatial_side"
+   ],
+   "matched": false
+  },
+  {
+   "event_id": "s5e1",
+   "sub_goal": 5,
+   "type": "sound",
+   "description": "The oven alarm beeps again.",
+   "skills": [
+    "sound_action_binding",
+    "sound_anchored_spatial_near"
+   ],
+   "matched": true,
+   "t0": 441.18,
+   "t1": 441.66,
+   "record": "sound:beep"
+  },
+  {
+   "event_id": "s5e2",
+   "sub_goal": 5,
+   "type": "action",
+   "description": "Hands pull the baking trays out of the oven.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": false
+  },
+  {
+   "event_id": "s5e3",
+   "sub_goal": 5,
+   "type": "action",
+   "description": "Hands push one baking tray back into the oven.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role",
+    "action_temporal_order"
+   ],
+   "matched": false
+  }
+ ],
+ "n_events": 12,
+ "n_matched": 7,
+ "n_sound": 3,
+ "n_sound_matched": 2
+}

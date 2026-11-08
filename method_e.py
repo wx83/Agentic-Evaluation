@@ -13,6 +13,7 @@
   export OPENROUTER_API_KEY=sk-or-...        # 或 export METHOD_E_BACKEND=nvidia NVIDIA_API_KEY=...(与 pyramid2 同一网关)
   python3 method_e.py --annot /path/to/hd-epic/annotations/data --video P08-20240617-184909 [--recipe P08_R07] [-o out/P08-20240617-184909]
   python3 method_e.py --stats out/          # 对一批输出算分布(sub-goal 数 / narration 数 / 时长 / 被打断)
+  python3 method_e.py --annot ... --video P02-20240211-182630 --audio-gaps --only-steps P02_R10_S05 -o out_gap/P02-20240211-182630   # 可选 audio gap
 """
 import json, os, re, sys, time, collections, argparse, statistics, urllib.request
 
@@ -81,7 +82,50 @@ def segments(rec, vid, acts, recipe_id=None):
         hit = sorted({(sid, txt) for s0, s1, sid, txt in spans if s0 <= mid <= s1})
         if hit:
             sid, txt = hit[0]; by_step.setdefault(sid, {"summary": f"Recipe step {sid.split('_')[-1]}: {txt}", "ids": []})["ids"].append(a["action_id"]); covered.add(a["action_id"])
-    return [{"seg_id": sid, "kind": "step", **v} for sid, v in by_step.items()], covered, recipe
+    sp = collections.defaultdict(list)
+    for s0, s1, sid, txt in spans: sp[sid].append((s0, s1))
+    return [{"seg_id": sid, "kind": "step", "spans": sorted(sp[sid]), **v} for sid, v in by_step.items()], covered, recipe
+
+
+# ---------------------------------------------------------------- 可选:audio gap(11-08)
+CUE_CLASSES = {"beep", "sizzling / boiling", "kettle / mixer / appliance"}
+SELF_RE = re.compile(r"press|button|setting|adjust|switch (on|off)|turn (on|off)|knob|dial|set the|start the|plug", re.I)
+GAP_PRE, GAP_RESP, GAP_LEAD = 5.0, 30.0, 30.0
+GAP_NOTE = """
+
+Sound cues heard in this segment (official sound annotations; the person was doing something else when some of them started):
+{CUES}
+If a subgoal starts because of one of these sounds (an alarm, a microwave beep, sizzling), say so in its description, e.g. "Hear the oven alarm and take the trays out"."""
+
+
+def load_sounds(annot, vid):
+    import csv
+    ts = lambda t: (lambda h, m, x: int(h) * 3600 + int(m) * 60 + float(x))(*t.split(":"))
+    return [{"t0": ts(r["start_timestamp"]), "t1": ts(r["stop_timestamp"]), "class": r["class"], "sound_id": f"{vid}-snd{i}"}
+            for i, r in enumerate(csv.DictReader(open(f"{annot}/audio-annotations/HD_EPIC_Sounds.csv"))) if r["video_id"] == vid]
+
+
+def audio_gaps(segs, covered, acts, sounds):
+    """外部声音 cue(beep / sizzling / appliance,开始前 2.5 s 内没有「按按钮 / 拧旋钮」的 narration)落在一个 step 的两段时间窗之间
+    (或第一段之前 GAP_LEAD 秒内),且下一段窗口在 cue 结束后 GAP_RESP 秒内开始 —— 把 [cue 开始 - GAP_PRE, 下一段开始] 里
+    还没归入任何 step 的 narration(按中点)并进这个 step 段。返回 {seg_id: [{cue..., window, added_ids}]};segs / covered 原地修改。"""
+    cues = [c for c in sounds if c["class"] in CUE_CLASSES and not any(SELF_RE.search(a["narration"]) for a in acts if a["start_s"] < c["t1"] and a["end_s"] > c["t0"] - 2.5)]
+    rec = {}
+    for seg in segs:
+        W = seg.get("spans") or []
+        if not W: continue
+        inw = lambda t: any(a - 0.5 <= t <= b + 0.5 for a, b in W)
+        for c in cues:
+            if inw(c["t0"]) or c["t0"] < W[0][0] - GAP_LEAD or c["t0"] > W[-1][1]: continue
+            nxt = [a for a, b in W if a >= c["t0"]]
+            if not nxt or nxt[0] - c["t1"] > GAP_RESP: continue
+            lo, hi = c["t0"] - GAP_PRE, nxt[0]
+            add = [a["action_id"] for a in acts if a["action_id"] not in covered and lo <= (a["start_s"] + a["end_s"]) / 2 <= hi]
+            if not add: continue
+            seg["ids"] += add; covered.update(add)
+            rec.setdefault(seg["seg_id"], []).append({**c, "window": [round(lo, 2), round(hi, 2)], "added_ids": add})
+        t = {a["action_id"]: a["start_s"] for a in acts}; seg["ids"].sort(key=lambda i: t[i])
+    return rec
 
 
 # ---------------------------------------------------------------- LLM + 校验
@@ -137,16 +181,27 @@ def attach_times(goals, acts):
 
 
 # ---------------------------------------------------------------- 主流程
-def run(nar, rec, vid, recipe_id=None, out=None, model=MODEL):
+def run(nar, rec, vid, recipe_id=None, out=None, model=MODEL, annot=None, gaps=False, only_steps=None):
     acts, label = load_actions(nar, rec, vid); out = out or f"out/{vid}"; os.makedirs(out, exist_ok=True)
     json.dump({"video_id": vid, "existing_label": label, "source": "HD_EPIC_Narrations.pkl (official)", "actions": acts}, open(f"{out}/input_actions.json", "w"), indent=1)
     T = {a["action_id"]: a for a in acts}; segs, covered, recipe = segments(rec, vid, acts, recipe_id)
+    gap_rec = audio_gaps(segs, covered, acts, load_sounds(annot, vid)) if gaps else {}
+    for sid, g in gap_rec.items(): print(f"  audio gap {sid}: +{sum(len(x['added_ids']) for x in g)} narrations from {len(g)} cues", flush=True)
+    if only_steps: segs = [x for x in segs if x["seg_id"] in set(only_steps)]
+    if gaps:                                                    # audio gap 选项:把段内外部声音 cue 列给模型(只在这个选项下改 user message,SYS 不变)
+        cues_all = [c for c in load_sounds(annot, vid) if c["class"] in CUE_CLASSES and not any(SELF_RE.search(a["narration"]) for a in acts if a["start_s"] < c["t1"] and a["end_s"] > c["t0"] - 2.5)]
+        for x in segs:
+            ts_ = [T[i]["start_s"] for i in x["ids"]] + [T[i]["end_s"] for i in x["ids"]]
+            lo, hi = min(ts_), max(ts_)
+            x["cues"] = [f'{c["class"]} [{c["t0"]:.2f}-{c["t1"]:.2f}s]' for c in cues_all if lo - 3 <= c["t0"] <= hi and any(T[i]["start_s"] - 30 <= c["t0"] <= T[i]["end_s"] + 3 for i in x["ids"])]
     goals = []; unrelated_pool = []; log = []
     def do(seg):
         p = f"{out}/{seg['seg_id']}.json"; ids = seg["ids"]
         if not os.path.exists(p):
             for attempt in range(3):
-                r = call_llm(SYS, USR.format(VID=vid, RECIPE=recipe or label or "unknown", SEG=seg["seg_id"], SUMMARY=seg["summary"], N=len(ids), ACTIONS="\n".join(fmt_action(T[i]) for i in ids)), model)
+                usr = USR.format(VID=vid, RECIPE=recipe or label or "unknown", SEG=seg["seg_id"], SUMMARY=seg["summary"], N=len(ids), ACTIONS="\n".join(fmt_action(T[i]) for i in ids))
+                if seg.get("cues"): usr += GAP_NOTE.format(CUES="\n".join(seg["cues"]))
+                r = call_llm(SYS, usr, model)
                 r.setdefault("unassigned_action_ids", r.pop("unrelated_action_ids", [])); errs, warns = validate_window(r, ids); r["_validation"] = {"errors": errs, "warnings": warns}
                 if not errs: break
                 print(f"  {seg['seg_id']}: {len(errs)} errors, retry: {errs[:2]}", flush=True)
@@ -161,12 +216,12 @@ def run(nar, rec, vid, recipe_id=None, out=None, model=MODEL):
         return [i for i in r.get("unassigned_action_ids", []) if i in T]
     for seg in segs: unrelated_pool += do(seg)
     rest = sorted([a["action_id"] for a in acts if a["action_id"] not in covered] + unrelated_pool, key=lambda i: T[i]["start_s"])
-    for k in range(0, len(rest), 120):
+    for k in (range(0, len(rest), 120) if not only_steps else []):
         do({"seg_id": f"nostep_{k // 120:02d}", "kind": "nostep", "summary": NOSTEP_SUMMARY, "ids": rest[k:k + 120]})
     attach_times(goals, acts)
     for g in goals: g["size_ok_4_20"] = 4 <= g["n_actions"] <= 20
     assigned = {i for g in goals for i in g["action_ids"]}; un = [a["action_id"] for a in acts if a["action_id"] not in assigned]
-    merged = {"video_id": vid, "method": "E", "model": model, "existing_label": label, "recipe": recipe, "goals": goals, "unassigned_action_ids": un,
+    merged = {"video_id": vid, "method": "E+audio_gap" if gaps else "E", "audio_gaps": gap_rec, "only_steps": only_steps, "model": model, "existing_label": label, "recipe": recipe, "goals": goals, "unassigned_action_ids": un,
               "window_validation": log, "verification_status": "candidate (provisional, not verified)"}
     json.dump(merged, open(f"{out}/merged.json", "w"), indent=1, ensure_ascii=False)
     print(f"  {vid}: {len(goals)} sub-goals from {len(segs)} step segments; unassigned {len(un)} -> {out}/merged.json", flush=True)
@@ -201,7 +256,9 @@ if __name__ == "__main__":
     ap.add_argument("--video", nargs="*", default=[]); ap.add_argument("--recipe", help="只用这个 recipe id(一段录像里有多个 recipe 时)")
     ap.add_argument("-o", "--out", help="输出目录(单个视频时);默认 out/<video>"); ap.add_argument("--model", default=MODEL)
     ap.add_argument("--stats", metavar="ROOT", help="对 ROOT/*/merged.json 算分布,打印 JSON")
+    ap.add_argument("--audio-gaps", action="store_true", help="可选:把「step 窗口之间的外部声音 cue → 人回到这个 step」那段 narration 并进 step 段(默认关,与 pyramid2 Method E 相同)")
+    ap.add_argument("--only-steps", nargs="*", help="只跑这些官方 step(不跑 no-step 窗口),用于快速测试")
     a = ap.parse_args()
     if a.stats: print(json.dumps(stats(a.stats), indent=1, ensure_ascii=False)); sys.exit(0)
     nar, rec = load_annot(a.annot)
-    for v in a.video: run(nar, rec, v, a.recipe, a.out if len(a.video) == 1 else None, a.model)
+    for v in a.video: run(nar, rec, v, a.recipe, a.out if len(a.video) == 1 else None, a.model, annot=a.annot, gaps=a.audio_gaps, only_steps=a.only_steps)
