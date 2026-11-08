@@ -1,6 +1,6 @@
 {
  "task_id": "P02-20240211-182630__P02_R10_S05",
- "goal": "When the oven alarm sounds, take out the mushrooms, pour the mixture over them, return to the oven, and when the alarm sounds again, remove the top tray and return them.",
+ "goal": "When the oven alarm sounds, take out the mushrooms, pour the mixture over them and return them to the oven; when the alarm sounds again, take the trays out and put the empty top tray back.",
  "recipe_id": "P02_R10",
  "recipe_name": "Mushroom Doner Kebab",
  "video_id": "P02-20240211-182630",
@@ -287,7 +287,7 @@
   }
  },
  "official_step": "When the mushrooms are roasted drizzle them with the sugar syrup, garlic paste, and worcestershire sauce. Roast again for 15 minutes.",
- "goal_note": "The goal includes the sound cues and the physical actions of removing and returning the trays to the oven, which are not mentioned in the official step.",
+ "goal_note": "The goal includes the sound cues and the physical actions of removing and returning the trays to the oven, which are not mentioned in the official step. (wording edited by hand 11-08)",
  "goal_writer": {
   "model": "gcp/google/gemini-3.1-pro-preview",
   "usage": {
