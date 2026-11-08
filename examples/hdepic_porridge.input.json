@@ -1,6 +1,6 @@
 {
  "task_id": "P05-20240426-085333__P05_R02_S02",
- "goal": "Stir the porridge and start the microwave, peel a banana while waiting, and when the microwave beeps, restart the timer before removing and stirring the porridge.",
+ "goal": "Stir the porridge and finish cooking it in the microwave.",
  "recipe_id": "P05_R02",
  "recipe_name": "Porridge",
  "video_id": "P05-20240426-085333",
@@ -164,12 +164,12 @@
   }
  },
  "official_step": "Leave for a few minutes, stir, then microwave for a further minute.",
- "goal_note": "it includes preparing a banana while waiting and reacting to a beep rather than stating exact durations",
+ "goal_note": "it omits the specific durations and excludes the banana preparation done while waiting",
  "goal_writer": {
   "model": "gcp/google/gemini-3.1-pro-preview",
   "usage": {
-   "tok_in": 610,
-   "tok_out": 1588,
+   "tok_in": 577,
+   "tok_out": 822,
    "finish_reason": "stop",
    "model": "gcp/google/gemini-3.1-pro-preview"
   }

@@ -97,10 +97,9 @@ def rewrite_goal(task, ann, model=None, backend=PL.DEFAULT_BACKEND):
     """goal = 这段视频实际完成的事(Gemini 依据官方 step + 已定的 sub-goal 写);官方原文留在 official_step。sub-goal 不变。"""
     R = json.load(open(Path(ann) / "high-level/complete_recipes.json"))
     step = task["task_id"].split("__", 1)[1]; rec = R[task["recipe_id"]]
-    cue_sg = {s["idx"] for s in task["sub_goals"] if s.get("sound_ids")}
     user = {"task_id": task["task_id"], "recipe": rec["name"], "official_step": rec["steps"][step],
             "other_steps": {k: v for k, v in rec["steps"].items() if k != step},
-            "sub_goals": [{"idx": s["idx"], "text": s["text"], **({"starts_on_sound_cue": True} if s["idx"] in cue_sg else {})} for s in task["sub_goals"]]}
+            "sub_goals": [{"idx": s["idx"], "text": s["text"]} for s in task["sub_goals"]]}
     model = model or PL.BACKENDS[backend][2]
     text, usage = PL.call_llm((HERE / "prompts" / "hdepic_goal.md").read_text(), json.dumps(user, ensure_ascii=False), model, max_tokens=8192, backend=backend)
     out = PL.jparse(text)
