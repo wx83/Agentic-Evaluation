@@ -1,0 +1,236 @@
+{
+ "overall_goal": "Perform various kitchen cleanup and preparation tasks",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Wash and put away the wooden spoon",
+   "action_ids": [
+    "P03-20240216-185832-361",
+    "P03-20240216-185832-362",
+    "P03-20240216-185832-363",
+    "P03-20240216-185832-364",
+    "P03-20240216-185832-365",
+    "P03-20240216-185832-366",
+    "P03-20240216-185832-367",
+    "P03-20240216-185832-368"
+   ],
+   "rationale": "The person washes a wooden spoon, places it in the cutlery stand, and dries their hands."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Rearrange items on the kitchen counter",
+   "action_ids": [
+    "P03-20240216-185832-369",
+    "P03-20240216-185832-371",
+    "P03-20240216-185832-372",
+    "P03-20240216-185832-370"
+   ],
+   "rationale": "The person moves a large bowl and a plastic colander to a different spot on the kitchen top."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Hang the cloth and close the cupboard",
+   "action_ids": [
+    "P03-20240216-185832-373",
+    "P03-20240216-185832-374",
+    "P03-20240216-185832-375",
+    "P03-20240216-185832-376"
+   ],
+   "rationale": "The person picks up a cloth, hangs it on the cupboard under the sink, and closes the cupboard."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Wash and dry hands",
+   "action_ids": [
+    "P03-20240216-185832-427",
+    "P03-20240216-185832-428",
+    "P03-20240216-185832-429"
+   ],
+   "rationale": "The person turns off the tap, shakes water off their hands, and dries them with a cloth."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Finish peeling potatoes and wash hands",
+   "action_ids": [
+    "P03-20240216-185832-475",
+    "P03-20240216-185832-476",
+    "P03-20240216-185832-477",
+    "P03-20240216-185832-478",
+    "P03-20240216-185832-479",
+    "P03-20240216-185832-480",
+    "P03-20240216-185832-481",
+    "P03-20240216-185832-482",
+    "P03-20240216-185832-483",
+    "P03-20240216-185832-484",
+    "P03-20240216-185832-485",
+    "P03-20240216-185832-486"
+   ],
+   "rationale": "The person puts down the peeled potato and peeler, washes potato starch off their hands, dries them, and adjusts the chopping board."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Prepare tools and ingredients for chopping",
+   "action_ids": [
+    "P03-20240216-185832-489",
+    "P03-20240216-185832-493",
+    "P03-20240216-185832-494",
+    "P03-20240216-185832-495",
+    "P03-20240216-185832-496"
+   ],
+   "rationale": "The person retrieves a frying pan, hangs a cloth, picks up a knife, turns on the extractor hood light, and grabs a potato to chop."
+  },
+  {
+   "goal_id": "e7",
+   "description": "Transfer potato chunks to the frying pan",
+   "action_ids": [
+    "P03-20240216-185832-540",
+    "P03-20240216-185832-541",
+    "P03-20240216-185832-542",
+    "P03-20240216-185832-543"
+   ],
+   "rationale": "The person picks up chopped potato chunks from the chopping board and drops them into the frying pan, distributing them evenly."
+  },
+  {
+   "goal_id": "e8",
+   "description": "Finish peeling more potatoes and wash hands",
+   "action_ids": [
+    "P03-20240216-185832-589",
+    "P03-20240216-185832-590",
+    "P03-20240216-185832-591",
+    "P03-20240216-185832-592",
+    "P03-20240216-185832-593",
+    "P03-20240216-185832-594",
+    "P03-20240216-185832-595"
+   ],
+   "rationale": "The person puts down the last peeled potato and peeler, then washes and dries their hands to remove potato starch."
+  },
+  {
+   "goal_id": "e9",
+   "description": "Transfer remaining potato chunks to the frying pan",
+   "action_ids": [
+    "P03-20240216-185832-622",
+    "P03-20240216-185832-623",
+    "P03-20240216-185832-624",
+    "P03-20240216-185832-625",
+    "P03-20240216-185832-626",
+    "P03-20240216-185832-627",
+    "P03-20240216-185832-628",
+    "P03-20240216-185832-629"
+   ],
+   "rationale": "The person moves the rest of the chopped potato chunks from the chopping board into the frying pan."
+  },
+  {
+   "goal_id": "e10",
+   "description": "Wash and dry hands after cutting potatoes",
+   "action_ids": [
+    "P03-20240216-185832-630",
+    "P03-20240216-185832-631",
+    "P03-20240216-185832-632",
+    "P03-20240216-185832-633",
+    "P03-20240216-185832-634",
+    "P03-20240216-185832-635"
+   ],
+   "rationale": "The person washes their hands to remove potato starch, dries them, and hangs the cloth back up."
+  },
+  {
+   "goal_id": "e11",
+   "description": "Store olive oil and turn on the hob",
+   "action_ids": [
+    "P03-20240216-185832-649",
+    "P03-20240216-185832-650",
+    "P03-20240216-185832-651",
+    "P03-20240216-185832-652"
+   ],
+   "rationale": "The person closes the olive oil can, puts it down, and turns on the hob to start frying the potatoes."
+  },
+  {
+   "goal_id": "e12",
+   "description": "Arrange cooking utensils and turn on the extractor fan",
+   "action_ids": [
+    "P03-20240216-185832-658",
+    "P03-20240216-185832-661",
+    "P03-20240216-185832-662",
+    "P03-20240216-185832-663",
+    "P03-20240216-185832-664",
+    "P03-20240216-185832-670",
+    "P03-20240216-185832-680"
+   ],
+   "rationale": "The person organizes a spatula, glass lid, and salt around the hob, and turns on the extractor fan."
+  },
+  {
+   "goal_id": "e13",
+   "description": "Dispose of potato peels into the food waste bin",
+   "action_ids": [
+    "P03-20240216-185832-681",
+    "P03-20240216-185832-682",
+    "P03-20240216-185832-683",
+    "P03-20240216-185832-684",
+    "P03-20240216-185832-685",
+    "P03-20240216-185832-686",
+    "P03-20240216-185832-687",
+    "P03-20240216-185832-688",
+    "P03-20240216-185832-689",
+    "P03-20240216-185832-690",
+    "P03-20240216-185832-691",
+    "P03-20240216-185832-692",
+    "P03-20240216-185832-693",
+    "P03-20240216-185832-694",
+    "P03-20240216-185832-695",
+    "P03-20240216-185832-696",
+    "P03-20240216-185832-697",
+    "P03-20240216-185832-698",
+    "P03-20240216-185832-699",
+    "P03-20240216-185832-701",
+    "P03-20240216-185832-700",
+    "P03-20240216-185832-702",
+    "P03-20240216-185832-703",
+    "P03-20240216-185832-704",
+    "P03-20240216-185832-705"
+   ],
+   "rationale": "The person retrieves the food waste bin, collects potato peels from the counter and floor, throws them away, and puts the bin back."
+  },
+  {
+   "goal_id": "e14",
+   "description": "Wash and dry hands after disposing of peels",
+   "action_ids": [
+    "P03-20240216-185832-706",
+    "P03-20240216-185832-707",
+    "P03-20240216-185832-708",
+    "P03-20240216-185832-709",
+    "P03-20240216-185832-710",
+    "P03-20240216-185832-711",
+    "P03-20240216-185832-712"
+   ],
+   "rationale": "The person washes their hands to remove potato residues, dries them with a cloth, and hangs the cloth back."
+  },
+  {
+   "goal_id": "e15",
+   "description": "Store the bag of potatoes in the fridge",
+   "action_ids": [
+    "P03-20240216-185832-720",
+    "P03-20240216-185832-721",
+    "P03-20240216-185832-722",
+    "P03-20240216-185832-723",
+    "P03-20240216-185832-724"
+   ],
+   "rationale": "The person seals the bag of potatoes, opens the fridge, places the bag inside, and closes the fridge door."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P03-20240216-185832-377",
+  "P03-20240216-185832-430",
+  "P03-20240216-185832-433",
+  "P03-20240216-185832-434",
+  "P03-20240216-185832-435",
+  "P03-20240216-185832-544",
+  "P03-20240216-185832-545",
+  "P03-20240216-185832-636",
+  "P03-20240216-185832-653",
+  "P03-20240216-185832-713",
+  "P03-20240216-185832-719"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

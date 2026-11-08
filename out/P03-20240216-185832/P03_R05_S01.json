@@ -1,0 +1,78 @@
+{
+ "overall_goal": "Combine flour, yeast, salt, and water in a bowl and mix them to form a dough",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Open the flour bag and measure flour into the bowl",
+   "action_ids": [
+    "P03-20240216-185832-816",
+    "P03-20240216-185832-817",
+    "P03-20240216-185832-818",
+    "P03-20240216-185832-819",
+    "P03-20240216-185832-820",
+    "P03-20240216-185832-821",
+    "P03-20240216-185832-822",
+    "P03-20240216-185832-823",
+    "P03-20240216-185832-829",
+    "P03-20240216-185832-830"
+   ],
+   "rationale": "The person retrieves the flour, uses scissors to open the new bag, and carefully pours the flour into the mixing bowl."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Prepare a cup of lukewarm water and reset the scale",
+   "action_ids": [
+    "P03-20240216-185832-861",
+    "P03-20240216-185832-862",
+    "P03-20240216-185832-863",
+    "P03-20240216-185832-864",
+    "P03-20240216-185832-865",
+    "P03-20240216-185832-866",
+    "P03-20240216-185832-867",
+    "P03-20240216-185832-868",
+    "P03-20240216-185832-869",
+    "P03-20240216-185832-870",
+    "P03-20240216-185832-871",
+    "P03-20240216-185832-872",
+    "P03-20240216-185832-873",
+    "P03-20240216-185832-874",
+    "P03-20240216-185832-875",
+    "P03-20240216-185832-876"
+   ],
+   "rationale": "The person fills a cup with water, repeatedly checks and adjusts the temperature until it is lukewarm, and ensures the scale is on."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Measure salt and yeast into the flour mixture",
+   "action_ids": [
+    "P03-20240216-185832-877",
+    "P03-20240216-185832-878",
+    "P03-20240216-185832-879",
+    "P03-20240216-185832-885",
+    "P03-20240216-185832-886",
+    "P03-20240216-185832-887",
+    "P03-20240216-185832-888",
+    "P03-20240216-185832-889",
+    "P03-20240216-185832-890"
+   ],
+   "rationale": "The person adds salt to the bowl, then retrieves a yeast sachet from a box, puts the box away, and pours the yeast into the bowl."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Pour the water into the bowl and stir the ingredients together",
+   "action_ids": [
+    "P03-20240216-185832-923",
+    "P03-20240216-185832-924",
+    "P03-20240216-185832-925",
+    "P03-20240216-185832-926",
+    "P03-20240216-185832-933"
+   ],
+   "rationale": "The person gets a wooden spoon, pours the previously prepared lukewarm water into the bowl, and vigorously stirs the mixture."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

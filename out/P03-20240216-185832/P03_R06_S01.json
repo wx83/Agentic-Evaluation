@@ -1,0 +1,99 @@
+{
+ "overall_goal": "Wash, dry, and arrange the kale on a baking tray",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve and arrange the baking tray and colander",
+   "action_ids": [
+    "P03-20240216-185832-1153",
+    "P03-20240216-185832-1154",
+    "P03-20240216-185832-1155",
+    "P03-20240216-185832-1156",
+    "P03-20240216-185832-1157",
+    "P03-20240216-185832-1158"
+   ],
+   "rationale": "The person fetches the necessary equipment, including a large baking tray and a plastic colander, and places them on the counter."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Inspect the kale and prepare the sink with water",
+   "action_ids": [
+    "P03-20240216-185832-1160",
+    "P03-20240216-185832-1161",
+    "P03-20240216-185832-1162",
+    "P03-20240216-185832-1163",
+    "P03-20240216-185832-1164",
+    "P03-20240216-185832-1165",
+    "P03-20240216-185832-1166"
+   ],
+   "rationale": "The person checks the kale's quality and sets up the colander in the sink while adjusting the tap water temperature."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Transfer kale from the bag to the colander",
+   "action_ids": [
+    "P03-20240216-185832-1167",
+    "P03-20240216-185832-1168",
+    "P03-20240216-185832-1170",
+    "P03-20240216-185832-1171",
+    "P03-20240216-185832-1172",
+    "P03-20240216-185832-1173",
+    "P03-20240216-185832-1174"
+   ],
+   "rationale": "The person pours and places the kale into the colander, picking up any leaves that spill into the sink."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Wash the kale and retrieve spilled leaves",
+   "action_ids": [
+    "P03-20240216-185832-1185",
+    "P03-20240216-185832-1186",
+    "P03-20240216-185832-1187",
+    "P03-20240216-185832-1188",
+    "P03-20240216-185832-1189",
+    "P03-20240216-185832-1190",
+    "P03-20240216-185832-1191",
+    "P03-20240216-185832-1192",
+    "P03-20240216-185832-1193",
+    "P03-20240216-185832-1194",
+    "P03-20240216-185832-1195",
+    "P03-20240216-185832-1196"
+   ],
+   "rationale": "The person fills the colander with water to wash the kale, repeatedly collecting and rinsing leaves that fall out."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Adjust water temperature and finish washing the kale",
+   "action_ids": [
+    "P03-20240216-185832-1197",
+    "P03-20240216-185832-1198",
+    "P03-20240216-185832-1199",
+    "P03-20240216-185832-1200",
+    "P03-20240216-185832-1201",
+    "P03-20240216-185832-1202",
+    "P03-20240216-185832-1203",
+    "P03-20240216-185832-1204",
+    "P03-20240216-185832-1205",
+    "P03-20240216-185832-1206"
+   ],
+   "rationale": "The person adjusts the water to be warmer and continues thoroughly washing the kale and rinsing their hands."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Dry the kale and spread it in the baking tray",
+   "action_ids": [
+    "P03-20240216-185832-1207",
+    "P03-20240216-185832-1209",
+    "P03-20240216-185832-1210"
+   ],
+   "rationale": "The person removes excess water from the colander, squeezes the kale dry, and distributes it evenly onto the baking tray."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P03-20240216-185832-1208"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

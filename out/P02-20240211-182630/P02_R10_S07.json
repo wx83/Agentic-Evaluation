@@ -1,0 +1,111 @@
+{
+ "overall_goal": "Assemble the kebab wraps with cheese, yoghurt, tomato salad, and hot sauce",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Prepare the cheese and yoghurt for the wraps",
+   "action_ids": [
+    "P02-20240211-182630-232",
+    "P02-20240211-182630-303",
+    "P02-20240211-182630-305",
+    "P02-20240211-182630-306",
+    "P02-20240211-182630-307",
+    "P02-20240211-182630-432"
+   ],
+   "rationale": "The person gets the cheese packet ready and stirs the yoghurt to ensure it is smooth before assembling the wraps."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Retrieve the kebab wraps from the oven",
+   "action_ids": [
+    "P02-20240211-182630-439",
+    "P02-20240211-182630-441",
+    "P02-20240211-182630-440",
+    "P02-20240211-182630-442",
+    "P02-20240211-182630-443",
+    "P02-20240211-182630-444",
+    "P02-20240211-182630-445"
+   ],
+   "rationale": "The person uses tongs to take the heated kebab wraps out of the oven and places them onto a plate."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Sprinkle cheese onto the kebab wraps",
+   "action_ids": [
+    "P02-20240211-182630-501",
+    "P02-20240211-182630-502",
+    "P02-20240211-182630-503",
+    "P02-20240211-182630-504",
+    "P02-20240211-182630-505",
+    "P02-20240211-182630-506",
+    "P02-20240211-182630-507",
+    "P02-20240211-182630-508",
+    "P02-20240211-182630-509",
+    "P02-20240211-182630-510",
+    "P02-20240211-182630-511",
+    "P02-20240211-182630-512"
+   ],
+   "rationale": "The person opens the packet of shredded cheese and sprinkles multiple handfuls over the wraps."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Drizzle yoghurt onto the kebab wraps",
+   "action_ids": [
+    "P02-20240211-182630-516",
+    "P02-20240211-182630-517",
+    "P02-20240211-182630-518",
+    "P02-20240211-182630-519",
+    "P02-20240211-182630-520",
+    "P02-20240211-182630-521",
+    "P02-20240211-182630-522",
+    "P02-20240211-182630-523",
+    "P02-20240211-182630-524",
+    "P02-20240211-182630-525",
+    "P02-20240211-182630-526",
+    "P02-20240211-182630-527",
+    "P02-20240211-182630-528",
+    "P02-20240211-182630-529",
+    "P02-20240211-182630-530"
+   ],
+   "rationale": "The person uses a tablespoon to scoop yoghurt from the bowl and drizzle it generously over the wraps."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Add tomato salad to the kebab wraps",
+   "action_ids": [
+    "P02-20240211-182630-536",
+    "P02-20240211-182630-537",
+    "P02-20240211-182630-538",
+    "P02-20240211-182630-539",
+    "P02-20240211-182630-540",
+    "P02-20240211-182630-541",
+    "P02-20240211-182630-542",
+    "P02-20240211-182630-543",
+    "P02-20240211-182630-544",
+    "P02-20240211-182630-545"
+   ],
+   "rationale": "The person scoops pickled onions and tomatoes from a bowl and places them onto the wraps."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Add hot sauce and fold the kebab wraps",
+   "action_ids": [
+    "P02-20240211-182630-549",
+    "P02-20240211-182630-553",
+    "P02-20240211-182630-554",
+    "P02-20240211-182630-555",
+    "P02-20240211-182630-560"
+   ],
+   "rationale": "The person squeezes hot sauce over the ingredients and folds the wraps to seal them."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P02-20240211-182630-302",
+  "P02-20240211-182630-304",
+  "P02-20240211-182630-552"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

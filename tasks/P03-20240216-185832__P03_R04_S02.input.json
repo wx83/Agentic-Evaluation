@@ -1,0 +1,883 @@
+{
+ "task_id": "P03-20240216-185832__P03_R04_S02",
+ "goal": "Fry the potatoes in oil, add salt, stir frequently, and split larger chunks",
+ "official_step": "Fry the potatoes on a medium-heat pan with abundant oil turning the potatoes frequently so that they don't burn. Split larger chunks with a spatula as they soften while cooking to ensure an even size of chunks. Add a pinch of salt while frying the potatoes.",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "P03-20240216-185832",
+ "recipe": "Roasted Kale (P03_R06)",
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Prepare the frying pan and add oil",
+   "t0": 1135.13,
+   "t1": 1537.16,
+   "action_ids": [
+    "P03-20240216-185832-490",
+    "P03-20240216-185832-491",
+    "P03-20240216-185832-492",
+    "P03-20240216-185832-637",
+    "P03-20240216-185832-638",
+    "P03-20240216-185832-639",
+    "P03-20240216-185832-640",
+    "P03-20240216-185832-645",
+    "P03-20240216-185832-646",
+    "P03-20240216-185832-647",
+    "P03-20240216-185832-648"
+   ],
+   "n_interruptions_gt60s": 1,
+   "method_e_goal_id": "E_g15",
+   "sound_cues": []
+  },
+  {
+   "idx": 2,
+   "text": "Retrieve salt and lid, and prepare workspace",
+   "t0": 1519.89,
+   "t1": 1557.11,
+   "action_ids": [
+    "P03-20240216-185832-641",
+    "P03-20240216-185832-642",
+    "P03-20240216-185832-643",
+    "P03-20240216-185832-644",
+    "P03-20240216-185832-654",
+    "P03-20240216-185832-655",
+    "P03-20240216-185832-656",
+    "P03-20240216-185832-657"
+   ],
+   "n_interruptions_gt60s": 0,
+   "method_e_goal_id": "E_g16",
+   "sound_cues": []
+  },
+  {
+   "idx": 3,
+   "text": "Stir potatoes and add salt",
+   "t0": 1560.09,
+   "t1": 1619.86,
+   "action_ids": [
+    "P03-20240216-185832-659",
+    "P03-20240216-185832-660",
+    "P03-20240216-185832-665",
+    "P03-20240216-185832-666",
+    "P03-20240216-185832-667",
+    "P03-20240216-185832-668",
+    "P03-20240216-185832-669",
+    "P03-20240216-185832-671",
+    "P03-20240216-185832-672",
+    "P03-20240216-185832-673",
+    "P03-20240216-185832-674",
+    "P03-20240216-185832-675",
+    "P03-20240216-185832-676",
+    "P03-20240216-185832-677",
+    "P03-20240216-185832-678",
+    "P03-20240216-185832-679"
+   ],
+   "n_interruptions_gt60s": 0,
+   "method_e_goal_id": "E_g17",
+   "sound_cues": [
+    "snd13715"
+   ]
+  },
+  {
+   "idx": 4,
+   "text": "Stir potatoes and cover with lid",
+   "t0": 1667.68,
+   "t1": 1772.98,
+   "action_ids": [
+    "P03-20240216-185832-714",
+    "P03-20240216-185832-715",
+    "P03-20240216-185832-716",
+    "P03-20240216-185832-717",
+    "P03-20240216-185832-718",
+    "P03-20240216-185832-747",
+    "P03-20240216-185832-748",
+    "P03-20240216-185832-749",
+    "P03-20240216-185832-750",
+    "P03-20240216-185832-751"
+   ],
+   "n_interruptions_gt60s": 0,
+   "method_e_goal_id": "E_g18",
+   "sound_cues": [
+    "snd13736",
+    "snd13737",
+    "snd13738",
+    "snd13739",
+    "snd13741"
+   ]
+  },
+  {
+   "idx": 5,
+   "text": "Stir potatoes and adjust heat",
+   "t0": 1829.43,
+   "t1": 1903.83,
+   "action_ids": [
+    "P03-20240216-185832-785",
+    "P03-20240216-185832-786",
+    "P03-20240216-185832-787",
+    "P03-20240216-185832-788",
+    "P03-20240216-185832-789",
+    "P03-20240216-185832-790",
+    "P03-20240216-185832-803",
+    "P03-20240216-185832-804",
+    "P03-20240216-185832-805",
+    "P03-20240216-185832-806"
+   ],
+   "n_interruptions_gt60s": 0,
+   "method_e_goal_id": "E_g19",
+   "sound_cues": [
+    "snd13780",
+    "snd13781",
+    "snd13783",
+    "snd13786"
+   ]
+  },
+  {
+   "idx": 6,
+   "text": "Stir potatoes and adjust heat again",
+   "t0": 2007.73,
+   "t1": 2161.34,
+   "action_ids": [
+    "P03-20240216-185832-853",
+    "P03-20240216-185832-854",
+    "P03-20240216-185832-855",
+    "P03-20240216-185832-856",
+    "P03-20240216-185832-857",
+    "P03-20240216-185832-900",
+    "P03-20240216-185832-901",
+    "P03-20240216-185832-902",
+    "P03-20240216-185832-903",
+    "P03-20240216-185832-904",
+    "P03-20240216-185832-905",
+    "P03-20240216-185832-906"
+   ],
+   "n_interruptions_gt60s": 1,
+   "method_e_goal_id": "E_g20",
+   "sound_cues": [
+    "snd13801",
+    "snd13802",
+    "snd13803",
+    "snd13805",
+    "snd13810",
+    "snd13813",
+    "snd13815",
+    "snd13816",
+    "snd13817",
+    "snd13820",
+    "snd13821",
+    "snd13833",
+    "snd13836"
+   ]
+  },
+  {
+   "idx": 7,
+   "text": "Stir potatoes and recover spilled chunks",
+   "t0": 2267.35,
+   "t1": 2297.78,
+   "action_ids": [
+    "P03-20240216-185832-936",
+    "P03-20240216-185832-937",
+    "P03-20240216-185832-938",
+    "P03-20240216-185832-939",
+    "P03-20240216-185832-940",
+    "P03-20240216-185832-941",
+    "P03-20240216-185832-942",
+    "P03-20240216-185832-943"
+   ],
+   "n_interruptions_gt60s": 0,
+   "method_e_goal_id": "E_g21",
+   "sound_cues": []
+  },
+  {
+   "idx": 8,
+   "text": "Stir potatoes and split chunks",
+   "t0": 2757.46,
+   "t1": 2968.42,
+   "action_ids": [
+    "P03-20240216-185832-1012",
+    "P03-20240216-185832-1013",
+    "P03-20240216-185832-1014",
+    "P03-20240216-185832-1015",
+    "P03-20240216-185832-1016",
+    "P03-20240216-185832-1045",
+    "P03-20240216-185832-1046",
+    "P03-20240216-185832-1047",
+    "P03-20240216-185832-1048",
+    "P03-20240216-185832-1106",
+    "P03-20240216-185832-1107",
+    "P03-20240216-185832-1108",
+    "P03-20240216-185832-1109"
+   ],
+   "n_interruptions_gt60s": 2,
+   "method_e_goal_id": "E_g22",
+   "sound_cues": [
+    "snd13943",
+    "snd13946",
+    "snd13947",
+    "snd13948",
+    "snd13960",
+    "snd13974",
+    "snd13979",
+    "snd13981",
+    "snd13982",
+    "snd13984",
+    "snd13999",
+    "snd14002",
+    "snd14004",
+    "snd14005",
+    "snd14006",
+    "snd14007",
+    "snd14008"
+   ]
+  },
+  {
+   "idx": 9,
+   "text": "Continue splitting chunks and stirring",
+   "t0": 3072.24,
+   "t1": 3318.51,
+   "action_ids": [
+    "P03-20240216-185832-1134",
+    "P03-20240216-185832-1135",
+    "P03-20240216-185832-1136",
+    "P03-20240216-185832-1137",
+    "P03-20240216-185832-1182",
+    "P03-20240216-185832-1183",
+    "P03-20240216-185832-1240",
+    "P03-20240216-185832-1241"
+   ],
+   "n_interruptions_gt60s": 2,
+   "method_e_goal_id": "E_g23",
+   "sound_cues": [
+    "snd14034",
+    "snd14093"
+   ]
+  }
+ ],
+ "source": {
+  "method": "E",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out/P03-20240216-185832/merged.json"
+ },
+ "sound_cues": [
+  {
+   "id": "snd13715",
+   "class": "beep",
+   "t0": 1605.69,
+   "t1": 1606.16,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13736",
+   "class": "beep",
+   "t0": 1731.02,
+   "t1": 1731.49,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13737",
+   "class": "beep",
+   "t0": 1735.64,
+   "t1": 1735.99,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13738",
+   "class": "beep",
+   "t0": 1736.39,
+   "t1": 1737.24,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13739",
+   "class": "beep",
+   "t0": 1738.57,
+   "t1": 1738.89,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13741",
+   "class": "sizzling / boiling",
+   "t0": 1742.84,
+   "t1": 1774.64,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13761",
+   "class": "beep",
+   "t0": 1804.39,
+   "t1": 1804.95,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13762",
+   "class": "beep",
+   "t0": 1806.51,
+   "t1": 1806.89,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13763",
+   "class": "beep",
+   "t0": 1808.96,
+   "t1": 1809.62,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13765",
+   "class": "beep",
+   "t0": 1811.29,
+   "t1": 1811.86,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13769",
+   "class": "beep",
+   "t0": 1819.35,
+   "t1": 1819.73,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13771",
+   "class": "beep",
+   "t0": 1821.56,
+   "t1": 1822.17,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13772",
+   "class": "beep",
+   "t0": 1825.59,
+   "t1": 1827.81,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13780",
+   "class": "beep",
+   "t0": 1868.16,
+   "t1": 1868.42,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13781",
+   "class": "beep",
+   "t0": 1869.31,
+   "t1": 1869.77,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13783",
+   "class": "beep",
+   "t0": 1871.37,
+   "t1": 1872.42,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13786",
+   "class": "beep",
+   "t0": 1881.22,
+   "t1": 1882.7,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13794",
+   "class": "sizzling / boiling",
+   "t0": 1947.24,
+   "t1": 1947.61,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13801",
+   "class": "beep",
+   "t0": 2049.96,
+   "t1": 2050.91,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13802",
+   "class": "beep",
+   "t0": 2051.71,
+   "t1": 2052.12,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13803",
+   "class": "beep",
+   "t0": 2052.96,
+   "t1": 2053.77,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13805",
+   "class": "beep",
+   "t0": 2054.07,
+   "t1": 2054.37,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13810",
+   "class": "beep",
+   "t0": 2075.33,
+   "t1": 2078.3,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13813",
+   "class": "beep",
+   "t0": 2082.48,
+   "t1": 2084.85,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13815",
+   "class": "beep",
+   "t0": 2090.8,
+   "t1": 2091.13,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13816",
+   "class": "beep",
+   "t0": 2092.85,
+   "t1": 2093.27,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13817",
+   "class": "beep",
+   "t0": 2093.99,
+   "t1": 2094.39,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13820",
+   "class": "beep",
+   "t0": 2096.61,
+   "t1": 2096.98,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13821",
+   "class": "beep",
+   "t0": 2097.63,
+   "t1": 2100.17,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13833",
+   "class": "sizzling / boiling",
+   "t0": 2127.04,
+   "t1": 2163.99,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13836",
+   "class": "sizzling / boiling",
+   "t0": 2157.81,
+   "t1": 2158.1,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13842",
+   "class": "beep",
+   "t0": 2172.09,
+   "t1": 2173.13,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13844",
+   "class": "beep",
+   "t0": 2174.82,
+   "t1": 2175.1,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13853",
+   "class": "beep",
+   "t0": 2222.13,
+   "t1": 2223.21,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13856",
+   "class": "beep",
+   "t0": 2237.16,
+   "t1": 2237.64,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13857",
+   "class": "beep",
+   "t0": 2238.25,
+   "t1": 2239.25,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13859",
+   "class": "beep",
+   "t0": 2249.46,
+   "t1": 2249.88,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13862",
+   "class": "beep",
+   "t0": 2263.18,
+   "t1": 2264.62,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13868",
+   "class": "beep",
+   "t0": 2304.54,
+   "t1": 2304.83,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13870",
+   "class": "beep",
+   "t0": 2312.02,
+   "t1": 2312.46,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13871",
+   "class": "beep",
+   "t0": 2313.24,
+   "t1": 2313.51,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13872",
+   "class": "beep",
+   "t0": 2317.74,
+   "t1": 2318.1,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13873",
+   "class": "beep",
+   "t0": 2321.02,
+   "t1": 2321.57,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13877",
+   "class": "beep",
+   "t0": 2324.17,
+   "t1": 2328.47,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13878",
+   "class": "beep",
+   "t0": 2329.14,
+   "t1": 2331.84,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13879",
+   "class": "beep",
+   "t0": 2333.14,
+   "t1": 2333.82,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13880",
+   "class": "beep",
+   "t0": 2335.82,
+   "t1": 2337.89,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13881",
+   "class": "beep",
+   "t0": 2343.69,
+   "t1": 2344.34,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13882",
+   "class": "beep",
+   "t0": 2345.04,
+   "t1": 2345.94,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13883",
+   "class": "beep",
+   "t0": 2349.61,
+   "t1": 2351.79,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13885",
+   "class": "beep",
+   "t0": 2371.62,
+   "t1": 2372.72,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13887",
+   "class": "beep",
+   "t0": 2396.41,
+   "t1": 2396.74,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13888",
+   "class": "beep",
+   "t0": 2402.11,
+   "t1": 2402.46,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13895",
+   "class": "beep",
+   "t0": 2515.96,
+   "t1": 2516.46,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13896",
+   "class": "beep",
+   "t0": 2519.58,
+   "t1": 2519.96,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13898",
+   "class": "beep",
+   "t0": 2594.24,
+   "t1": 2597.78,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13900",
+   "class": "beep",
+   "t0": 2599.53,
+   "t1": 2604.7,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13902",
+   "class": "beep",
+   "t0": 2606.82,
+   "t1": 2607.12,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13905",
+   "class": "beep",
+   "t0": 2611.81,
+   "t1": 2612.14,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13906",
+   "class": "beep",
+   "t0": 2614.95,
+   "t1": 2615.94,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13907",
+   "class": "beep",
+   "t0": 2628.63,
+   "t1": 2629.37,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13908",
+   "class": "beep",
+   "t0": 2630.05,
+   "t1": 2630.49,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13909",
+   "class": "beep",
+   "t0": 2631.6,
+   "t1": 2631.96,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13913",
+   "class": "beep",
+   "t0": 2689.01,
+   "t1": 2689.34,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13914",
+   "class": "beep",
+   "t0": 2690.17,
+   "t1": 2690.82,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13917",
+   "class": "beep",
+   "t0": 2695.92,
+   "t1": 2696.48,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13928",
+   "class": "sizzling / boiling",
+   "t0": 2723.49,
+   "t1": 2724.54,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13930",
+   "class": "beep",
+   "t0": 2725.88,
+   "t1": 2726.42,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13932",
+   "class": "beep",
+   "t0": 2729.71,
+   "t1": 2732.23,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13938",
+   "class": "beep",
+   "t0": 2741.16,
+   "t1": 2741.53,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd13943",
+   "class": "beep",
+   "t0": 2755.46,
+   "t1": 2755.82,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13946",
+   "class": "beep",
+   "t0": 2762.54,
+   "t1": 2763.48,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13947",
+   "class": "beep",
+   "t0": 2765.07,
+   "t1": 2765.49,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13948",
+   "class": "beep",
+   "t0": 2768.79,
+   "t1": 2769.44,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13960",
+   "class": "beep",
+   "t0": 2808.44,
+   "t1": 2808.91,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13974",
+   "class": "sizzling / boiling",
+   "t0": 2839.54,
+   "t1": 2855.08,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13979",
+   "class": "beep",
+   "t0": 2858.35,
+   "t1": 2858.93,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13981",
+   "class": "beep",
+   "t0": 2862.7,
+   "t1": 2863.39,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13982",
+   "class": "beep",
+   "t0": 2863.83,
+   "t1": 2864.54,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13984",
+   "class": "beep",
+   "t0": 2866.22,
+   "t1": 2867.54,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd13999",
+   "class": "beep",
+   "t0": 2929.99,
+   "t1": 2930.64,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd14002",
+   "class": "beep",
+   "t0": 2937.69,
+   "t1": 2938.49,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd14004",
+   "class": "beep",
+   "t0": 2943.1,
+   "t1": 2943.41,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd14005",
+   "class": "beep",
+   "t0": 2945.28,
+   "t1": 2945.61,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd14006",
+   "class": "beep",
+   "t0": 2945.98,
+   "t1": 2946.51,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd14007",
+   "class": "beep",
+   "t0": 2948.16,
+   "t1": 2948.77,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd14008",
+   "class": "beep",
+   "t0": 2949.61,
+   "t1": 2950.22,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd14034",
+   "class": "sizzling / boiling",
+   "t0": 3073.13,
+   "t1": 3092.4,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd14093",
+   "class": "sizzling / boiling",
+   "t0": 3307.59,
+   "t1": 3322.59,
+   "in_sub_goal": true
+  }
+ ]
+}

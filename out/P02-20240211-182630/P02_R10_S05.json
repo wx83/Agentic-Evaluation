@@ -1,0 +1,85 @@
+{
+ "overall_goal": "Drizzle the roasted mushrooms with sauce and roast them again",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Remove the mushrooms from the oven and uncover them",
+   "action_ids": [
+    "P02-20240211-182630-13",
+    "P02-20240211-182630-14",
+    "P02-20240211-182630-15",
+    "P02-20240211-182630-16",
+    "P02-20240211-182630-17",
+    "P02-20240211-182630-19",
+    "P02-20240211-182630-20",
+    "P02-20240211-182630-21",
+    "P02-20240211-182630-22",
+    "P02-20240211-182630-23",
+    "P02-20240211-182630-24",
+    "P02-20240211-182630-25",
+    "P02-20240211-182630-26",
+    "P02-20240211-182630-27",
+    "P02-20240211-182630-28",
+    "P02-20240211-182630-29"
+   ],
+   "rationale": "The person turns off the alarm, puts on an oven glove, takes the baking trays out of the oven, and removes the foil to uncover the mushrooms."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Prepare and pour the sauce over the mushrooms",
+   "action_ids": [
+    "P02-20240211-182630-4",
+    "P02-20240211-182630-5",
+    "P02-20240211-182630-32",
+    "P02-20240211-182630-36",
+    "P02-20240211-182630-37",
+    "P02-20240211-182630-38"
+   ],
+   "rationale": "The person stirs the sauce in the saucepan and then pours it evenly over the roasted mushrooms."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Cover the mushrooms and return them to the oven",
+   "action_ids": [
+    "P02-20240211-182630-40",
+    "P02-20240211-182630-41",
+    "P02-20240211-182630-42",
+    "P02-20240211-182630-43",
+    "P02-20240211-182630-44",
+    "P02-20240211-182630-45",
+    "P02-20240211-182630-46",
+    "P02-20240211-182630-47",
+    "P02-20240211-182630-48",
+    "P02-20240211-182630-51",
+    "P02-20240211-182630-49",
+    "P02-20240211-182630-50"
+   ],
+   "rationale": "The person places the foil back over the mushrooms, puts on the oven glove, places the trays back into the oven, and sets the timer for fifteen minutes."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Retrieve the baking trays from the oven after roasting",
+   "action_ids": [
+    "P02-20240211-182630-240",
+    "P02-20240211-182630-241",
+    "P02-20240211-182630-242",
+    "P02-20240211-182630-243",
+    "P02-20240211-182630-244",
+    "P02-20240211-182630-245",
+    "P02-20240211-182630-246",
+    "P02-20240211-182630-247",
+    "P02-20240211-182630-262",
+    "P02-20240211-182630-263",
+    "P02-20240211-182630-264"
+   ],
+   "rationale": "After the roasting time is complete, the person takes the baking trays out of the oven and manages their placement."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P02-20240211-182630-248"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

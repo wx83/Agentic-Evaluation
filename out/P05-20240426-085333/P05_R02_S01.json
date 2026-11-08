@@ -1,0 +1,63 @@
+{
+ "overall_goal": "Combine oats, milk, and water in a bowl and heat the mixture in the microwave.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Prepare the bowl and pour in the oats",
+   "action_ids": [
+    "P05-20240426-085333-7",
+    "P05-20240426-085333-17",
+    "P05-20240426-085333-18",
+    "P05-20240426-085333-21"
+   ],
+   "rationale": "The person places a bowl on the table, retrieves the oats, and pours them into the bowl."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Retrieve milk from the fridge and pour it into the bowl",
+   "action_ids": [
+    "P05-20240426-085333-24",
+    "P05-20240426-085333-25",
+    "P05-20240426-085333-26",
+    "P05-20240426-085333-27"
+   ],
+   "rationale": "The person gets milk from the fridge, opens it, and adds it to the oats."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Fill a glass with tap water and pour it into the bowl",
+   "action_ids": [
+    "P05-20240426-085333-33",
+    "P05-20240426-085333-34",
+    "P05-20240426-085333-35",
+    "P05-20240426-085333-36",
+    "P05-20240426-085333-37"
+   ],
+   "rationale": "The person uses a glass to collect water from the tap and adds it to the porridge mixture."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Place the bowl in the microwave and start heating",
+   "action_ids": [
+    "P05-20240426-085333-38",
+    "P05-20240426-085333-39",
+    "P05-20240426-085333-40",
+    "P05-20240426-085333-41",
+    "P05-20240426-085333-42",
+    "P05-20240426-085333-43",
+    "P05-20240426-085333-44",
+    "P05-20240426-085333-45",
+    "P05-20240426-085333-46"
+   ],
+   "rationale": "The person picks up the prepared bowl, opens the microwave, places the bowl inside, and sets the timer to cook the porridge."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P05-20240426-085333-19",
+  "P05-20240426-085333-20"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

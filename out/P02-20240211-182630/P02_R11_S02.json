@@ -1,0 +1,48 @@
+{
+ "overall_goal": "Cook sweetcorn in boiling water and drain the water",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve the sweetcorn from the freezer",
+   "action_ids": [
+    "P02-20240211-182630-153",
+    "P02-20240211-182630-154",
+    "P02-20240211-182630-155",
+    "P02-20240211-182630-156",
+    "P02-20240211-182630-157",
+    "P02-20240211-182630-158",
+    "P02-20240211-182630-159"
+   ],
+   "rationale": "The person grabs the sweetcorn from the freezer, closes the freezer and garage doors, and returns to the kitchen."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Open the sweetcorn bag and pour it into the saucepan",
+   "action_ids": [
+    "P02-20240211-182630-160",
+    "P02-20240211-182630-161",
+    "P02-20240211-182630-162",
+    "P02-20240211-182630-163"
+   ],
+   "rationale": "The person places the bag on the counter, removes the clip, and pours the sweetcorn into the saucepan to cook."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Drain the water from the saucepan",
+   "action_ids": [
+    "P02-20240211-182630-417",
+    "P02-20240211-182630-418",
+    "P02-20240211-182630-419",
+    "P02-20240211-182630-421",
+    "P02-20240211-182630-420",
+    "P02-20240211-182630-422"
+   ],
+   "rationale": "The person lifts the saucepan, adjusts the lid to leave a gap, pours out the hot water, and removes the lid."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

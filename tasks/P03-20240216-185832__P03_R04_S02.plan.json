@@ -1,0 +1,646 @@
+{
+ "task_id": "P03-20240216-185832__P03_R04_S02",
+ "prompt_hash": "10ef89158c",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-08T11:19:32",
+ "input": {
+  "task_id": "P03-20240216-185832__P03_R04_S02",
+  "goal": "Fry the potatoes in oil, add salt, stir frequently, and split larger chunks",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Prepare the frying pan and add oil"
+   },
+   {
+    "idx": 2,
+    "text": "Retrieve salt and lid, and prepare workspace"
+   },
+   {
+    "idx": 3,
+    "text": "Stir potatoes and add salt"
+   },
+   {
+    "idx": 4,
+    "text": "Stir potatoes and cover with lid"
+   },
+   {
+    "idx": 5,
+    "text": "Stir potatoes and adjust heat"
+   },
+   {
+    "idx": 6,
+    "text": "Stir potatoes and adjust heat again"
+   },
+   {
+    "idx": 7,
+    "text": "Stir potatoes and recover spilled chunks"
+   },
+   {
+    "idx": 8,
+    "text": "Stir potatoes and split chunks"
+   },
+   {
+    "idx": 9,
+    "text": "Continue splitting chunks and stirring"
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L1: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L1: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L2: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L2: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 9
+ },
+ "plan": {
+  "task_id": "P03-20240216-185832__P03_R04_S02",
+  "goal": "Fry the potatoes in oil, add salt, stir frequently, and split larger chunks",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "placement",
+      "description": "The frying pan is placed on the stove.",
+      "objects": [
+       "frying pan",
+       "stove"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "Prepares the pan for frying.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "Oil is poured from a bottle into the frying pan.",
+      "objects": [
+       "oil",
+       "bottle",
+       "frying pan"
+      ],
+      "verbs": [
+       "pour"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "Adds the frying medium to the pan.",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "placement",
+      "description": "The salt container is placed on the counter.",
+      "objects": [
+       "salt container",
+       "counter"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "object_recognition",
+       "spatial_near",
+       "spatial_side"
+      ],
+      "relevance": "Makes salt accessible for seasoning.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "placement",
+      "description": "The lid is placed on the counter.",
+      "objects": [
+       "lid",
+       "counter"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "object_recognition",
+       "spatial_near",
+       "spatial_side"
+      ],
+      "relevance": "Makes the lid accessible for covering the pan.",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "A spatula stirs the potatoes in the frying pan.",
+      "objects": [
+       "spatula",
+       "potatoes",
+       "frying pan"
+      ],
+      "verbs": [
+       "stir"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "Ensures even cooking of the potatoes.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "Salt is sprinkled from the salt container onto the potatoes.",
+      "objects": [
+       "salt",
+       "salt container",
+       "potatoes"
+      ],
+      "verbs": [
+       "sprinkle"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "Seasons the potatoes.",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 4,
+    "events": [
+     {
+      "event_id": "s4e1",
+      "sub_goal": 4,
+      "type": "action",
+      "description": "The spatula stirs the potatoes in the frying pan.",
+      "objects": [
+       "spatula",
+       "potatoes",
+       "frying pan"
+      ],
+      "verbs": [
+       "stir"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "Mixes the salt into the potatoes.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s4e2",
+      "sub_goal": 4,
+      "type": "state",
+      "description": "The lid is placed onto the frying pan.",
+      "objects": [
+       "lid",
+       "frying pan"
+      ],
+      "verbs": [
+       "place",
+       "cover"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "Traps heat to cook the potatoes faster.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s4e3",
+      "sub_goal": 4,
+      "type": "sound",
+      "description": "A clanking sound is heard as the lid contacts the frying pan.",
+      "objects": [
+       "lid",
+       "frying pan"
+      ],
+      "verbs": [
+       "clank"
+      ],
+      "skills": [
+       "sound_action_binding",
+       "sound_anchored_spatial_near"
+      ],
+      "relevance": "Indicates the pan is covered.",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 5,
+    "events": [
+     {
+      "event_id": "s5e1",
+      "sub_goal": 5,
+      "type": "state",
+      "description": "The lid is removed from the frying pan.",
+      "objects": [
+       "lid",
+       "frying pan"
+      ],
+      "verbs": [
+       "remove"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "Allows access to stir the potatoes.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s5e2",
+      "sub_goal": 5,
+      "type": "action",
+      "description": "The spatula stirs the potatoes.",
+      "objects": [
+       "spatula",
+       "potatoes"
+      ],
+      "verbs": [
+       "stir"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "Prevents the potatoes from burning.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s5e3",
+      "sub_goal": 5,
+      "type": "action",
+      "description": "The stove knob is turned to adjust the heat.",
+      "objects": [
+       "stove knob"
+      ],
+      "verbs": [
+       "turn",
+       "adjust"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "Changes the cooking temperature.",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 6,
+    "events": [
+     {
+      "event_id": "s6e1",
+      "sub_goal": 6,
+      "type": "action",
+      "description": "The spatula stirs the potatoes.",
+      "objects": [
+       "spatula",
+       "potatoes"
+      ],
+      "verbs": [
+       "stir"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "Continues to cook the potatoes evenly.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s6e2",
+      "sub_goal": 6,
+      "type": "action",
+      "description": "The stove knob is turned again.",
+      "objects": [
+       "stove knob"
+      ],
+      "verbs": [
+       "turn"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "Further adjusts the cooking temperature.",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 7,
+    "events": [
+     {
+      "event_id": "s7e1",
+      "sub_goal": 7,
+      "type": "action",
+      "description": "The spatula stirs the potatoes.",
+      "objects": [
+       "spatula",
+       "potatoes"
+      ],
+      "verbs": [
+       "stir"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "Keeps the potatoes moving in the pan.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s7e2",
+      "sub_goal": 7,
+      "type": "action",
+      "description": "A spilled potato chunk is picked up from the stove.",
+      "objects": [
+       "potato chunk",
+       "stove"
+      ],
+      "verbs": [
+       "pick"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "Retrieves food that fell out of the pan.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s7e3",
+      "sub_goal": 7,
+      "type": "placement",
+      "description": "The potato chunk is dropped back into the frying pan.",
+      "objects": [
+       "potato chunk",
+       "frying pan"
+      ],
+      "verbs": [
+       "drop"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "Returns the spilled food to cook.",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 8,
+    "events": [
+     {
+      "event_id": "s8e1",
+      "sub_goal": 8,
+      "type": "action",
+      "description": "The spatula stirs the potatoes.",
+      "objects": [
+       "spatula",
+       "potatoes"
+      ],
+      "verbs": [
+       "stir"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "Continues the frying process.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s8e2",
+      "sub_goal": 8,
+      "type": "action",
+      "description": "The spatula presses down on a large potato chunk to split it.",
+      "objects": [
+       "spatula",
+       "potato chunk"
+      ],
+      "verbs": [
+       "press",
+       "split"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "Breaks down large pieces for faster cooking.",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 9,
+    "events": [
+     {
+      "event_id": "s9e1",
+      "sub_goal": 9,
+      "type": "action",
+      "description": "The spatula splits another potato chunk.",
+      "objects": [
+       "spatula",
+       "potato chunk"
+      ],
+      "verbs": [
+       "split"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "Continues breaking down large pieces.",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e1",
+     "s3e2"
+    ],
+    "ask": "Where was the salt container picked up from?",
+    "answer_hint": "It was placed on the counter in the previous step."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s3e2",
+     "s4e1"
+    ],
+    "ask": "What ingredient is being mixed into the potatoes?",
+    "answer_hint": "Salt was added in the previous step."
+   },
+   {
+    "rel_id": "r3",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s4e2",
+     "s5e1"
+    ],
+    "ask": "What object is removed from the frying pan?",
+    "answer_hint": "The lid was placed on the pan in the previous step."
+   },
+   {
+    "rel_id": "r4",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s5e3",
+     "s6e2"
+    ],
+    "ask": "What appliance is being adjusted?",
+    "answer_hint": "The stove heat was adjusted in the previous step."
+   },
+   {
+    "rel_id": "r5",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s7e3",
+     "s8e2"
+    ],
+    "ask": "Where are the potato chunks being split?",
+    "answer_hint": "The spilled chunk was returned to the pan in the previous step."
+   },
+   {
+    "rel_id": "r6",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s8e2",
+     "s9e1"
+    ],
+    "ask": "What tool is used to split the chunks?",
+    "answer_hint": "The spatula was used to split a chunk in the previous step."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The pan is prepared, so the person decides to gather the remaining items like salt and lid before starting to fry."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The workspace is prepared, so the person decides to start stirring and seasoning the potatoes."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "Salt is mixed in, so the person decides to cover the pan to let the potatoes cook."
+   },
+   {
+    "idx": 5,
+    "real": true,
+    "why": "The person decides to check the potatoes and adjust the heat to prevent burning."
+   },
+   {
+    "idx": 6,
+    "real": true,
+    "why": "The person decides the heat is still not right and adjusts it again."
+   },
+   {
+    "idx": 7,
+    "real": true,
+    "why": "A potato chunk spills during stirring, prompting the decision to recover it."
+   },
+   {
+    "idx": 8,
+    "real": true,
+    "why": "The person notices large chunks while stirring and decides to split them."
+   },
+   {
+    "idx": 9,
+    "real": false,
+    "why": "Continuing to split chunks is just an extension of the previous action."
+   },
+   {
+    "idx": 10,
+    "real": true,
+    "why": "The potatoes are fully cooked and split, so the task is complete."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 1606,
+  "tok_out": 10959,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 13070,
+ "prompt_variant": "hdepic"
+}

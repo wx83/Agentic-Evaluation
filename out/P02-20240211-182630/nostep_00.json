@@ -1,0 +1,194 @@
+{
+ "overall_goal": "Manage cooking progress, wash dishes, and retrieve items from the garage freezer",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Check the recipe, adjust the hob, and check the oven",
+   "action_ids": [
+    "P02-20240211-182630-3",
+    "P02-20240211-182630-6",
+    "P02-20240211-182630-7",
+    "P02-20240211-182630-8",
+    "P02-20240211-182630-9",
+    "P02-20240211-182630-10",
+    "P02-20240211-182630-11",
+    "P02-20240211-182630-12",
+    "P02-20240211-182630-18",
+    "P02-20240211-182630-30",
+    "P02-20240211-182630-31",
+    "P02-20240211-182630-33",
+    "P02-20240211-182630-34",
+    "P02-20240211-182630-35",
+    "P02-20240211-182630-39"
+   ],
+   "rationale": "The person checks the recipe, adjusts the hob's heat, and checks the oven's progress."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Check the recipe and reset the oven timer",
+   "action_ids": [
+    "P02-20240211-182630-52",
+    "P02-20240211-182630-53",
+    "P02-20240211-182630-54",
+    "P02-20240211-182630-55",
+    "P02-20240211-182630-56",
+    "P02-20240211-182630-57",
+    "P02-20240211-182630-58",
+    "P02-20240211-182630-59",
+    "P02-20240211-182630-60"
+   ],
+   "rationale": "The person reads the recipe again and adjusts the oven timer accordingly."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Clear the sink and prepare the washing up bowl",
+   "action_ids": [
+    "P02-20240211-182630-61",
+    "P02-20240211-182630-62",
+    "P02-20240211-182630-63",
+    "P02-20240211-182630-64",
+    "P02-20240211-182630-65",
+    "P02-20240211-182630-66",
+    "P02-20240211-182630-67",
+    "P02-20240211-182630-68",
+    "P02-20240211-182630-69",
+    "P02-20240211-182630-70",
+    "P02-20240211-182630-71",
+    "P02-20240211-182630-72",
+    "P02-20240211-182630-73",
+    "P02-20240211-182630-74",
+    "P02-20240211-182630-75",
+    "P02-20240211-182630-76",
+    "P02-20240211-182630-77",
+    "P02-20240211-182630-78",
+    "P02-20240211-182630-79"
+   ],
+   "rationale": "The person removes items from the sink, disposes of a punnet, and fills the washing up bowl with hot soapy water."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Soak utensils and rinse the saucepan",
+   "action_ids": [
+    "P02-20240211-182630-80",
+    "P02-20240211-182630-81",
+    "P02-20240211-182630-82",
+    "P02-20240211-182630-83",
+    "P02-20240211-182630-84",
+    "P02-20240211-182630-85",
+    "P02-20240211-182630-86",
+    "P02-20240211-182630-87",
+    "P02-20240211-182630-88",
+    "P02-20240211-182630-89",
+    "P02-20240211-182630-90",
+    "P02-20240211-182630-91",
+    "P02-20240211-182630-92"
+   ],
+   "rationale": "The person places spoons and a knife into the washing up bowl to soak, and rinses the saucepan with hot water."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Wash the knives and large plastic spoon",
+   "action_ids": [
+    "P02-20240211-182630-94",
+    "P02-20240211-182630-95",
+    "P02-20240211-182630-96",
+    "P02-20240211-182630-97",
+    "P02-20240211-182630-98",
+    "P02-20240211-182630-99",
+    "P02-20240211-182630-100",
+    "P02-20240211-182630-101",
+    "P02-20240211-182630-102",
+    "P02-20240211-182630-103",
+    "P02-20240211-182630-104",
+    "P02-20240211-182630-105",
+    "P02-20240211-182630-106",
+    "P02-20240211-182630-107",
+    "P02-20240211-182630-108",
+    "P02-20240211-182630-109"
+   ],
+   "rationale": "The person uses a sponge to wash the paring knife, large plastic spoon, and chef's knife, placing them in the drying rack."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Clean the cutting board and dispose of food scraps",
+   "action_ids": [
+    "P02-20240211-182630-110",
+    "P02-20240211-182630-111",
+    "P02-20240211-182630-112",
+    "P02-20240211-182630-113",
+    "P02-20240211-182630-114",
+    "P02-20240211-182630-115",
+    "P02-20240211-182630-116",
+    "P02-20240211-182630-117",
+    "P02-20240211-182630-118",
+    "P02-20240211-182630-119",
+    "P02-20240211-182630-120",
+    "P02-20240211-182630-121"
+   ],
+   "rationale": "The person throws away food bits from the cutting board into the bin and then washes the board."
+  },
+  {
+   "goal_id": "e7",
+   "description": "Wash the mixing bowl and measuring jug",
+   "action_ids": [
+    "P02-20240211-182630-122",
+    "P02-20240211-182630-123",
+    "P02-20240211-182630-124",
+    "P02-20240211-182630-125",
+    "P02-20240211-182630-126",
+    "P02-20240211-182630-127",
+    "P02-20240211-182630-128",
+    "P02-20240211-182630-129",
+    "P02-20240211-182630-131",
+    "P02-20240211-182630-130",
+    "P02-20240211-182630-132",
+    "P02-20240211-182630-133",
+    "P02-20240211-182630-134",
+    "P02-20240211-182630-135",
+    "P02-20240211-182630-136",
+    "P02-20240211-182630-137",
+    "P02-20240211-182630-138",
+    "P02-20240211-182630-139"
+   ],
+   "rationale": "The person washes the large mixing bowl and measuring jug, placing them on the drying rack."
+  },
+  {
+   "goal_id": "e8",
+   "description": "Dry hands and open the garage freezer",
+   "action_ids": [
+    "P02-20240211-182630-140",
+    "P02-20240211-182630-141",
+    "P02-20240211-182630-142",
+    "P02-20240211-182630-143",
+    "P02-20240211-182630-144",
+    "P02-20240211-182630-145",
+    "P02-20240211-182630-146",
+    "P02-20240211-182630-147",
+    "P02-20240211-182630-148",
+    "P02-20240211-182630-149",
+    "P02-20240211-182630-150",
+    "P02-20240211-182630-151",
+    "P02-20240211-182630-152"
+   ],
+   "rationale": "The person dries their hands, retrieves a key to unlock the garage door, and opens the freezer inside."
+  },
+  {
+   "goal_id": "e9",
+   "description": "Seal the sweetcorn with a food clip",
+   "action_ids": [
+    "P02-20240211-182630-164",
+    "P02-20240211-182630-165"
+   ],
+   "rationale": "The person attaches a food clip to the sweetcorn to seal it."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P02-20240211-182630-1",
+  "P02-20240211-182630-2",
+  "P02-20240211-182630-93"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

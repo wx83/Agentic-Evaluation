@@ -1,0 +1,34 @@
+{
+ "overall_goal": "Transfer the dough to the counter and knead it into a ball",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Transfer the dough mixture onto the kitchen counter",
+   "action_ids": [
+    "P03-20240216-185832-953",
+    "P03-20240216-185832-954",
+    "P03-20240216-185832-955",
+    "P03-20240216-185832-956"
+   ],
+   "rationale": "The person handles the bowl and spoon to move the dough onto the work surface."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Knead the dough and shape it into a ball",
+   "action_ids": [
+    "P03-20240216-185832-960",
+    "P03-20240216-185832-963",
+    "P03-20240216-185832-966",
+    "P03-20240216-185832-967"
+   ],
+   "rationale": "The person repeatedly kneads the dough on the counter and finally shapes it into a resting ball."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P03-20240216-185832-961"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "overall_goal": "Perform various kitchen cleanup and preparation tasks",
+ "goals": [
+  {
+   "goal_id": "g1",
+   "description": "Cover the frying pan and wash hands",
+   "action_ids": [
+    "P03-20240216-185832-907",
+    "P03-20240216-185832-908",
+    "P03-20240216-185832-909",
+    "P03-20240216-185832-910",
+    "P03-20240216-185832-911",
+    "P03-20240216-185832-912",
+    "P03-20240216-185832-913",
+    "P03-20240216-185832-914",
+    "P03-20240216-185832-917"
+   ],
+   "rationale": "The person covers the frying pan with a lid and then washes and dries their hands."
+  },
+  {
+   "goal_id": "g2",
+   "description": "Clear the kitchen top and put away items",
+   "action_ids": [
+    "P03-20240216-185832-918",
+    "P03-20240216-185832-919",
+    "P03-20240216-185832-920",
+    "P03-20240216-185832-921",
+    "P03-20240216-185832-922",
+    "P03-20240216-185832-927",
+    "P03-20240216-185832-928",
+    "P03-20240216-185832-929",
+    "P03-20240216-185832-930",
+    "P03-20240216-185832-931",
+    "P03-20240216-185832-932",
+    "P03-20240216-185832-957",
+    "P03-20240216-185832-958",
+    "P03-20240216-185832-959"
+   ],
+   "rationale": "The person clears the kitchen top by putting away a cup, moving bowls, and interacting with the scale and cupboards."
+  },
+  {
+   "goal_id": "g3",
+   "description": "Check the frying pan and wipe the kitchen top",
+   "action_ids": [
+    "P03-20240216-185832-934",
+    "P03-20240216-185832-935",
+    "P03-20240216-185832-944",
+    "P03-20240216-185832-945",
+    "P03-20240216-185832-946",
+    "P03-20240216-185832-947",
+    "P03-20240216-185832-948",
+    "P03-20240216-185832-949",
+    "P03-20240216-185832-950",
+    "P03-20240216-185832-951",
+    "P03-20240216-185832-952"
+   ],
+   "rationale": "The person checks the frying pan, taps the spatula, and wipes oil off their hands and the kitchen top."
+  },
+  {
+   "goal_id": "g4",
+   "description": "Turn off the hob and check the potatoes",
+   "action_ids": [
+    "P03-20240216-185832-961",
+    "P03-20240216-185832-962",
+    "P03-20240216-185832-964",
+    "P03-20240216-185832-965"
+   ],
+   "rationale": "The person turns off the hob and lifts the lid to check the potatoes in the frying pan."
+  },
+  {
+   "goal_id": "g5",
+   "description": "Wash hands after kneading dough",
+   "action_ids": [
+    "P03-20240216-185832-968",
+    "P03-20240216-185832-969",
+    "P03-20240216-185832-970",
+    "P03-20240216-185832-971",
+    "P03-20240216-185832-972",
+    "P03-20240216-185832-973",
+    "P03-20240216-185832-974"
+   ],
+   "rationale": "The person washes and dries their hands to remove pizza dough residue."
+  },
+  {
+   "goal_id": "g6",
+   "description": "Clear items from the bottom cupboard to access the plastic container",
+   "action_ids": [
+    "P03-20240216-185832-975",
+    "P03-20240216-185832-976",
+    "P03-20240216-185832-977",
+    "P03-20240216-185832-978",
+    "P03-20240216-185832-979",
+    "P03-20240216-185832-980",
+    "P03-20240216-185832-981",
+    "P03-20240216-185832-982",
+    "P03-20240216-185832-983"
+   ],
+   "rationale": "The person rearranges items in the bottom cupboard to reach a plastic box."
+  },
+  {
+   "goal_id": "g7",
+   "description": "Retrieve the plastic container and reorganize the cupboard",
+   "action_ids": [
+    "P03-20240216-185832-984",
+    "P03-20240216-185832-985",
+    "P03-20240216-185832-986",
+    "P03-20240216-185832-987",
+    "P03-20240216-185832-988",
+    "P03-20240216-185832-989",
+    "P03-20240216-185832-990",
+    "P03-20240216-185832-991",
+    "P03-20240216-185832-992",
+    "P03-20240216-185832-993",
+    "P03-20240216-185832-994",
+    "P03-20240216-185832-995"
+   ],
+   "rationale": "The person retrieves the plastic container and its lid, reorganizes the cupboard, and places the container on the kitchen top."
+  },
+  {
+   "goal_id": "g8",
+   "description": "Retrieve dough scraper and cover the pizza dough",
+   "action_ids": [
+    "P03-20240216-185832-996",
+    "P03-20240216-185832-997",
+    "P03-20240216-185832-998",
+    "P03-20240216-185832-999",
+    "P03-20240216-185832-1000",
+    "P03-20240216-185832-1001",
+    "P03-20240216-185832-1002",
+    "P03-20240216-185832-1003",
+    "P03-20240216-185832-1004",
+    "P03-20240216-185832-1005"
+   ],
+   "rationale": "The person retrieves a dough scraper to move the pizza dough and covers it with a plastic box."
+  },
+  {
+   "goal_id": "g9",
+   "description": "Resume cooking potatoes and cover the pan",
+   "action_ids": [
+    "P03-20240216-185832-1006",
+    "P03-20240216-185832-1007",
+    "P03-20240216-185832-1008",
+    "P03-20240216-185832-1009",
+    "P03-20240216-185832-1010",
+    "P03-20240216-185832-1011",
+    "P03-20240216-185832-1017",
+    "P03-20240216-185832-1018",
+    "P03-20240216-185832-1019",
+    "P03-20240216-185832-1020",
+    "P03-20240216-185832-1021",
+    "P03-20240216-185832-1022"
+   ],
+   "rationale": "The person turns the hob back on, covers the frying pan, and dries their hands."
+  },
+  {
+   "goal_id": "g10",
+   "description": "Check the frying pan and dry hands",
+   "action_ids": [
+    "P03-20240216-185832-1043",
+    "P03-20240216-185832-1044",
+    "P03-20240216-185832-1049",
+    "P03-20240216-185832-1050",
+    "P03-20240216-185832-1051",
+    "P03-20240216-185832-1052",
+    "P03-20240216-185832-1053",
+    "P03-20240216-185832-1054",
+    "P03-20240216-185832-1055",
+    "P03-20240216-185832-1056",
+    "P03-20240216-185832-1057"
+   ],
+   "rationale": "The person checks the frying pan again, taps the spatula, and dries their hands."
+  },
+  {
+   "goal_id": "g11",
+   "description": "Dispose of trash and prepare the food waste bin",
+   "action_ids": [
+    "P03-20240216-185832-1061",
+    "P03-20240216-185832-1062",
+    "P03-20240216-185832-1063",
+    "P03-20240216-185832-1064",
+    "P03-20240216-185832-1065",
+    "P03-20240216-185832-1066",
+    "P03-20240216-185832-1067",
+    "P03-20240216-185832-1068",
+    "P03-20240216-185832-1069",
+    "P03-20240216-185832-1070"
+   ],
+   "rationale": "The person disposes of a paper bag piece into the recycling bin and retrieves the food waste bin."
+  },
+  {
+   "goal_id": "g12",
+   "description": "Dispose of eggshell and wash hands",
+   "action_ids": [
+    "P03-20240216-185832-1071",
+    "P03-20240216-185832-1096",
+    "P03-20240216-185832-1097",
+    "P03-20240216-185832-1098",
+    "P03-20240216-185832-1099",
+    "P03-20240216-185832-1100"
+   ],
+   "rationale": "The person disposes of an eggshell into the food waste bin and washes their hands."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P03-20240216-185832-915",
+  "P03-20240216-185832-916",
+  "P03-20240216-185832-1023",
+  "P03-20240216-185832-1058",
+  "P03-20240216-185832-1060"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

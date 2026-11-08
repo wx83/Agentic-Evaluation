@@ -1,0 +1,208 @@
+{
+ "overall_goal": "Perform various kitchen tasks including storing sweetcorn, washing cutlery, retrieving ingredients, and managing baking trays.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Put the sweetcorn away in the freezer.",
+   "action_ids": [
+    "P02-20240211-182630-166",
+    "P02-20240211-182630-176",
+    "P02-20240211-182630-177",
+    "P02-20240211-182630-178",
+    "P02-20240211-182630-179",
+    "P02-20240211-182630-180",
+    "P02-20240211-182630-181",
+    "P02-20240211-182630-182",
+    "P02-20240211-182630-183",
+    "P02-20240211-182630-184",
+    "P02-20240211-182630-185",
+    "P02-20240211-182630-186",
+    "P02-20240211-182630-187",
+    "P02-20240211-182630-188",
+    "P02-20240211-182630-189",
+    "P02-20240211-182630-190",
+    "P02-20240211-182630-191"
+   ],
+   "rationale": "The person takes the bag of sweetcorn to the garage and places it in the freezer drawer."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Prepare and monitor the saucepan of sweetcorn.",
+   "action_ids": [
+    "P02-20240211-182630-172",
+    "P02-20240211-182630-173",
+    "P02-20240211-182630-192",
+    "P02-20240211-182630-284",
+    "P02-20240211-182630-313"
+   ],
+   "rationale": "The person places the saucepan on the hob, turns it on, and later adjusts it and checks the boiling sweetcorn."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Wash the cutlery.",
+   "action_ids": [
+    "P02-20240211-182630-193",
+    "P02-20240211-182630-194",
+    "P02-20240211-182630-195",
+    "P02-20240211-182630-196",
+    "P02-20240211-182630-197",
+    "P02-20240211-182630-198",
+    "P02-20240211-182630-199",
+    "P02-20240211-182630-200",
+    "P02-20240211-182630-201",
+    "P02-20240211-182630-202",
+    "P02-20240211-182630-203",
+    "P02-20240211-182630-204",
+    "P02-20240211-182630-205",
+    "P02-20240211-182630-206",
+    "P02-20240211-182630-207",
+    "P02-20240211-182630-208",
+    "P02-20240211-182630-209",
+    "P02-20240211-182630-210",
+    "P02-20240211-182630-211",
+    "P02-20240211-182630-212",
+    "P02-20240211-182630-213",
+    "P02-20240211-182630-214"
+   ],
+   "rationale": "The person uses a sponge to wash multiple knives, tablespoons, and teaspoons in the washing up bowl."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Dry hands and clean up the sink area.",
+   "action_ids": [
+    "P02-20240211-182630-215",
+    "P02-20240211-182630-216",
+    "P02-20240211-182630-217",
+    "P02-20240211-182630-221",
+    "P02-20240211-182630-218",
+    "P02-20240211-182630-219",
+    "P02-20240211-182630-220",
+    "P02-20240211-182630-223"
+   ],
+   "rationale": "The person shakes off excess water, squeezes the sponge, and dries their hands with a towel."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Retrieve ingredients from the fridge.",
+   "action_ids": [
+    "P02-20240211-182630-226",
+    "P02-20240211-182630-227",
+    "P02-20240211-182630-229",
+    "P02-20240211-182630-230",
+    "P02-20240211-182630-231",
+    "P02-20240211-182630-233",
+    "P02-20240211-182630-234",
+    "P02-20240211-182630-235"
+   ],
+   "rationale": "The person opens the fridge to take out kebab wraps and a bowl of yogurt, moving other jars out of the way."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Remove and discard foil from the mushrooms.",
+   "action_ids": [
+    "P02-20240211-182630-238",
+    "P02-20240211-182630-239",
+    "P02-20240211-182630-248",
+    "P02-20240211-182630-249",
+    "P02-20240211-182630-251",
+    "P02-20240211-182630-252",
+    "P02-20240211-182630-250",
+    "P02-20240211-182630-253",
+    "P02-20240211-182630-254",
+    "P02-20240211-182630-255",
+    "P02-20240211-182630-256",
+    "P02-20240211-182630-257"
+   ],
+   "rationale": "The person handles the hot mushroom dish with oven gloves, peels back the foil, and throws it in the bin."
+  },
+  {
+   "goal_id": "e7",
+   "description": "Handle the baking tray and set the oven timer.",
+   "action_ids": [
+    "P02-20240211-182630-258",
+    "P02-20240211-182630-259",
+    "P02-20240211-182630-260",
+    "P02-20240211-182630-261",
+    "P02-20240211-182630-265",
+    "P02-20240211-182630-266",
+    "P02-20240211-182630-267",
+    "P02-20240211-182630-268",
+    "P02-20240211-182630-269",
+    "P02-20240211-182630-270"
+   ],
+   "rationale": "The person puts on oven gloves to move the baking tray and sets the timer on the oven."
+  },
+  {
+   "goal_id": "e8",
+   "description": "Remove and discard cling film from the yogurt.",
+   "action_ids": [
+    "P02-20240211-182630-285",
+    "P02-20240211-182630-286",
+    "P02-20240211-182630-298",
+    "P02-20240211-182630-309",
+    "P02-20240211-182630-310",
+    "P02-20240211-182630-311"
+   ],
+   "rationale": "The person takes the cling film off the yogurt bowl, scrunches it up, and throws it in the bin."
+  },
+  {
+   "goal_id": "e9",
+   "description": "Dry a tablespoon and manage the towels.",
+   "action_ids": [
+    "P02-20240211-182630-287",
+    "P02-20240211-182630-288",
+    "P02-20240211-182630-289",
+    "P02-20240211-182630-290",
+    "P02-20240211-182630-291",
+    "P02-20240211-182630-292",
+    "P02-20240211-182630-293",
+    "P02-20240211-182630-294",
+    "P02-20240211-182630-295"
+   ],
+   "rationale": "The person retrieves a washed tablespoon, dries it with a tea towel, and reorganizes the towels on the radiator."
+  },
+  {
+   "goal_id": "e10",
+   "description": "Retrieve cheese from the fridge.",
+   "action_ids": [
+    "P02-20240211-182630-299",
+    "P02-20240211-182630-300",
+    "P02-20240211-182630-301",
+    "P02-20240211-182630-302",
+    "P02-20240211-182630-304"
+   ],
+   "rationale": "The person opens the fridge, pulls out the yogurt to reach the cheese, and then closes the door."
+  },
+  {
+   "goal_id": "e11",
+   "description": "Clean food scraps from the countertop.",
+   "action_ids": [
+    "P02-20240211-182630-314",
+    "P02-20240211-182630-315",
+    "P02-20240211-182630-316",
+    "P02-20240211-182630-317"
+   ],
+   "rationale": "The person scrapes leftover food bits from the counter and disposes of them in the food bin."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P02-20240211-182630-174",
+  "P02-20240211-182630-175",
+  "P02-20240211-182630-222",
+  "P02-20240211-182630-224",
+  "P02-20240211-182630-225",
+  "P02-20240211-182630-271",
+  "P02-20240211-182630-272",
+  "P02-20240211-182630-273",
+  "P02-20240211-182630-296",
+  "P02-20240211-182630-297",
+  "P02-20240211-182630-308",
+  "P02-20240211-182630-312",
+  "P02-20240211-182630-318",
+  "P02-20240211-182630-319"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

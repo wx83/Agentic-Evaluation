@@ -1,0 +1,54 @@
+{
+ "overall_goal": "Pour eggs over the cooked potatoes and onions and cook the omelette evenly on low heat",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Pour the eggs and distribute them evenly over the potatoes and onions",
+   "action_ids": [
+    "P03-20240216-185832-1449",
+    "P03-20240216-185832-1450",
+    "P03-20240216-185832-1451",
+    "P03-20240216-185832-1452",
+    "P03-20240216-185832-1453",
+    "P03-20240216-185832-1454",
+    "P03-20240216-185832-1455",
+    "P03-20240216-185832-1456",
+    "P03-20240216-185832-1457"
+   ],
+   "rationale": "The person pours the eggs into the pan, clears the empty bowl, and uses the spatula and pan tilting to ensure the liquid egg covers the mixture evenly."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Lower the heat and compress the omelette mixture to cook evenly",
+   "action_ids": [
+    "P03-20240216-185832-1458",
+    "P03-20240216-185832-1459",
+    "P03-20240216-185832-1460",
+    "P03-20240216-185832-1461",
+    "P03-20240216-185832-1462",
+    "P03-20240216-185832-1463",
+    "P03-20240216-185832-1464",
+    "P03-20240216-185832-1465"
+   ],
+   "rationale": "The person reduces the hob heat to prevent burning, then continues to pat down the mixture and tilt the pan to distribute the cooking eggs."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Clean the spatula and loosen the edges of the omelette to prevent sticking",
+   "action_ids": [
+    "P03-20240216-185832-1466",
+    "P03-20240216-185832-1467",
+    "P03-20240216-185832-1468",
+    "P03-20240216-185832-1470",
+    "P03-20240216-185832-1471",
+    "P03-20240216-185832-1472"
+   ],
+   "rationale": "The person scrapes food residue off the spatula, pats the mixture again, and runs the spatula around the edges of the pan to ensure the omelette does not stick."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

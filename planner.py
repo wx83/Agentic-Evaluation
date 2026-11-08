@@ -8,21 +8,16 @@ build_input / validate 与 pyramid2 `sg.py` 一致;skill 与 relation 类型 = v
 
 用法:
   export NVIDIA_API_KEY=...        # 默认走 NVIDIA 网关(与 pyramid2 相同);或 --backend openrouter + OPENROUTER_API_KEY
-  python3 planner.py examples/hdepic_task61.input.json -o out.json
-  python3 planner.py --validate-only out.json examples/hdepic_task61.input.json      # 只跑 validate
-  python3 planner.py examples/aea_strawberry.input.json --prompt aea_single          # AEA 单人;两人录像用 --prompt aea_duo
+  python3 planner.py tasks/<task_id>.input.json -o tasks/<task_id>.plan.json
+  python3 planner.py --validate-only tasks/<task_id>.plan.json tasks/<task_id>.input.json      # 只跑 validate
 输入 JSON 最少要有 {"task_id", "goal", "sub_goals": [{"idx": 1, "text": "..."}]};可选 "annotated_events"(AEA 用)。
-HD-EPIC 的 task input 可用 make_hdepic_task.py 从原始标注生成。
+HD-EPIC 的 task input 由 method_e.py 的 merged.json 经 task_from_method_e.py 生成。
 """
 import json, hashlib, time, re, sys, os, argparse, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PROMPTS = {   # same planner, one system prompt per dataset
-    "hdepic": HERE / "prompts" / "hdepic.md",           # HD-EPIC
-    "aea_single": HERE / "prompts" / "aea_single.md",   # AEA single-person recordings
-    "aea_duo": HERE / "prompts" / "aea_duo.md",         # AEA two-person recordings (sub-goals carry annotated_events)
-}
+PROMPTS = {"hdepic": HERE / "prompts" / "hdepic.md"}   # --prompt 也可以给一个 prompt 文件路径
 PROMPT = PROMPTS["hdepic"]
 BACKENDS = {"nvidia": ("https://inference-api.nvidia.com/v1", "NVIDIA_API_KEY", "gcp/google/gemini-3.1-pro-preview"),
             "openrouter": ("https://openrouter.ai/api/v1", "OPENROUTER_API_KEY", "google/gemini-3.1-pro-preview")}
@@ -166,7 +161,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("input"); ap.add_argument("-o", "--out"); ap.add_argument("--model", help="default depends on --backend")
     ap.add_argument("--backend", default=DEFAULT_BACKEND, choices=list(BACKENDS))
     ap.add_argument("--skills", help="comma list; default = all skills in SKILL_DEFS + L3 relation skills"); ap.add_argument("--validate-only", metavar="OUTPUT_JSON")
-    ap.add_argument("--prompt", default="hdepic", help="hdepic | aea_single | aea_duo, or a path to a prompt .md (default hdepic)")
+    ap.add_argument("--prompt", default="hdepic", help="hdepic, or a path to a prompt .md")
     a = ap.parse_args()
     task = json.load(open(a.input))
     if a.validate_only:

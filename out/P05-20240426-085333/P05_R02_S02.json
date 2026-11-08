@@ -1,0 +1,55 @@
+{
+ "overall_goal": "Stir the porridge and microwave it for additional time.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Stir the porridge and set the microwave for another minute.",
+   "action_ids": [
+    "P05-20240426-085333-126",
+    "P05-20240426-085333-127",
+    "P05-20240426-085333-128",
+    "P05-20240426-085333-129",
+    "P05-20240426-085333-130",
+    "P05-20240426-085333-131",
+    "P05-20240426-085333-132",
+    "P05-20240426-085333-133",
+    "P05-20240426-085333-134"
+   ],
+   "rationale": "The person opens the microwave, stirs the porridge, closes the door, and adds a minute to the timer."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Stir the porridge again and add another minute to the microwave.",
+   "action_ids": [
+    "P05-20240426-085333-162",
+    "P05-20240426-085333-163",
+    "P05-20240426-085333-164",
+    "P05-20240426-085333-165",
+    "P05-20240426-085333-166"
+   ],
+   "rationale": "The person repeats the process of opening the microwave, stirring the porridge, and microwaving it for an additional minute."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Remove the hot porridge from the microwave and give it a final stir.",
+   "action_ids": [
+    "P05-20240426-085333-185",
+    "P05-20240426-085333-186",
+    "P05-20240426-085333-187",
+    "P05-20240426-085333-188",
+    "P05-20240426-085333-189",
+    "P05-20240426-085333-190",
+    "P05-20240426-085333-191",
+    "P05-20240426-085333-192",
+    "P05-20240426-085333-193",
+    "P05-20240426-085333-194"
+   ],
+   "rationale": "The person opens the microwave, carefully takes out the hot bowl, places it on the counter, and stirs the porridge."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

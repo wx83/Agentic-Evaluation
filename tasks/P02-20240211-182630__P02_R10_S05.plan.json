@@ -1,0 +1,349 @@
+{
+ "task_id": "P02-20240211-182630__P02_R10_S05",
+ "prompt_hash": "a8213a0036",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-08T11:06:22",
+ "input": {
+  "task_id": "P02-20240211-182630__P02_R10_S05",
+  "goal": "Drizzle the roasted mushrooms with sauce and roast them again",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Prepare and pour the sauce over the mushrooms"
+   },
+   {
+    "idx": 2,
+    "text": "Remove the mushrooms from the oven and uncover them"
+   },
+   {
+    "idx": 3,
+    "text": "Cover the mushrooms and return them to the oven"
+   },
+   {
+    "idx": 4,
+    "text": "Retrieve the baking trays from the oven after roasting"
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L1: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L1: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L2: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L2: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 4
+ },
+ "plan": {
+  "task_id": "P02-20240211-182630__P02_R10_S05",
+  "goal": "Drizzle the roasted mushrooms with sauce and roast them again",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The person mixes the sauce in a bowl.",
+      "objects": [
+       "sauce",
+       "bowl"
+      ],
+      "verbs": [
+       "mix"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "The sauce must be prepared before it can be poured.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The person pours the sauce from the bowl over the mushrooms.",
+      "objects": [
+       "sauce",
+       "bowl",
+       "mushrooms"
+      ],
+      "verbs": [
+       "pour"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "The mushrooms need to be coated in the sauce for flavor.",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "state",
+      "description": "The person opens the oven door.",
+      "objects": [
+       "oven door"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "The oven must be opened to access the food inside.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person removes the baking tray with mushrooms from the oven.",
+      "objects": [
+       "baking tray",
+       "mushrooms",
+       "oven"
+      ],
+      "verbs": [
+       "remove"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "The tray must be taken out to safely handle the mushrooms.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e3",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person takes the cover off the baking tray.",
+      "objects": [
+       "cover",
+       "baking tray"
+      ],
+      "verbs": [
+       "take"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "The mushrooms must be uncovered to expose them.",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person places the cover back onto the baking tray.",
+      "objects": [
+       "cover",
+       "baking tray"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "The mushrooms need to be covered again for the next roasting phase.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person puts the baking tray back into the oven.",
+      "objects": [
+       "baking tray",
+       "oven"
+      ],
+      "verbs": [
+       "put"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "The tray must be returned to the heat source to continue cooking.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e3",
+      "sub_goal": 3,
+      "type": "state",
+      "description": "The person closes the oven door.",
+      "objects": [
+       "oven door"
+      ],
+      "verbs": [
+       "close"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "The oven must be closed to trap the heat for roasting.",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 4,
+    "events": [
+     {
+      "event_id": "s4e1",
+      "sub_goal": 4,
+      "type": "state",
+      "description": "The person opens the oven door.",
+      "objects": [
+       "oven door"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "The oven must be opened to retrieve the finished dish.",
+      "source_ids": []
+     },
+     {
+      "event_id": "s4e2",
+      "sub_goal": 4,
+      "type": "action",
+      "description": "The person pulls the baking trays out of the oven.",
+      "objects": [
+       "baking trays",
+       "oven"
+      ],
+      "verbs": [
+       "pull"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "The roasted mushrooms must be removed from the heat to stop cooking.",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e3",
+     "s3e1"
+    ],
+    "ask": "What object is placed onto the baking tray?",
+    "answer_hint": "The cover that was removed from the tray in the previous step."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e2",
+     "s3e2"
+    ],
+    "ask": "What is put into the oven?",
+    "answer_hint": "The baking tray with mushrooms that was taken out earlier."
+   },
+   {
+    "rel_id": "r3",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s3e3",
+     "s4e1"
+    ],
+    "ask": "What is the state of the oven door right before the person retrieves the trays?",
+    "answer_hint": "The door was closed after the trays were returned to the oven."
+   },
+   {
+    "rel_id": "r4",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s3e2",
+     "s4e2"
+    ],
+    "ask": "What is pulled out of the oven?",
+    "answer_hint": "The baking trays that were placed inside for the second roasting."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The person decides it is time to interrupt the initial roasting to uncover the mushrooms."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The person decides the mushrooms are ready to be covered and roasted again."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "The person decides the final roasting time is complete, possibly prompted by a timer or visual check."
+   },
+   {
+    "idx": 5,
+    "real": true,
+    "why": "The person decides the dish is fully cooked and the roasting task is finished."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 1522,
+  "tok_out": 4764,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 7155,
+ "prompt_variant": "hdepic"
+}

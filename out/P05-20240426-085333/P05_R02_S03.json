@@ -1,0 +1,55 @@
+{
+ "overall_goal": "Prepare and chop a banana",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Fetch a banana and place it on a plate",
+   "action_ids": [
+    "P05-20240426-085333-136",
+    "P05-20240426-085333-141",
+    "P05-20240426-085333-142",
+    "P05-20240426-085333-143",
+    "P05-20240426-085333-144"
+   ],
+   "rationale": "The person sets up a plate on the counter, breaks a single banana off a bunch, and places it on the plate."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Retrieve a knife from the drawer",
+   "action_ids": [
+    "P05-20240426-085333-145",
+    "P05-20240426-085333-146",
+    "P05-20240426-085333-147",
+    "P05-20240426-085333-148"
+   ],
+   "rationale": "The person opens the cutlery drawer, takes out a knife, and closes the drawer to prepare for cutting."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Peel the banana",
+   "action_ids": [
+    "P05-20240426-085333-149",
+    "P05-20240426-085333-150",
+    "P05-20240426-085333-151",
+    "P05-20240426-085333-152",
+    "P05-20240426-085333-153",
+    "P05-20240426-085333-154"
+   ],
+   "rationale": "The person uses the knife to cut the ends off the banana and removes the peel before setting it back down."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Chop the banana into slices",
+   "action_ids": [
+    "P05-20240426-085333-169",
+    "P05-20240426-085333-170"
+   ],
+   "rationale": "The person picks up the peeled banana and uses the knife to chop it into slices."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}
