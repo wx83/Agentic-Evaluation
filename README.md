@@ -1,6 +1,6 @@
 # Scope planner(最新版):Method E → expected-event planner
 
-把 HD-EPIC 一段录像拆成 **goal → sub-goal**:goal = 官方 recipe step(数据集自带的 ground truth),sub-goal = Gemini 在这个 step 里拆出来的小目标。pyramid2 就用这个结构出题。
+把 HD-EPIC 一段录像拆成 **goal → sub-goal**:段 = 官方 recipe step(数据集自带的 ground truth),sub-goal = Gemini 在这个 step 里拆出来的小目标;然后 expected-event planner 给每个 sub-goal 写出必然发生的 event。pyramid2 只对这些 event 出题。
 
 ## 怎么做
 
@@ -22,46 +22,49 @@ python3 method_e.py --stats out/          # 对一批输出算 metrics
 
 输出 `out/<video>/merged.json`:`goals[]` 里每个 sub-goal 有 `description`、`action_ids`、`segment`(官方 step id,或 `nostep_xx`)、`start_s` / `end_s`、`n_actions`、`n_interruptions_gt60s`。
 
-## 第二步:expected-event planner(pyramid2 v33i)
-
-Method E 给出 goal → sub-goal 之后,pyramid2 对每个 task(= 一个官方 step)再调一次 planner:只看 goal + sub-goal 文字,写出每个 sub-goal 必然发生的 event(action / sound / placement / state)、相邻 sub-goal 之间的 L3 关系、每个 sub-goal 起点是不是 L4 决策点。pyramid2 只对这些 event 出题。
+## 完整流程(11-08 最新)
 
 ```bash
-python3 task_from_method_e.py out/<video>/merged.json <step_id> --annot <HD-EPIC>/annotations/data -o tasks/<video>__<step_id>.input.json
-export NVIDIA_API_KEY=...                   # 或 --backend openrouter + OPENROUTER_API_KEY
-python3 planner.py tasks/<video>__<step_id>.input.json -o tasks/<video>__<step_id>.plan.json
+pip install -r requirements.txt
+export METHOD_E_BACKEND=nvidia NVIDIA_API_KEY=...       # 或 OPENROUTER_API_KEY(默认 backend);planner 用 --backend 选
+ANN=<HD-EPIC>/annotations/data; V=P02-20240211-182630; STEP=P02_R10_S05
+python3 method_e.py --annot $ANN --video $V --audio-gaps --enabling-actions --only-steps $STEP -o out_gap_en/$V   # 1. sub-goal
+python3 task_from_method_e.py out_gap_en/$V/merged.json $STEP --annot $ANN -o tasks_gap_en/${V}__$STEP.input.json   # 2. task
+python3 planner.py tasks_gap_en/${V}__$STEP.input.json -o tasks_gap_en/${V}__$STEP.plan.json                         # 3. expected event
+python3 ground_events.py tasks_gap_en/${V}__$STEP.input.json tasks_gap_en/${V}__$STEP.plan.json --annot $ANN -o tasks_gap_en/${V}__$STEP.grounded.json   # 4. 对到标注
 ```
 
-- `task_from_method_e.py`:取 Method E 在这个 step 上的全部 sub-goal(按开始时间排序)。goal 默认用 Method E 的 overall_goal(比官方原文抽象,不含用量 / 时长),`--official-goal` 改用官方原文;官方原文总是留在 `official_step`。给 `--annot` 时顺带标出每个 sub-goal 里的外部声音 cue(beep / sizzling / appliance,排除本人按按钮触发的),只用于查看。
-- `planner.py` + `prompts/hdepic.md`:与 v33i 一致——planner 只收到 v33i 合约实际给它的 10 个 skill(object_recognition、spatial_near / side、action_recognition、event_object_role、action_temporal_order、sound_action_binding、sound_movement_binding、sound_anchored_spatial_near / side)和 2 种关系(causal_prerequisite、hidden_state);其余 skill 由程序从标注生成,object_continuity 由程序派生。prompt 相比 v33i §8 多两条:event 写具体物体(不写 items / ingredients,对应 v33i 的 event_specific);因声音开始的 sub-goal 把声音列成 sound event,决策点 why 写明声音 cue。
-
-## 可选:audio gap(`--audio-gaps`,默认关)
-
-Method E 只取 step 时间窗里的 narration,「在做别的事时听到 alarm → 回来处理」那段常落进 no-step 窗口,声音 cue 和响应被拆开。打开 `--audio-gaps` 后:
-- 外部声音 cue(beep / sizzling / appliance,开始前 2.5 s 内没有按按钮 / 拧旋钮的 narration)落在这个 step 的两段窗口之间(或第一段前 30 s 内),且人在 cue 结束后 30 s 内回到这个 step:把 [cue − 5 s, 下一段开始] 里还没归入任何 step 的 narration 并进这个 step;
-- 这一段的外部 cue 列进 user message,并加一句「sub-goal 因声音开始时在描述里写出来」;system prompt 不变。
-`--enabling-actions`(可选):user message 加一句——戴手套、开烤箱门、掀盖子、开火这类 enabling / safety 动作归它服务的 sub-goal,不判成 unrelated;防烫 / 防割的要写进描述。
-
-`--only-steps S1 S2` 只跑指定 step(不跑 no-step 窗口),用于快速测试。
-
-`ground_events.py`(sg.match_events 的简化版)把 planner event 对到标注拿时间:action / placement / state → 同 sub-goal 内物体和动词都对得上的 narration(open / close 等反义不算);sound → sub-goal 时间段内类别对得上的声音标注。
+1. **`method_e.py`**:Method E(上文),prompt 与 pyramid2 相同。两个可选项只往 user message 追加说明,system prompt 不变:
+   - `--audio-gaps`:Method E 只取 step 时间窗里的 narration,「在做别的事时听到 alarm → 回来处理」那段常落进 no-step 窗口。打开后,外部声音 cue(beep / sizzling / appliance,开始前 2.5 s 内没有按按钮 / 拧旋钮的 narration)落在这个 step 的两段窗口之间(或第一段前 30 s 内)、且人在 cue 结束后 30 s 内回到这个 step 时,把 [cue − 5 s, 下一段开始] 里还没归入任何 step 的 narration 并进这个 step;并把这一段的外部 cue 列给模型,sub-goal 因声音开始时在描述里写出来("Hear the oven alarm and take the trays out")。
+   - `--enabling-actions`:戴手套、开烤箱门、掀盖子、开火这类 enabling / safety 动作归它服务的 sub-goal,不判成 unrelated;防烫 / 防割的写进描述("put on oven gloves, and take the hot trays out")。
+   - `--only-steps S1 S2`:只跑指定 step(不跑 no-step 窗口),用于快速测试。
+2. **`task_from_method_e.py`**:取 Method E 在这个 step 上的全部 sub-goal(按开始时间排序)。goal 默认用 Method E 的 overall_goal(比官方原文抽象,不含用量 / 时长),`--official-goal` 改用官方原文;官方原文总是留在 `official_step`。`--annot` 时标出每个 sub-goal 里的外部声音 cue(只用于查看)。
+3. **`planner.py` + `prompts/hdepic.md`**:expected-event planner(pyramid2 第二步),只看 goal + sub-goal 文字,写每个 sub-goal 必然发生的 event、相邻 sub-goal 之间的 L3 关系、L4 决策点。
+   - 输入与 v33i 一致:10 个 skill(object_recognition、spatial_near / side、action_recognition、event_object_role、action_temporal_order、sound_action_binding、sound_movement_binding、sound_anchored_spatial_near / side)+ 2 种关系(causal_prerequisite、hidden_state);其余 skill 由程序从标注生成,object_continuity 由程序派生。
+   - event 分两类:改变食物 / 推进 goal 的,和 **ENABLING** event(不改变食物,但没有它做不成或不安全),后者带 `enabling_kind`(safety:戴手套、捏碗边端热碗 / access:开烤箱门、掀盖子 / setup:开火、设计时器)和 `enables`(它准备的同 sub-goal event);sub-goal 涉及这种危险 / 前提时即使文字没写也要列。pyramid2 合约 `l2_enabling_pairs: true` 时,safety 对在 L2 action_temporal_order 里优先出,问「What did the wearer do just before taking the hot trays out of the oven?」;access 对不优先(太简单、重复)。
+   - 其它规则:event 写具体物体(不写 items / ingredients);因声音开始的 sub-goal 把声音列成 sound event,决策点 why 写明声音 cue。
+4. **`ground_events.py`**(pyramid2 sg.match_events 的简化版):action / placement / state → 同 sub-goal 内物体和动词类(put / place / insert / wear,take / remove / pick / lift ……)都对得上的 narration,反义类(put / take、open / close)不算;sound → sub-goal 时间段内类别对得上的声音标注。对不上的 event 在 pyramid2 里不出题。
 
 ## 三个 audio 重要的 task(11-08)
 
-`out/` = Method E(整段录像),`out_gap/` = + audio gap(只跑目标 step);`tasks/`、`tasks_gap/` = 对应的 task input、planner 输出(`.plan.json`)和对到标注的 event(`.grounded.json`)。
+| 目录 | 做法 |
+|---|---|
+| `out/` + `tasks/` | Method E(整段录像) |
+| `out_gap/` + `tasks_gap/` | + `--audio-gaps` |
+| `out_gap_en/` + `tasks_gap_en/` | + `--audio-gaps --enabling-actions`(推荐) |
+| `tasks_gap_p/` | 对照:audio gap 的 sub-goal + 新 planner prompt,Method E 不加 enabling |
 
-| task | Method E:sub-goal · 对上 / event(sound) | + audio gap:sub-goal · 对上 / event(sound) |
-|---|---|---|
-| `P05-20240426-085333__P05_R02_S02` porridge(微波炉 beep) | 3 · 8/11(1/2) | 3 · 8/9(2/2) |
-| `P02-20240211-182630__P02_R10_S05` mushroom kebab(oven 计时器) | 4 · 6/10(0/0) | 5 · 7/12(2/3) |
-| `P03-20240216-185832__P03_R04_S02` tortilla(sizzling) | 9 · 13/20(1/1) | 14 · 16/20(5/5) |
-| 合计 | 27/41(2/3) | 31/41(9/10) |
+对上标注的 event / planner event(sound 对上 / sound event):
 
-(上表是旧匹配器的数;动词按同义类匹配后:Method E 34/41、+ audio gap 38/41、+ audio gap + enabling 42/46,其中戴手套 / 端热碗 4/4。见 `tasks_gap_en/`;`tasks_gap_p/` = 只改 planner prompt 的对照。)
+| task | Method E | + audio gap | + audio gap + enabling |
+|---|---|---|---|
+| `P05-20240426-085333__P05_R02_S02` porridge(微波炉 beep) | 9/11(1/2) | 9/9(2/2) | 11/12(2/2) |
+| `P02-20240211-182630__P02_R10_S05` mushroom kebab(oven 计时器) | 8/10(0/0) | 11/12(2/3) | 13/14(2/2),safety 对 3(每次碰热烤盘前戴手套) |
+| `P03-20240216-185832__P03_R04_S02` tortilla(sizzling) | 17/20(1/1) | 18/20(5/5) | 31/33(0/0) |
 
-planner prompt(`prompts/hdepic.md`)11-08 起把 event 分两类:改变食物的,和 ENABLING event(不改变食物,但没有它做不成或不安全:戴手套拿热烤盘、开烤箱门、开火);sub-goal 涉及这种危险 / 前提时即使文字没写也要列出,relevance 写明不做会怎样;enabling event 带 `enables`(它准备的同 sub-goal event)和 `enabling_kind`(safety / access / setup)。pyramid2 合约 `l2_enabling_pairs: true` 时,safety 对(戴手套 → 拿出热烤盘)在 L2 action_temporal_order 里优先出,问「拿出热烤盘之前人做了什么」;access 对(掀盖子 → 翻炒)不优先(太简单、重复)。
+Method E 和 planner 每个版本各自重跑(temperature 0,但调用之间仍有差异),所以版本间的差别不全来自选项本身(如 tortilla 第三版的 sub-goal 没写 sizzling)。
 
-可视化(两种做法并排,event 落在视频时间轴上):Space `WitneyWW/hdepic-audio-subgoals`(私有)。
+可视化(三种做法并排,event 落在视频时间轴上,safety 对显示会出的 L2 题):Space `WitneyWW/hdepic-audio-subgoals`(私有)。
 
 ## 例子(`examples/`)
 
