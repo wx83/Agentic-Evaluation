@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
-"""Expected-event planner(pyramid2 sub-goal planner,11-03 版)— 独立可运行版。
+"""Expected-event planner(pyramid2 scope planner,对齐 v33i 11-08)— 独立可运行版。
 
 输入:一个 task 的 goal + 有序 sub-goal 文字(不给视频、不给标注、不生成时间)。
 输出:每个 sub-goal 必然发生的 event(action / sound / placement / state / speech)、相邻 sub-goal 之间的 L3 关系、L4 决策点。
-与 pyramid2 `sg.py` 的 build_input / validate / plan_one 逐字一致,只把 Gemini 调用换成直接走 OpenRouter(OpenAI 协议)。
+build_input / validate 与 pyramid2 `sg.py` 一致;skill 与 relation 类型 = v33i 合约实际传给 planner 的那些
+(其余 L3 / L2 skill 由程序从标注生成,不经过 planner;object_continuity 关系由程序在相邻 sub-goal 间派生)。
 
 用法:
-  export OPENROUTER_API_KEY=sk-or-...
-  python3 planner.py examples/hdepic_task61.input.json -o out.json [--model google/gemini-3.1-pro-preview] [--skills a,b,c]
+  export NVIDIA_API_KEY=...        # 默认走 NVIDIA 网关(与 pyramid2 相同);或 --backend openrouter + OPENROUTER_API_KEY
+  python3 planner.py examples/hdepic_task61.input.json -o out.json
   python3 planner.py --validate-only out.json examples/hdepic_task61.input.json      # 只跑 validate
   python3 planner.py examples/aea_strawberry.input.json --prompt aea_single          # AEA 单人;两人录像用 --prompt aea_duo
-输入 JSON 最少要有 {"task_id", "goal", "sub_goals": [{"idx": 1, "text": "..."}]};可选 "annotated_events"(AEA 用:已标注的 speech / sound 事件,planner 从中选并引用 id)。
+输入 JSON 最少要有 {"task_id", "goal", "sub_goals": [{"idx": 1, "text": "..."}]};可选 "annotated_events"(AEA 用)。
+HD-EPIC 的 task input 可用 make_hdepic_task.py 从原始标注生成。
 """
 import json, hashlib, time, re, sys, os, argparse, urllib.request
 from pathlib import Path
@@ -22,33 +24,30 @@ PROMPTS = {   # same planner, one system prompt per dataset
     "aea_duo": HERE / "prompts" / "aea_duo.md",         # AEA two-person recordings (sub-goals carry annotated_events)
 }
 PROMPT = PROMPTS["hdepic"]
-DEFAULT_MODEL = "google/gemini-3.1-pro-preview"
+BACKENDS = {"nvidia": ("https://inference-api.nvidia.com/v1", "NVIDIA_API_KEY", "gcp/google/gemini-3.1-pro-preview"),
+            "openrouter": ("https://openrouter.ai/api/v1", "OPENROUTER_API_KEY", "google/gemini-3.1-pro-preview")}
+DEFAULT_BACKEND = "nvidia"
+DEFAULT_MODEL = BACKENDS[DEFAULT_BACKEND][2]
 EVENT_TYPES = ("action", "sound", "placement", "state", "speech")
 L3_REL_SKILL = {"object_continuity": "cross_event_integration", "state_change": "cross_event_integration",
                 "causal_prerequisite": "causal_prerequisite_reasoning", "hidden_state": "hidden_state_inference", "spatial_end_state": "spatial_state_integration"}
-SKILL_DEFS = {
+SKILL_DEFS = {      # v33i:planner 收到的 10 个 skill(合约 include_skills ∩ sg.SKILL_DEFS)
     "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
     "spatial_near": "L1: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
     "spatial_side": "L1: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
-    "object_location_at_time": "L1: on which surface / fixture / container an object is put down at the event",
-    "object_grounding": "L1: localise the object of the event in a frame (bounding box)",
     "action_recognition": "L2: what action (verb + object) the event is",
     "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
     "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
     "sound_action_binding": "L2: which action / object produced the sound heard",
-    "object_state_change": "L2: where an object was taken from and where it went in one movement",
     "sound_movement_binding": "L2: which object movement coincides with the sound",
     "sound_anchored_spatial_near": "L2: at the moment of a sound, which listed object is nearest to a reference object",
     "sound_anchored_spatial_side": "L2: at the moment of a sound, which listed object is leftmost / rightmost for the wearer",
 }
-REL_DEFS = {
-    "object_continuity": "the same object / ingredient appears in an event of sub-goal k and an event of the ADJACENT sub-goal k+1; what happened to it between them (chopped broccoli -> in the pan)",
-    "state_change": "how the state of an object differs between the two events (whole -> chopped, empty -> full, raw -> browned)",
+REL_DEFS = {        # v33i:planner 只写这两类;object_continuity 由程序派生
     "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
     "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment",
-    "spatial_end_state": "after placements in the two events, which listed object ends nearest / farthest to a reference object (needs 3D records)",
 }
-DEFAULT_SKILLS = list(SKILL_DEFS) + sorted(set(L3_REL_SKILL.values()))
+DEFAULT_SKILLS = list(SKILL_DEFS) + ["causal_prerequisite_reasoning", "hidden_state_inference"]
 
 
 def build_input(task, skills=None):
@@ -124,13 +123,14 @@ def jparse(text):
         raise
 
 
-def call_llm(system, user_json, model, max_tokens=16384, api_key=None, base_url="https://openrouter.ai/api/v1"):
-    """OpenAI 协议(OpenRouter);temperature 0、JSON 输出。返回 (text, usage)。"""
-    key = api_key or os.environ.get("OPENROUTER_API_KEY") or (Path(os.environ.get("OPENROUTER_API_KEY_FILE", "")).read_text().strip() if os.environ.get("OPENROUTER_API_KEY_FILE") else None)
-    if not key: raise SystemExit("set OPENROUTER_API_KEY (or OPENROUTER_API_KEY_FILE)")
+def call_llm(system, user_json, model, max_tokens=16384, api_key=None, backend=DEFAULT_BACKEND, base_url=None):
+    """OpenAI 协议(NVIDIA 网关 / OpenRouter);temperature 0、JSON 输出。返回 (text, usage)。key 只从环境变量读。"""
+    url, env, _ = BACKENDS[backend]
+    key = api_key or os.environ.get(env) or (Path(os.environ.get(env + "_FILE", "")).read_text().strip() if os.environ.get(env + "_FILE") else None)
+    if not key: raise SystemExit(f"set {env} (or {env}_FILE)")
     body = {"model": model, "temperature": 0.0, "max_tokens": max_tokens, "response_format": {"type": "json_object"},
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user_json}]}
-    req = urllib.request.Request(base_url.rstrip("/") + "/chat/completions", data=json.dumps(body).encode(),
+    req = urllib.request.Request((base_url or url).rstrip("/") + "/chat/completions", data=json.dumps(body).encode(),
                                  headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
     err = None
     for attempt in range(5):
@@ -143,7 +143,8 @@ def call_llm(system, user_json, model, max_tokens=16384, api_key=None, base_url=
     raise RuntimeError(f"planner call failed: {err}")
 
 
-def plan(task, model=DEFAULT_MODEL, skills=None, attempts=2, prompt="hdepic", **kw):
+def plan(task, model=None, skills=None, attempts=2, prompt="hdepic", **kw):
+    model = model or BACKENDS[kw.get("backend", DEFAULT_BACKEND)][2]
     sys_p = Path(PROMPTS.get(prompt, prompt)).read_text()
     inp = build_input(task, skills)
     h = hashlib.sha1((sys_p + json.dumps(inp, sort_keys=True, ensure_ascii=False)).encode()).hexdigest()[:10]
@@ -162,7 +163,8 @@ def plan(task, model=DEFAULT_MODEL, skills=None, attempts=2, prompt="hdepic", **
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("input"); ap.add_argument("-o", "--out"); ap.add_argument("--model", default=DEFAULT_MODEL)
+    ap = argparse.ArgumentParser(); ap.add_argument("input"); ap.add_argument("-o", "--out"); ap.add_argument("--model", help="default depends on --backend")
+    ap.add_argument("--backend", default=DEFAULT_BACKEND, choices=list(BACKENDS))
     ap.add_argument("--skills", help="comma list; default = all skills in SKILL_DEFS + L3 relation skills"); ap.add_argument("--validate-only", metavar="OUTPUT_JSON")
     ap.add_argument("--prompt", default="hdepic", help="hdepic | aea_single | aea_duo, or a path to a prompt .md (default hdepic)")
     a = ap.parse_args()
@@ -170,7 +172,7 @@ if __name__ == "__main__":
     if a.validate_only:
         raw = json.load(open(a.validate_only)); raw = raw.get("plan", raw)
         clean, warn = validate(raw, build_input(task, a.skills.split(",") if a.skills else None)); print(json.dumps({"warnings": warn, "plan": clean}, indent=1, ensure_ascii=False)); sys.exit(0)
-    rec = plan(task, model=a.model, skills=a.skills.split(",") if a.skills else None, prompt=a.prompt)
+    rec = plan(task, model=a.model, skills=a.skills.split(",") if a.skills else None, prompt=a.prompt, backend=a.backend)
     rec["prompt_variant"] = a.prompt
     s = json.dumps(rec, indent=1, ensure_ascii=False)
     (Path(a.out).write_text(s) if a.out else print(s))

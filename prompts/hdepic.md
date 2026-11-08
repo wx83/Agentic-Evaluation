@@ -27,8 +27,14 @@ Rules for events:
   case, 1-4), verbs (1-2 base-form verbs), skills (which of the input
   skills can be asked about this event; use the skill definitions given),
   relevance (why it matters for the goal, one clause).
+- Name SPECIFIC objects (the porridge bowl, the frying pan with the
+  potatoes), never generic ones ("items", "ingredients", "utensils",
+  "things", "food"): an event about several unnamed items cannot be
+  checked against a single annotated action.
 - Sounds: only sounds the goal's actions make (chopping, pouring,
-  sizzling, water running, a lid, a beep), never background.
+  sizzling, water running, a lid, a beep), never background. When a
+  sub-goal says it starts in response to a sound (an alarm, a microwave
+  beep, sizzling), list that sound as its own event (type sound).
 
 Relations (for L3): 3-8 relations, each between an event of sub-goal k and
 an event of the ADJACENT sub-goal k+1 (never further apart), using the
@@ -42,7 +48,8 @@ on). Do not write order relations.
 Decision points (for L4): for every sub-goal index k >= 2 and for n+1 (the
 end of the task) say whether the start of sub-goal k is a REAL decision
 (what to do next is not simply "continue the same action"): real true /
-false, why. Repeated sub-goals ("continue stirring" after "stir") are
+false, why. If the cue for the decision is a sound (an alarm, a beep,
+sizzling dying down), say so in why. Repeated sub-goals ("continue stirring" after "stir") are
 usually not real decisions.
 
 Return exactly one JSON object:
@@ -51,6 +58,6 @@ Return exactly one JSON object:
      "description": "...", "objects": ["knife", "broccoli"], "verbs": ["chop"],
      "skills": ["object_recognition", "action_recognition"], "relevance": "..."}],
      "irrelevant": "what in this sub-goal is NOT part of the goal (optional)"}],
- "relations": [{"rel_id": "r1", "type": "object_continuity", "events": ["s1e1", "s3e1"],
+ "relations": [{"rel_id": "r1", "type": "causal_prerequisite", "events": ["s1e1", "s2e1"],
      "ask": "...", "answer_hint": "..."}],
  "decision_points": [{"idx": 2, "real": false, "why": "..."}, {"idx": 3, "real": true, "why": "..."}]}

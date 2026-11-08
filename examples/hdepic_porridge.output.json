@@ -1,0 +1,441 @@
+{
+ "task_id": "P05-20240426-085333__P05_R02_S02",
+ "prompt_hash": "37beb79092",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-08T10:03:02",
+ "input": {
+  "task_id": "P05-20240426-085333__P05_R02_S02",
+  "goal": "Leave for a few minutes, stir, then microwave for a further minute.",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Open the microwave, stir the porridge and start the timer"
+   },
+   {
+    "idx": 2,
+    "text": "Retrieve a banana and a knife"
+   },
+   {
+    "idx": 3,
+    "text": "Cut the ends off and peel the banana"
+   },
+   {
+    "idx": 4,
+    "text": "Discard the banana peel in the recycling bin"
+   },
+   {
+    "idx": 5,
+    "text": "When the microwave beeps, open it and restart the timer"
+   },
+   {
+    "idx": 6,
+    "text": "Remove the porridge from the microwave and stir it"
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L1: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L1: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L2: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L2: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 6
+ },
+ "plan": {
+  "task_id": "P05-20240426-085333__P05_R02_S02",
+  "goal": "Leave for a few minutes, stir, then microwave for a further minute.",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The microwave door is opened.",
+      "objects": [
+       "microwave",
+       "microwave door"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "to access the porridge inside",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The porridge in the bowl is stirred with a spoon.",
+      "objects": [
+       "porridge",
+       "bowl",
+       "spoon"
+      ],
+      "verbs": [
+       "stir"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "to mix the porridge",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e3",
+      "sub_goal": 1,
+      "type": "state",
+      "description": "The microwave timer is started.",
+      "objects": [
+       "microwave",
+       "timer"
+      ],
+      "verbs": [
+       "start"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "to cook the porridge",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "A banana is picked up.",
+      "objects": [
+       "banana"
+      ],
+      "verbs": [
+       "pick"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "to prepare the banana",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "A knife is picked up.",
+      "objects": [
+       "knife"
+      ],
+      "verbs": [
+       "pick"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "to cut the banana",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The ends of the banana are cut off using the knife.",
+      "objects": [
+       "banana",
+       "knife"
+      ],
+      "verbs": [
+       "cut"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "to prepare the banana for eating",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The banana is peeled.",
+      "objects": [
+       "banana",
+       "peel"
+      ],
+      "verbs": [
+       "peel"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "to remove the skin from the banana",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 4,
+    "events": [
+     {
+      "event_id": "s4e1",
+      "sub_goal": 4,
+      "type": "action",
+      "description": "The banana peel is dropped into the recycling bin.",
+      "objects": [
+       "banana peel",
+       "recycling bin"
+      ],
+      "verbs": [
+       "drop",
+       "discard"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "to dispose of the waste",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 5,
+    "events": [
+     {
+      "event_id": "s5e1",
+      "sub_goal": 5,
+      "type": "sound",
+      "description": "The microwave beeps.",
+      "objects": [
+       "microwave"
+      ],
+      "verbs": [
+       "beep"
+      ],
+      "skills": [
+       "sound_action_binding",
+       "sound_anchored_spatial_near"
+      ],
+      "relevance": "signals that the microwave has finished",
+      "source_ids": []
+     },
+     {
+      "event_id": "s5e2",
+      "sub_goal": 5,
+      "type": "action",
+      "description": "The microwave door is opened.",
+      "objects": [
+       "microwave",
+       "microwave door"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "to access the porridge",
+      "source_ids": []
+     },
+     {
+      "event_id": "s5e3",
+      "sub_goal": 5,
+      "type": "state",
+      "description": "The microwave timer is restarted.",
+      "objects": [
+       "microwave",
+       "timer"
+      ],
+      "verbs": [
+       "restart"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "to continue cooking",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 6,
+    "events": [
+     {
+      "event_id": "s6e1",
+      "sub_goal": 6,
+      "type": "action",
+      "description": "The bowl of porridge is removed from the microwave.",
+      "objects": [
+       "bowl",
+       "porridge",
+       "microwave"
+      ],
+      "verbs": [
+       "remove"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "to take the porridge out for stirring",
+      "source_ids": []
+     },
+     {
+      "event_id": "s6e2",
+      "sub_goal": 6,
+      "type": "action",
+      "description": "The porridge is stirred with a spoon.",
+      "objects": [
+       "porridge",
+       "spoon",
+       "bowl"
+      ],
+      "verbs": [
+       "stir"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "to mix the porridge",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e1",
+     "s3e1"
+    ],
+    "ask": "What object was cut with the knife?",
+    "answer_hint": "The banana that was picked up in the previous step."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e2",
+     "s3e1"
+    ],
+    "ask": "What tool was used to cut the ends off the banana?",
+    "answer_hint": "The knife that was retrieved in the previous step."
+   },
+   {
+    "rel_id": "r3",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s3e2",
+     "s4e1"
+    ],
+    "ask": "What was discarded into the recycling bin?",
+    "answer_hint": "The peel removed from the banana in the previous step."
+   },
+   {
+    "rel_id": "r4",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s5e2",
+     "s6e1"
+    ],
+    "ask": "From where was the bowl of porridge removed?",
+    "answer_hint": "The microwave that was opened in the previous step."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "Finished starting the microwave, deciding to prepare a banana while waiting."
+   },
+   {
+    "idx": 3,
+    "real": false,
+    "why": "Cutting and peeling the banana is the immediate next step after retrieving the banana and knife."
+   },
+   {
+    "idx": 4,
+    "real": false,
+    "why": "Discarding the peel is a natural continuation of peeling the banana."
+   },
+   {
+    "idx": 5,
+    "real": true,
+    "why": "The microwave beeps, which is an auditory cue prompting the person to attend to the microwave."
+   },
+   {
+    "idx": 6,
+    "real": true,
+    "why": "After restarting the timer, the person decides to remove the porridge to stir it."
+   },
+   {
+    "idx": 7,
+    "real": true,
+    "why": "Finished stirring the porridge, completing the task."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 1566,
+  "tok_out": 7761,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 8406,
+ "prompt_variant": "hdepic"
+}

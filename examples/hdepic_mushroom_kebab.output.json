@@ -1,0 +1,636 @@
+{
+ "task_id": "P02-20240211-182630__P02_R10_S05",
+ "prompt_hash": "68ef32a26d",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-08T10:03:02",
+ "input": {
+  "task_id": "P02-20240211-182630__P02_R10_S05",
+  "goal": "When the mushrooms are roasted drizzle them with the sugar syrup, garlic paste, and worcestershire sauce. Roast again for 15 minutes.",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Hear the oven alarm and turn it off"
+   },
+   {
+    "idx": 2,
+    "text": "Put on oven gloves and take out the baking trays"
+   },
+   {
+    "idx": 3,
+    "text": "Remove the top baking tray and foil"
+   },
+   {
+    "idx": 4,
+    "text": "Stir the mixture and pour it over the mushrooms"
+   },
+   {
+    "idx": 5,
+    "text": "Cover the mushrooms with foil and the baking tray"
+   },
+   {
+    "idx": 6,
+    "text": "Put the baking trays in the oven and set the timer"
+   },
+   {
+    "idx": 7,
+    "text": "Hear the alarm and turn it off"
+   },
+   {
+    "idx": 8,
+    "text": "Put on oven gloves and take out the baking trays"
+   },
+   {
+    "idx": 9,
+    "text": "Remove the top baking tray"
+   },
+   {
+    "idx": 10,
+    "text": "Put the baking tray back in the oven"
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L1: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L1: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L2: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L2: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 10
+ },
+ "plan": {
+  "task_id": "P02-20240211-182630__P02_R10_S05",
+  "goal": "When the mushrooms are roasted drizzle them with the sugar syrup, garlic paste, and worcestershire sauce. Roast again for 15 minutes.",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "sound",
+      "description": "The oven alarm beeps.",
+      "objects": [
+       "oven",
+       "alarm"
+      ],
+      "verbs": [
+       "beep"
+      ],
+      "skills": [
+       "sound_action_binding",
+       "sound_anchored_spatial_near"
+      ],
+      "relevance": "signals the mushrooms are done with their first roast",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The person presses a button to turn off the oven alarm.",
+      "objects": [
+       "oven",
+       "button"
+      ],
+      "verbs": [
+       "press",
+       "turn off"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "stops the alarm sound",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person puts oven gloves on their hands.",
+      "objects": [
+       "oven gloves",
+       "hands"
+      ],
+      "verbs": [
+       "put on",
+       "wear"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "protects hands from the hot trays",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person pulls the baking trays out of the oven.",
+      "objects": [
+       "baking trays",
+       "oven"
+      ],
+      "verbs": [
+       "pull",
+       "take out"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "brings the mushrooms out for seasoning",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person lifts the top baking tray off the bottom one.",
+      "objects": [
+       "baking tray"
+      ],
+      "verbs": [
+       "lift",
+       "remove"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "uncovers the foil layer",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person peels the foil off the bottom baking tray.",
+      "objects": [
+       "foil",
+       "baking tray"
+      ],
+      "verbs": [
+       "peel",
+       "remove"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "exposes the roasted mushrooms",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 4,
+    "events": [
+     {
+      "event_id": "s4e1",
+      "sub_goal": 4,
+      "type": "action",
+      "description": "The person stirs the syrup mixture in a bowl with a spoon.",
+      "objects": [
+       "mixture",
+       "bowl",
+       "spoon"
+      ],
+      "verbs": [
+       "stir",
+       "mix"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "combines the seasoning ingredients",
+      "source_ids": []
+     },
+     {
+      "event_id": "s4e2",
+      "sub_goal": 4,
+      "type": "action",
+      "description": "The person pours the mixture from the bowl over the mushrooms in the baking tray.",
+      "objects": [
+       "mixture",
+       "mushrooms",
+       "baking tray",
+       "bowl"
+      ],
+      "verbs": [
+       "pour",
+       "drizzle"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "seasons the mushrooms",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 5,
+    "events": [
+     {
+      "event_id": "s5e1",
+      "sub_goal": 5,
+      "type": "action",
+      "description": "The person wraps the foil back over the mushrooms in the baking tray.",
+      "objects": [
+       "foil",
+       "mushrooms",
+       "baking tray"
+      ],
+      "verbs": [
+       "wrap",
+       "cover"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "protects the mushrooms for the second roast",
+      "source_ids": []
+     },
+     {
+      "event_id": "s5e2",
+      "sub_goal": 5,
+      "type": "placement",
+      "description": "The person places the top baking tray over the foil.",
+      "objects": [
+       "baking tray",
+       "foil"
+      ],
+      "verbs": [
+       "place",
+       "put"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "secures the foil in place",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 6,
+    "events": [
+     {
+      "event_id": "s6e1",
+      "sub_goal": 6,
+      "type": "placement",
+      "description": "The person pushes the stacked baking trays back into the oven.",
+      "objects": [
+       "baking trays",
+       "oven"
+      ],
+      "verbs": [
+       "push",
+       "put"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "resumes the roasting process",
+      "source_ids": []
+     },
+     {
+      "event_id": "s6e2",
+      "sub_goal": 6,
+      "type": "state",
+      "description": "The person sets the oven timer.",
+      "objects": [
+       "oven",
+       "timer"
+      ],
+      "verbs": [
+       "set",
+       "press"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "times the 15-minute roast",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 7,
+    "events": [
+     {
+      "event_id": "s7e1",
+      "sub_goal": 7,
+      "type": "sound",
+      "description": "The oven alarm beeps again.",
+      "objects": [
+       "oven",
+       "alarm"
+      ],
+      "verbs": [
+       "beep"
+      ],
+      "skills": [
+       "sound_action_binding",
+       "sound_anchored_spatial_near"
+      ],
+      "relevance": "signals the 15-minute roast is complete",
+      "source_ids": []
+     },
+     {
+      "event_id": "s7e2",
+      "sub_goal": 7,
+      "type": "action",
+      "description": "The person presses a button to turn off the oven alarm.",
+      "objects": [
+       "oven",
+       "button"
+      ],
+      "verbs": [
+       "press",
+       "turn off"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "stops the alarm sound",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 8,
+    "events": [
+     {
+      "event_id": "s8e1",
+      "sub_goal": 8,
+      "type": "action",
+      "description": "The person puts the oven gloves back on their hands.",
+      "objects": [
+       "oven gloves",
+       "hands"
+      ],
+      "verbs": [
+       "put on",
+       "wear"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "protects hands from the hot trays",
+      "source_ids": []
+     },
+     {
+      "event_id": "s8e2",
+      "sub_goal": 8,
+      "type": "action",
+      "description": "The person pulls the baking trays out of the oven.",
+      "objects": [
+       "baking trays",
+       "oven"
+      ],
+      "verbs": [
+       "pull",
+       "take out"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "brings the fully roasted mushrooms out",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 9,
+    "events": [
+     {
+      "event_id": "s9e1",
+      "sub_goal": 9,
+      "type": "action",
+      "description": "The person lifts the top baking tray off.",
+      "objects": [
+       "baking tray"
+      ],
+      "verbs": [
+       "lift",
+       "remove"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "uncovers the mushrooms",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 10,
+    "events": [
+     {
+      "event_id": "s10e1",
+      "sub_goal": 10,
+      "type": "placement",
+      "description": "The person puts the top baking tray back into the oven.",
+      "objects": [
+       "baking tray",
+       "oven"
+      ],
+      "verbs": [
+       "put",
+       "place"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "stores the empty tray out of the way",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e1",
+     "s2e2"
+    ],
+    "ask": "Why did the person take the baking trays out of the oven?",
+    "answer_hint": "The oven alarm beeped, signaling the first roast was done."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e2",
+     "s3e1"
+    ],
+    "ask": "What had to happen before the top baking tray could be removed?",
+    "answer_hint": "The stacked baking trays were taken out of the oven."
+   },
+   {
+    "rel_id": "r3",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s3e2",
+     "s4e2"
+    ],
+    "ask": "Why could the mixture be poured directly onto the mushrooms?",
+    "answer_hint": "The foil covering the mushrooms was removed in the previous step."
+   },
+   {
+    "rel_id": "r4",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s4e2",
+     "s5e1"
+    ],
+    "ask": "What was done to the mushrooms right before they were covered with foil again?",
+    "answer_hint": "The syrup mixture was poured over them."
+   },
+   {
+    "rel_id": "r5",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s5e2",
+     "s6e1"
+    ],
+    "ask": "What was placed on top of the foil before the trays went back into the oven?",
+    "answer_hint": "The top baking tray was placed over the foil."
+   },
+   {
+    "rel_id": "r6",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s7e1",
+     "s8e2"
+    ],
+    "ask": "Why did the person take the baking trays out the second time?",
+    "answer_hint": "The oven alarm beeped again, signaling the 15-minute roast was complete."
+   },
+   {
+    "rel_id": "r7",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s8e2",
+     "s9e1"
+    ],
+    "ask": "What had to happen before the top baking tray was removed the second time?",
+    "answer_hint": "The baking trays were taken out of the oven."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The person decides to take the trays out because the oven alarm sounded."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The person decides to remove the top tray and foil to access the mushrooms."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "The person decides to stir and pour the mixture now that the mushrooms are exposed."
+   },
+   {
+    "idx": 5,
+    "real": true,
+    "why": "The person decides to cover the mushrooms again to prepare them for the second roast."
+   },
+   {
+    "idx": 6,
+    "real": true,
+    "why": "The person decides to put the trays back in the oven and set the timer to start the 15-minute roast."
+   },
+   {
+    "idx": 7,
+    "real": true,
+    "why": "The person decides to turn off the alarm, prompted by the sound of the oven alarm beeping."
+   },
+   {
+    "idx": 8,
+    "real": true,
+    "why": "The person decides to take the trays out because the second alarm sounded."
+   },
+   {
+    "idx": 9,
+    "real": true,
+    "why": "The person decides to remove the top tray to uncover the finished mushrooms."
+   },
+   {
+    "idx": 10,
+    "real": true,
+    "why": "The person decides to put the empty tray back in the oven to store it."
+   },
+   {
+    "idx": 11,
+    "real": true,
+    "why": "The person decides the task is complete after returning the tray to the oven."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 1657,
+  "tok_out": 6732,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 12846,
+ "prompt_variant": "hdepic"
+}
