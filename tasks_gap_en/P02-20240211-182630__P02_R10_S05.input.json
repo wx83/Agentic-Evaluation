@@ -1,0 +1,175 @@
+{
+ "task_id": "P02-20240211-182630__P02_R10_S05",
+ "goal": "Drizzle the roasted mushrooms with the syrup mixture and roast them again.",
+ "official_step": "When the mushrooms are roasted drizzle them with the sugar syrup, garlic paste, and worcestershire sauce. Roast again for 15 minutes.",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "P02-20240211-182630",
+ "recipe": "Boiled Sweetcorn (P02_R11)",
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Stir the syrup mixture and pour it over the roasted mushrooms.",
+   "t0": 5.32,
+   "t1": 95.46,
+   "action_ids": [
+    "P02-20240211-182630-4",
+    "P02-20240211-182630-5",
+    "P02-20240211-182630-32",
+    "P02-20240211-182630-36",
+    "P02-20240211-182630-37",
+    "P02-20240211-182630-38"
+   ],
+   "n_interruptions_gt60s": 0,
+   "method_e_goal_id": "E_g2",
+   "sound_cues": [
+    "snd11923",
+    "snd11925",
+    "snd11926",
+    "snd11927",
+    "snd11928"
+   ]
+  },
+  {
+   "idx": 2,
+   "text": "Check the recipe, hear the oven alarm, put on oven gloves, and take the hot trays out of the oven to uncover the mushrooms.",
+   "t0": 18.13,
+   "t1": 59.28,
+   "action_ids": [
+    "P02-20240211-182630-9",
+    "P02-20240211-182630-10",
+    "P02-20240211-182630-11",
+    "P02-20240211-182630-12",
+    "P02-20240211-182630-13",
+    "P02-20240211-182630-14",
+    "P02-20240211-182630-15",
+    "P02-20240211-182630-16",
+    "P02-20240211-182630-17",
+    "P02-20240211-182630-19",
+    "P02-20240211-182630-20",
+    "P02-20240211-182630-21",
+    "P02-20240211-182630-22",
+    "P02-20240211-182630-23",
+    "P02-20240211-182630-24",
+    "P02-20240211-182630-25",
+    "P02-20240211-182630-26",
+    "P02-20240211-182630-27",
+    "P02-20240211-182630-28",
+    "P02-20240211-182630-29"
+   ],
+   "n_interruptions_gt60s": 0,
+   "method_e_goal_id": "E_g1",
+   "sound_cues": [
+    "snd11923",
+    "snd11925",
+    "snd11926",
+    "snd11927",
+    "snd11928"
+   ]
+  },
+  {
+   "idx": 3,
+   "text": "Cover the mushrooms, put on oven gloves, return the trays to the oven, and set the timer.",
+   "t0": 97.1,
+   "t1": 114.12,
+   "action_ids": [
+    "P02-20240211-182630-40",
+    "P02-20240211-182630-41",
+    "P02-20240211-182630-42",
+    "P02-20240211-182630-43",
+    "P02-20240211-182630-44",
+    "P02-20240211-182630-45",
+    "P02-20240211-182630-46",
+    "P02-20240211-182630-47",
+    "P02-20240211-182630-48",
+    "P02-20240211-182630-51",
+    "P02-20240211-182630-49",
+    "P02-20240211-182630-50"
+   ],
+   "n_interruptions_gt60s": 0,
+   "method_e_goal_id": "E_g3",
+   "sound_cues": []
+  },
+  {
+   "idx": 4,
+   "text": "Hear the oven alarm, put on oven gloves, take the hot trays out of the oven, and return one tray.",
+   "t0": 442.64,
+   "t1": 488.9,
+   "action_ids": [
+    "P02-20240211-182630-238",
+    "P02-20240211-182630-239",
+    "P02-20240211-182630-240",
+    "P02-20240211-182630-241",
+    "P02-20240211-182630-242",
+    "P02-20240211-182630-243",
+    "P02-20240211-182630-244",
+    "P02-20240211-182630-245",
+    "P02-20240211-182630-246",
+    "P02-20240211-182630-247",
+    "P02-20240211-182630-262",
+    "P02-20240211-182630-263",
+    "P02-20240211-182630-264"
+   ],
+   "n_interruptions_gt60s": 0,
+   "method_e_goal_id": "E_g4",
+   "sound_cues": [
+    "snd12176"
+   ]
+  }
+ ],
+ "source": {
+  "method": "E",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out_gap_en/P02-20240211-182630/merged.json"
+ },
+ "sound_cues": [
+  {
+   "id": "snd11923",
+   "class": "beep",
+   "t0": 22.46,
+   "t1": 22.95,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd11925",
+   "class": "beep",
+   "t0": 24.58,
+   "t1": 24.99,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd11926",
+   "class": "beep",
+   "t0": 26.62,
+   "t1": 26.95,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd11927",
+   "class": "beep",
+   "t0": 28.66,
+   "t1": 29.11,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd11928",
+   "class": "beep",
+   "t0": 30.56,
+   "t1": 30.93,
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd12175",
+   "class": "beep",
+   "t0": 439.13,
+   "t1": 439.63,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd12176",
+   "class": "beep",
+   "t0": 441.18,
+   "t1": 441.66,
+   "in_sub_goal": true
+  }
+ ]
+}

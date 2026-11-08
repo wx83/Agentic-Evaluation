@@ -11,7 +11,12 @@
     "action_recognition",
     "event_object_role"
    ],
-   "matched": false
+   "matched": true,
+   "t0": 1147.64,
+   "t1": 1149.32,
+   "record": "narration:P03-20240216-185832-492",
+   "record_text": "Put down the now dry frying pan on the bottom left corner of the kitchen hob.",
+   "score": 6.0
   },
   {
    "event_id": "s1e2",
@@ -40,7 +45,12 @@
     "spatial_near",
     "spatial_side"
    ],
-   "matched": false
+   "matched": true,
+   "t0": 1522.59,
+   "t1": 1523.18,
+   "record": "narration:P03-20240216-185832-644",
+   "record_text": "put the salt on the kitchen top next to the hob",
+   "score": 3.5
   },
   {
    "event_id": "s2e2",
@@ -52,7 +62,12 @@
     "spatial_near",
     "spatial_side"
    ],
-   "matched": false
+   "matched": true,
+   "t0": 1556.21,
+   "t1": 1557.11,
+   "record": "narration:P03-20240216-185832-657",
+   "record_text": "put down lid on the kitchen top next to the frying pan",
+   "score": 3.5
   },
   {
    "event_id": "s3e1",
@@ -145,7 +160,12 @@
     "action_recognition",
     "event_object_role"
    ],
-   "matched": false
+   "matched": true,
+   "t0": 1829.43,
+   "t1": 1833.08,
+   "record": "narration:P03-20240216-185832-785",
+   "record_text": "Using the spatula that I'm holding in my right hand, stir the potatoes in the frying pan so that they don't get stuck to the bottom of the pan and they get cooked evenly.",
+   "score": 6.0
   },
   {
    "event_id": "s5e2",
@@ -297,7 +317,7 @@
   }
  ],
  "n_events": 20,
- "n_matched": 13,
+ "n_matched": 17,
  "n_sound": 1,
  "n_sound_matched": 1
 }

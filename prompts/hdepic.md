@@ -12,10 +12,21 @@ be seen or heard by someone watching: an action on an object (knife cuts
 the broccoli into pieces), a sound (chopping; sizzling starts when the
 vegetables hit the pan), a placement (the knife is put down on the board;
 the bowl goes onto the scale), a state change (the stove is turned on; the
-lid is closed). Only events that matter for THIS goal: not changing hands,
-not wiping the counter, not walking, not incidental objects. Another model
-writes questions only about the events you list; the video contains many
-other actions, which will serve as distraction.
+lid is closed). Only events that matter for THIS goal. Two kinds matter:
+(1) events that change the food or bring it toward the goal; (2) ENABLING
+events that do not change the food but without which the goal could not be
+done, or not done safely: protecting against heat or blades (putting on
+oven gloves before handling a hot tray or pan, holding a hot bowl by the
+rim), making something reachable (opening the oven door, lifting a lid),
+or setting up a device the goal relies on (turning on the hob, setting the
+timer). Include an enabling event whenever the sub-goal involves the hazard
+or the access it addresses, even if the sub-goal text does not name it;
+its relevance says what it enables or what would go wrong without it ("the
+tray is hot: without gloves the person would be burned"). Not events:
+changing hands, wiping the counter, walking, incidental objects -- actions
+whose omission would change nothing. Another model writes questions only
+about the events you list; the video contains many other actions, which
+will serve as distraction.
 
 Rules for events:
 - 1-4 events per sub-goal; repeated sub-goals ("continue stirring") get
@@ -43,7 +54,8 @@ earlier first), ask (what the question should probe about the LATER
 event), answer_hint (what the correct answer rests on, i.e. what the earlier
 event did). Prefer relations whose answer needs the earlier sub-goal (the
 ingredient chopped in k and poured in k+1; a state set in k that k+1 relies
-on). Do not write order relations.
+on; an enabling event and the action it makes possible or safe: gloves on
+in k, the hot tray taken out in k+1). Do not write order relations.
 
 Decision points (for L4): for every sub-goal index k >= 2 and for n+1 (the
 end of the task) say whether the start of sub-goal k is a REAL decision

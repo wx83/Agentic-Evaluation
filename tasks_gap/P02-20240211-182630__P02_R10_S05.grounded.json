@@ -42,7 +42,12 @@
     "action_recognition",
     "event_object_role"
    ],
-   "matched": false
+   "matched": true,
+   "t0": 39.43,
+   "t1": 41.19,
+   "record": "narration:P02-20240211-182630-19",
+   "record_text": "Reach in and grab the baking trays from the top shelf of the oven, first with the right hand, and then grab them with both hands.",
+   "score": 8.5
   },
   {
    "event_id": "s2e3",
@@ -75,7 +80,7 @@
    "t1": 59.28,
    "record": "narration:P02-20240211-182630-29",
    "record_text": "Gently push the baking tray down so that it uncovers the dial for the hob, taking care not to burn the finger.",
-   "score": 6.0
+   "score": 7.0
   },
   {
    "event_id": "s3e2",
@@ -122,7 +127,12 @@
     "action_recognition",
     "event_object_role"
    ],
-   "matched": false
+   "matched": true,
+   "t0": 109.12,
+   "t1": 110.47,
+   "record": "narration:P02-20240211-182630-48",
+   "record_text": "Place the baking trays in the top shelf of the oven using both hands.",
+   "score": 8.5
   },
   {
    "event_id": "s4e3",
@@ -159,7 +169,12 @@
     "action_recognition",
     "event_object_role"
    ],
-   "matched": false
+   "matched": true,
+   "t0": 452.71,
+   "t1": 454.41,
+   "record": "narration:P02-20240211-182630-243",
+   "record_text": "Reach in and grab the baking trays from the top shelf of the oven using the right hand.",
+   "score": 8.5
   },
   {
    "event_id": "s5e3",
@@ -172,11 +187,16 @@
     "event_object_role",
     "action_temporal_order"
    ],
-   "matched": false
+   "matched": true,
+   "t0": 487.8,
+   "t1": 488.3,
+   "record": "narration:P02-20240211-182630-263",
+   "record_text": "Place the baking tray on the top shelf of the oven using the left hand.",
+   "score": 8.5
   }
  ],
  "n_events": 12,
- "n_matched": 7,
+ "n_matched": 11,
  "n_sound": 3,
  "n_sound_matched": 2
 }

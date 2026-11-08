@@ -11,7 +11,12 @@
     "action_recognition",
     "event_object_role"
    ],
-   "matched": false
+   "matched": true,
+   "t0": 1147.64,
+   "t1": 1149.32,
+   "record": "narration:P03-20240216-185832-492",
+   "record_text": "Put down the now dry frying pan on the bottom left corner of the kitchen hob.",
+   "score": 8.5
   },
   {
    "event_id": "s1e2",
@@ -135,7 +140,12 @@
     "action_recognition",
     "event_object_role"
    ],
-   "matched": false
+   "matched": true,
+   "t0": 1742.28,
+   "t1": 1743.33,
+   "record": "narration:P03-20240216-185832-746",
+   "record_text": "With my left hand, pick up the glass lid from the frying pan.",
+   "score": 8.5
   },
   {
    "event_id": "s6e1",
@@ -160,11 +170,11 @@
     "event_object_role"
    ],
    "matched": true,
-   "t0": 1888.63,
-   "t1": 1889.65,
-   "record": "narration:P03-20240216-185832-804",
-   "record_text": "Pick up another chunk of potato that I accidentally spilled over the frying pan onto the lower part of the kitchen hob. This time I use the spatula to collect the potato chunk, helping myself with my left hand by pushing the potato chunk onto the spatula.",
-   "score": 12.0
+   "t0": 1885.73,
+   "t1": 1888.03,
+   "record": "narration:P03-20240216-185832-803",
+   "record_text": "I stir the potatoes in the frying pan using the spatula that I'm holding in my right hand, while holding the frying pan with my left hand. I stir the potatoes so that they are cooked evenly and they don't get burnt or stuck at the bottom of the pan.",
+   "score": 9.5
   },
   {
    "event_id": "s8e1",
@@ -202,11 +212,11 @@
     "event_object_role"
    ],
    "matched": true,
-   "t0": 2139.16,
-   "t1": 2140.41,
-   "record": "narration:P03-20240216-185832-903",
-   "record_text": "I pick up a chunk of potato that I accidentally spilled from the frying pan onto the hob while I was stirring the potatoes. I pick up the potato chunk with the spatula that I'm holding in my right hand while pushing the potato onto the spatula with my left hand.",
-   "score": 12.0
+   "t0": 2128.7,
+   "t1": 2130.43,
+   "record": "narration:P03-20240216-185832-900",
+   "record_text": "With my right hand, stir potatoes using the spatula. I stir the potatoes in the frying pan so that they are cooked evenly and don't get burned or stuck at the bottom of the frying pan.",
+   "score": 9.5
   },
   {
    "event_id": "s10e1",
@@ -219,10 +229,10 @@
     "event_object_role"
    ],
    "matched": true,
-   "t0": 2289.06,
-   "t1": 2289.47,
-   "record": "narration:P03-20240216-185832-942",
-   "record_text": "Flip the spatula above the frying pan to return the potato chunk to the frying pan.",
+   "t0": 2289.39,
+   "t1": 2297.78,
+   "record": "narration:P03-20240216-185832-943",
+   "record_text": "Continue stirring potatoes in the frying pan using the spatula that I'm holding in my right hand, while holding the frying pan in my left hand. This time I do it a little more slowly so that I don't spill more potato chunks.",
    "score": 11.5
   },
   {
@@ -304,7 +314,7 @@
   }
  ],
  "n_events": 20,
- "n_matched": 16,
+ "n_matched": 18,
  "n_sound": 5,
  "n_sound_matched": 5
 }

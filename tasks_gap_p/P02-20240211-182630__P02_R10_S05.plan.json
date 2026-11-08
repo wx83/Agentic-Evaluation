@@ -1,0 +1,516 @@
+{
+ "task_id": "P02-20240211-182630__P02_R10_S05",
+ "prompt_hash": "9f3ef10251",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-08T22:01:08",
+ "input": {
+  "task_id": "P02-20240211-182630__P02_R10_S05",
+  "goal": "Drizzle the roasted mushrooms with the prepared mixture and roast them again.",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Stir the mixture in the saucepan and check the recipe."
+   },
+   {
+    "idx": 2,
+    "text": "Hear the oven alarm and take the baking trays out of the oven."
+   },
+   {
+    "idx": 3,
+    "text": "Uncover the mushrooms and pour the mixture over them."
+   },
+   {
+    "idx": 4,
+    "text": "Cover the mushrooms, return them to the oven, and set the timer."
+   },
+   {
+    "idx": 5,
+    "text": "Hear the oven alarm, remove the baking trays from the oven, and return one tray to the oven."
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L1: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L1: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L2: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L2: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 5
+ },
+ "plan": {
+  "task_id": "P02-20240211-182630__P02_R10_S05",
+  "goal": "Drizzle the roasted mushrooms with the prepared mixture and roast them again.",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The person stirs the mixture in the saucepan with a spoon.",
+      "objects": [
+       "mixture",
+       "saucepan",
+       "spoon"
+      ],
+      "verbs": [
+       "stir"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "spatial_near",
+       "spatial_side"
+      ],
+      "relevance": "mixes the ingredients to prepare the drizzle",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "sound",
+      "description": "A scraping sound is heard as the spoon stirs the mixture.",
+      "objects": [
+       "spoon",
+       "saucepan"
+      ],
+      "verbs": [
+       "scrape",
+       "stir"
+      ],
+      "skills": [
+       "sound_action_binding",
+       "sound_movement_binding",
+       "sound_anchored_spatial_near",
+       "sound_anchored_spatial_side"
+      ],
+      "relevance": "indicates the stirring action is occurring",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "Checking the recipe does not physically change the food or enable a physical action directly related to the food state."
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "sound",
+      "description": "The oven alarm beeps.",
+      "objects": [
+       "oven"
+      ],
+      "verbs": [
+       "beep"
+      ],
+      "skills": [
+       "sound_action_binding",
+       "sound_anchored_spatial_near",
+       "sound_anchored_spatial_side"
+      ],
+      "relevance": "signals that the initial roasting time is complete",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person puts on oven gloves.",
+      "objects": [
+       "oven gloves"
+      ],
+      "verbs": [
+       "put on"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "enables safe handling of the hot baking trays",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e3",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person opens the oven door.",
+      "objects": [
+       "oven door"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "provides access to the baking trays inside the oven",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e4",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person pulls the hot baking trays out of the oven.",
+      "objects": [
+       "baking trays",
+       "oven"
+      ],
+      "verbs": [
+       "pull",
+       "take out"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "spatial_near",
+       "spatial_side"
+      ],
+      "relevance": "removes the mushrooms from the heat to be drizzled",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person removes the foil cover from the baking tray containing the mushrooms.",
+      "objects": [
+       "foil cover",
+       "baking tray",
+       "mushrooms"
+      ],
+      "verbs": [
+       "remove",
+       "uncover"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "spatial_near"
+      ],
+      "relevance": "exposes the mushrooms so the mixture can be poured on them",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person pours the mixture from the saucepan over the mushrooms.",
+      "objects": [
+       "mixture",
+       "saucepan",
+       "mushrooms"
+      ],
+      "verbs": [
+       "pour"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "spatial_near",
+       "spatial_side"
+      ],
+      "relevance": "adds the prepared drizzle to the mushrooms",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e3",
+      "sub_goal": 3,
+      "type": "sound",
+      "description": "A sizzling sound is heard as the mixture hits the hot baking tray.",
+      "objects": [
+       "mixture",
+       "baking tray"
+      ],
+      "verbs": [
+       "sizzle"
+      ],
+      "skills": [
+       "sound_action_binding",
+       "sound_anchored_spatial_near",
+       "sound_anchored_spatial_side"
+      ],
+      "relevance": "indicates the mixture is successfully poured onto the hot surface",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 4,
+    "events": [
+     {
+      "event_id": "s4e1",
+      "sub_goal": 4,
+      "type": "action",
+      "description": "The person places the foil cover back onto the baking tray.",
+      "objects": [
+       "foil cover",
+       "baking tray"
+      ],
+      "verbs": [
+       "place",
+       "cover"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "spatial_near"
+      ],
+      "relevance": "traps heat and moisture for the second roasting phase",
+      "source_ids": []
+     },
+     {
+      "event_id": "s4e2",
+      "sub_goal": 4,
+      "type": "action",
+      "description": "The person pushes the baking trays back into the oven.",
+      "objects": [
+       "baking trays",
+       "oven"
+      ],
+      "verbs": [
+       "push",
+       "return"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "spatial_near",
+       "spatial_side"
+      ],
+      "relevance": "subjects the drizzled mushrooms to heat again",
+      "source_ids": []
+     },
+     {
+      "event_id": "s4e3",
+      "sub_goal": 4,
+      "type": "state",
+      "description": "The person closes the oven door.",
+      "objects": [
+       "oven door"
+      ],
+      "verbs": [
+       "close"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "seals the oven to maintain the roasting temperature",
+      "source_ids": []
+     },
+     {
+      "event_id": "s4e4",
+      "sub_goal": 4,
+      "type": "action",
+      "description": "The person sets the oven timer.",
+      "objects": [
+       "oven timer"
+      ],
+      "verbs": [
+       "set"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "ensures the mushrooms roast for the correct duration",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 5,
+    "events": [
+     {
+      "event_id": "s5e1",
+      "sub_goal": 5,
+      "type": "sound",
+      "description": "The oven alarm beeps again.",
+      "objects": [
+       "oven"
+      ],
+      "verbs": [
+       "beep"
+      ],
+      "skills": [
+       "sound_action_binding",
+       "sound_anchored_spatial_near",
+       "sound_anchored_spatial_side"
+      ],
+      "relevance": "signals that the second roasting time is complete",
+      "source_ids": []
+     },
+     {
+      "event_id": "s5e2",
+      "sub_goal": 5,
+      "type": "action",
+      "description": "The person removes the baking trays from the oven.",
+      "objects": [
+       "baking trays",
+       "oven"
+      ],
+      "verbs": [
+       "remove"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "spatial_near",
+       "spatial_side"
+      ],
+      "relevance": "takes the roasted food out of the heat",
+      "source_ids": []
+     },
+     {
+      "event_id": "s5e3",
+      "sub_goal": 5,
+      "type": "action",
+      "description": "The person puts one baking tray back into the oven.",
+      "objects": [
+       "baking tray",
+       "oven"
+      ],
+      "verbs": [
+       "put back",
+       "return"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "spatial_near",
+       "spatial_side"
+      ],
+      "relevance": "continues roasting the contents of one specific tray",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e4",
+     "s3e1"
+    ],
+    "ask": "Why was the person able to uncover the mushrooms?",
+    "answer_hint": "The baking trays were taken out of the oven in the previous step."
+   },
+   {
+    "rel_id": "r2",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s2e3",
+     "s3e2"
+    ],
+    "ask": "Is the oven door open or closed while the mixture is being poured?",
+    "answer_hint": "The oven door was opened to remove the trays and not closed yet."
+   },
+   {
+    "rel_id": "r3",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s3e2",
+     "s4e1"
+    ],
+    "ask": "What was done to the mushrooms immediately before they were covered again?",
+    "answer_hint": "The prepared mixture was poured over them."
+   },
+   {
+    "rel_id": "r4",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s4e4",
+     "s5e1"
+    ],
+    "ask": "Why did the oven alarm beep?",
+    "answer_hint": "The oven timer was set in the previous step."
+   },
+   {
+    "rel_id": "r5",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s4e3",
+     "s5e2"
+    ],
+    "ask": "What must be done to the oven before the baking trays can be removed?",
+    "answer_hint": "The oven door was closed in the previous step and must be opened."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The decision to take the trays out is prompted by the sound of the oven alarm."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The person must decide to transition from removing the trays to uncovering and pouring the mixture."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "The pouring is complete, requiring a decision to cover the trays and return them to the oven."
+   },
+   {
+    "idx": 5,
+    "real": true,
+    "why": "The decision to remove the trays again is prompted by the sound of the second oven alarm."
+   },
+   {
+    "idx": 6,
+    "real": true,
+    "why": "The person must decide that the task is complete after returning one tray to the oven."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 1775,
+  "tok_out": 5209,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 11391,
+ "prompt_variant": "hdepic"
+}

@@ -1,0 +1,789 @@
+{
+ "task_id": "P03-20240216-185832__P03_R04_S02",
+ "prompt_hash": "f7c7c239f4",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-08T22:03:40",
+ "input": {
+  "task_id": "P03-20240216-185832__P03_R04_S02",
+  "goal": "Fry the potatoes in a pan with oil, stirring frequently, splitting chunks, and adding salt",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Dry the frying pan, place it on the hob, and pour olive oil into it"
+   },
+   {
+    "idx": 2,
+    "text": "Get salt and clear space on the kitchen top"
+   },
+   {
+    "idx": 3,
+    "text": "Stir the potatoes, sprinkle salt, and turn on the extractor fan"
+   },
+   {
+    "idx": 4,
+    "text": "Stir the potatoes and cover the pan with a lid"
+   },
+   {
+    "idx": 5,
+    "text": "Remove the lid and stir the potatoes"
+   },
+   {
+    "idx": 6,
+    "text": "Remove the lid, stir the potatoes, and lower the heat"
+   },
+   {
+    "idx": 7,
+    "text": "Clean up spilled oil and potato from the hob"
+   },
+   {
+    "idx": 8,
+    "text": "Stir the potatoes and return a spilled chunk to the pan"
+   },
+   {
+    "idx": 9,
+    "text": "Stir the potatoes and turn down the heat"
+   },
+   {
+    "idx": 10,
+    "text": "Remove the lid, stir the potatoes, and return a spilled chunk"
+   },
+   {
+    "idx": 11,
+    "text": "Remove the lid, stir the potatoes, and collect spilled chunks"
+   },
+   {
+    "idx": 12,
+    "text": "Turn the hob back on, remove the lid, stir, and split potato chunks"
+   },
+   {
+    "idx": 13,
+    "text": "Stir the potatoes and align the pan"
+   },
+   {
+    "idx": 14,
+    "text": "Remove the lid and stir the potatoes"
+   },
+   {
+    "idx": 15,
+    "text": "Stir the potatoes and split chunks to check if they are cooked"
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L1: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L1: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L2: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L2: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 15
+ },
+ "plan": {
+  "task_id": "P03-20240216-185832__P03_R04_S02",
+  "goal": "Fry the potatoes in a pan with oil, stirring frequently, splitting chunks, and adding salt",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "placement",
+      "description": "The frying pan is placed on the hob.",
+      "objects": [
+       "frying pan",
+       "hob"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "it positions the pan for heating",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "Olive oil is poured into the frying pan.",
+      "objects": [
+       "olive oil",
+       "frying pan"
+      ],
+      "verbs": [
+       "pour"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "it adds the cooking fat needed to fry the potatoes",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e3",
+      "sub_goal": 1,
+      "type": "sound",
+      "description": "The sound of oil pouring into the pan.",
+      "objects": [
+       "olive oil",
+       "frying pan"
+      ],
+      "verbs": [
+       "pour"
+      ],
+      "skills": [
+       "sound_action_binding",
+       "sound_movement_binding"
+      ],
+      "relevance": "it indicates the oil is being added to the pan",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The salt container is picked up.",
+      "objects": [
+       "salt container"
+      ],
+      "verbs": [
+       "pick"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "it enables the person to season the potatoes",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "clearing space on the kitchen top does not change the food or bring it toward the goal"
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The potatoes are stirred in the pan with a utensil.",
+      "objects": [
+       "potatoes",
+       "frying pan",
+       "utensil"
+      ],
+      "verbs": [
+       "stir"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "it ensures the potatoes cook evenly",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "Salt is sprinkled over the potatoes in the pan.",
+      "objects": [
+       "salt",
+       "potatoes",
+       "frying pan"
+      ],
+      "verbs": [
+       "sprinkle"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "it seasons the potatoes",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e3",
+      "sub_goal": 3,
+      "type": "state",
+      "description": "The extractor fan is turned on.",
+      "objects": [
+       "extractor fan"
+      ],
+      "verbs": [
+       "turn"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "it removes smoke and odors generated by frying",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 4,
+    "events": [
+     {
+      "event_id": "s4e1",
+      "sub_goal": 4,
+      "type": "state",
+      "description": "The pan is covered with a lid.",
+      "objects": [
+       "frying pan",
+       "lid"
+      ],
+      "verbs": [
+       "cover"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "it traps heat to cook the potatoes faster",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "stirring the potatoes is repeated from the previous sub-goal"
+   },
+   {
+    "idx": 5,
+    "events": [
+     {
+      "event_id": "s5e1",
+      "sub_goal": 5,
+      "type": "state",
+      "description": "The lid is removed from the pan.",
+      "objects": [
+       "lid",
+       "frying pan"
+      ],
+      "verbs": [
+       "remove"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "it allows access to the potatoes for stirring",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "stirring the potatoes is repeated"
+   },
+   {
+    "idx": 6,
+    "events": [
+     {
+      "event_id": "s6e1",
+      "sub_goal": 6,
+      "type": "state",
+      "description": "The lid is removed from the pan.",
+      "objects": [
+       "lid",
+       "frying pan"
+      ],
+      "verbs": [
+       "remove"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "it allows access to the potatoes",
+      "source_ids": []
+     },
+     {
+      "event_id": "s6e2",
+      "sub_goal": 6,
+      "type": "state",
+      "description": "The heat on the hob is lowered.",
+      "objects": [
+       "hob"
+      ],
+      "verbs": [
+       "lower"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "it prevents the potatoes from burning",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "stirring the potatoes is repeated"
+   },
+   {
+    "idx": 7,
+    "events": [],
+    "irrelevant": "cleaning up spilled oil and potato from the hob does not change the food or bring it toward the goal"
+   },
+   {
+    "idx": 8,
+    "events": [
+     {
+      "event_id": "s8e1",
+      "sub_goal": 8,
+      "type": "action",
+      "description": "A spilled potato chunk is returned to the pan.",
+      "objects": [
+       "potato chunk",
+       "frying pan"
+      ],
+      "verbs": [
+       "return"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "it ensures all the food is cooked",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "stirring the potatoes is repeated"
+   },
+   {
+    "idx": 9,
+    "events": [
+     {
+      "event_id": "s9e1",
+      "sub_goal": 9,
+      "type": "state",
+      "description": "The heat on the hob is turned down.",
+      "objects": [
+       "hob"
+      ],
+      "verbs": [
+       "turn"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "it adjusts the cooking temperature to prevent burning",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "stirring the potatoes is repeated"
+   },
+   {
+    "idx": 10,
+    "events": [
+     {
+      "event_id": "s10e1",
+      "sub_goal": 10,
+      "type": "state",
+      "description": "The lid is removed from the pan.",
+      "objects": [
+       "lid",
+       "frying pan"
+      ],
+      "verbs": [
+       "remove"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "it allows access to the potatoes",
+      "source_ids": []
+     },
+     {
+      "event_id": "s10e2",
+      "sub_goal": 10,
+      "type": "action",
+      "description": "A spilled potato chunk is returned to the pan.",
+      "objects": [
+       "potato chunk",
+       "frying pan"
+      ],
+      "verbs": [
+       "return"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "it ensures all the food is cooked",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "stirring the potatoes is repeated"
+   },
+   {
+    "idx": 11,
+    "events": [
+     {
+      "event_id": "s11e1",
+      "sub_goal": 11,
+      "type": "state",
+      "description": "The lid is removed from the pan.",
+      "objects": [
+       "lid",
+       "frying pan"
+      ],
+      "verbs": [
+       "remove"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "it allows access to the potatoes",
+      "source_ids": []
+     },
+     {
+      "event_id": "s11e2",
+      "sub_goal": 11,
+      "type": "action",
+      "description": "Spilled potato chunks are collected.",
+      "objects": [
+       "potato chunks"
+      ],
+      "verbs": [
+       "collect"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "it gathers food that fell out of the pan",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "stirring the potatoes is repeated"
+   },
+   {
+    "idx": 12,
+    "events": [
+     {
+      "event_id": "s12e1",
+      "sub_goal": 12,
+      "type": "state",
+      "description": "The hob is turned back on.",
+      "objects": [
+       "hob"
+      ],
+      "verbs": [
+       "turn"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "it resumes heating the pan",
+      "source_ids": []
+     },
+     {
+      "event_id": "s12e2",
+      "sub_goal": 12,
+      "type": "state",
+      "description": "The lid is removed from the pan.",
+      "objects": [
+       "lid",
+       "frying pan"
+      ],
+      "verbs": [
+       "remove"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "it allows access to the potatoes",
+      "source_ids": []
+     },
+     {
+      "event_id": "s12e3",
+      "sub_goal": 12,
+      "type": "action",
+      "description": "Potato chunks are split in the pan with a utensil.",
+      "objects": [
+       "potato chunks",
+       "frying pan",
+       "utensil"
+      ],
+      "verbs": [
+       "split"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "it breaks the potatoes into smaller pieces for better cooking",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "stirring the potatoes is repeated"
+   },
+   {
+    "idx": 13,
+    "events": [
+     {
+      "event_id": "s13e1",
+      "sub_goal": 13,
+      "type": "action",
+      "description": "The pan is aligned on the hob.",
+      "objects": [
+       "frying pan",
+       "hob"
+      ],
+      "verbs": [
+       "align"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "it ensures the pan is properly positioned over the heat source",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "stirring the potatoes is repeated"
+   },
+   {
+    "idx": 14,
+    "events": [
+     {
+      "event_id": "s14e1",
+      "sub_goal": 14,
+      "type": "state",
+      "description": "The lid is removed from the pan.",
+      "objects": [
+       "lid",
+       "frying pan"
+      ],
+      "verbs": [
+       "remove"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "it allows access to the potatoes",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "stirring the potatoes is repeated"
+   },
+   {
+    "idx": 15,
+    "events": [
+     {
+      "event_id": "s15e1",
+      "sub_goal": 15,
+      "type": "action",
+      "description": "Potato chunks are split in the pan to check if they are cooked.",
+      "objects": [
+       "potato chunks",
+       "frying pan"
+      ],
+      "verbs": [
+       "split"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "it tests the doneness of the potatoes",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "stirring the potatoes is repeated"
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e1",
+     "s3e2"
+    ],
+    "ask": "what is sprinkled over the potatoes",
+    "answer_hint": "the salt container was picked up in the previous step"
+   },
+   {
+    "rel_id": "r2",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s3e3",
+     "s4e1"
+    ],
+    "ask": "what is the state of the extractor fan",
+    "answer_hint": "the extractor fan was turned on in the previous step"
+   },
+   {
+    "rel_id": "r3",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s4e1",
+     "s5e1"
+    ],
+    "ask": "what is removed from the pan",
+    "answer_hint": "the pan was covered with a lid in the previous step"
+   },
+   {
+    "rel_id": "r4",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s9e1",
+     "s10e1"
+    ],
+    "ask": "what is the state of the hob heat",
+    "answer_hint": "the heat was turned down in the previous step"
+   },
+   {
+    "rel_id": "r5",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s12e1",
+     "s13e1"
+    ],
+    "ask": "what is the state of the hob",
+    "answer_hint": "the hob was turned back on in the previous step"
+   },
+   {
+    "rel_id": "r6",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s14e1",
+     "s15e1"
+    ],
+    "ask": "what makes it possible to split the potato chunks",
+    "answer_hint": "the lid was removed from the pan in the previous step"
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "the pan is on the hob with oil, and the person decides to get salt while it heats up"
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "the person decides to start stirring and seasoning the potatoes"
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "the person decides to cover the pan to let the potatoes cook"
+   },
+   {
+    "idx": 5,
+    "real": true,
+    "why": "the person decides to check and stir the potatoes"
+   },
+   {
+    "idx": 6,
+    "real": true,
+    "why": "the person decides to check the potatoes and lower the heat"
+   },
+   {
+    "idx": 7,
+    "real": true,
+    "why": "the person decides to clean up the spill"
+   },
+   {
+    "idx": 8,
+    "real": true,
+    "why": "the person decides to return the spilled chunk"
+   },
+   {
+    "idx": 9,
+    "real": true,
+    "why": "the person decides to turn down the heat further"
+   },
+   {
+    "idx": 10,
+    "real": true,
+    "why": "the person decides to check the potatoes and return a chunk"
+   },
+   {
+    "idx": 11,
+    "real": true,
+    "why": "the person decides to check the potatoes and collect chunks"
+   },
+   {
+    "idx": 12,
+    "real": true,
+    "why": "the person decides to turn the hob back on and split chunks"
+   },
+   {
+    "idx": 13,
+    "real": true,
+    "why": "the person decides to align the pan"
+   },
+   {
+    "idx": 14,
+    "real": true,
+    "why": "the person decides to check the potatoes again"
+   },
+   {
+    "idx": 15,
+    "real": true,
+    "why": "the person decides to split chunks to check if they are cooked"
+   },
+   {
+    "idx": 16,
+    "real": true,
+    "why": "the potatoes are cooked and the task is finished"
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 1998,
+  "tok_out": 7991,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 16059,
+ "prompt_variant": "hdepic"
+}

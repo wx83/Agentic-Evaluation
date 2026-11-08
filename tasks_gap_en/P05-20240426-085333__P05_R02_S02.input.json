@@ -1,0 +1,93 @@
+{
+ "task_id": "P05-20240426-085333__P05_R02_S02",
+ "goal": "Stir the porridge and microwave it for an additional minute.",
+ "official_step": "Leave for a few minutes, stir, then microwave for a further minute.",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "P05-20240426-085333",
+ "recipe": "Porridge (P05_R02)",
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Hear the microwave beep, get a spoon, stir the porridge in the microwave, and microwave it for another minute.",
+   "t0": 251.0,
+   "t1": 264.91,
+   "action_ids": [
+    "P05-20240426-085333-124",
+    "P05-20240426-085333-125",
+    "P05-20240426-085333-126",
+    "P05-20240426-085333-127",
+    "P05-20240426-085333-128",
+    "P05-20240426-085333-129",
+    "P05-20240426-085333-130",
+    "P05-20240426-085333-131",
+    "P05-20240426-085333-132",
+    "P05-20240426-085333-133",
+    "P05-20240426-085333-134"
+   ],
+   "n_interruptions_gt60s": 0,
+   "method_e_goal_id": "E_g1",
+   "sound_cues": []
+  },
+  {
+   "idx": 2,
+   "text": "Hear the microwave beep, stir the porridge in the microwave again, and microwave it for another minute.",
+   "t0": 325.0,
+   "t1": 334.59,
+   "action_ids": [
+    "P05-20240426-085333-161",
+    "P05-20240426-085333-162",
+    "P05-20240426-085333-163",
+    "P05-20240426-085333-164",
+    "P05-20240426-085333-165",
+    "P05-20240426-085333-166"
+   ],
+   "n_interruptions_gt60s": 0,
+   "method_e_goal_id": "E_g2",
+   "sound_cues": [
+    "snd29315"
+   ]
+  },
+  {
+   "idx": 3,
+   "text": "Carefully take the hot porridge out of the microwave by the rim and stir it.",
+   "t0": 410.12,
+   "t1": 430.84,
+   "action_ids": [
+    "P05-20240426-085333-185",
+    "P05-20240426-085333-186",
+    "P05-20240426-085333-187",
+    "P05-20240426-085333-188",
+    "P05-20240426-085333-189",
+    "P05-20240426-085333-190",
+    "P05-20240426-085333-191",
+    "P05-20240426-085333-192",
+    "P05-20240426-085333-193",
+    "P05-20240426-085333-194"
+   ],
+   "n_interruptions_gt60s": 0,
+   "method_e_goal_id": "E_g3",
+   "sound_cues": []
+  }
+ ],
+ "source": {
+  "method": "E",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out_gap_en/P05-20240426-085333/merged.json"
+ },
+ "sound_cues": [
+  {
+   "id": "snd29303",
+   "class": "kettle / mixer / appliance",
+   "t0": 294.15,
+   "t1": 316.95,
+   "in_sub_goal": false
+  },
+  {
+   "id": "snd29315",
+   "class": "beep",
+   "t0": 324.11,
+   "t1": 326.34,
+   "in_sub_goal": true
+  }
+ ]
+}

@@ -91,6 +91,10 @@ def segments(rec, vid, acts, recipe_id=None):
 CUE_CLASSES = {"beep", "sizzling / boiling", "kettle / mixer / appliance"}
 SELF_RE = re.compile(r"press|button|setting|adjust|switch (on|off)|turn (on|off)|knob|dial|set the|start the|plug", re.I)
 GAP_PRE, GAP_RESP, GAP_LEAD = 5.0, 30.0, 30.0
+ENABLING = False
+ENABLING_NOTE = """
+
+Enabling and safety actions (putting on oven gloves before handling something hot, opening the oven door, lifting a lid, turning on the hob) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description when they protect against a hazard, e.g. "Put on oven gloves and take the hot trays out of the oven"."""
 GAP_NOTE = """
 
 Sound cues heard in this segment (official sound annotations; the person was doing something else when some of them started):
@@ -201,6 +205,7 @@ def run(nar, rec, vid, recipe_id=None, out=None, model=MODEL, annot=None, gaps=F
             for attempt in range(3):
                 usr = USR.format(VID=vid, RECIPE=recipe or label or "unknown", SEG=seg["seg_id"], SUMMARY=seg["summary"], N=len(ids), ACTIONS="\n".join(fmt_action(T[i]) for i in ids))
                 if seg.get("cues"): usr += GAP_NOTE.format(CUES="\n".join(seg["cues"]))
+                if ENABLING: usr += ENABLING_NOTE
                 r = call_llm(SYS, usr, model)
                 r.setdefault("unassigned_action_ids", r.pop("unrelated_action_ids", [])); errs, warns = validate_window(r, ids); r["_validation"] = {"errors": errs, "warnings": warns}
                 if not errs: break
@@ -257,8 +262,10 @@ if __name__ == "__main__":
     ap.add_argument("-o", "--out", help="输出目录(单个视频时);默认 out/<video>"); ap.add_argument("--model", default=MODEL)
     ap.add_argument("--stats", metavar="ROOT", help="对 ROOT/*/merged.json 算分布,打印 JSON")
     ap.add_argument("--audio-gaps", action="store_true", help="可选:把「step 窗口之间的外部声音 cue → 人回到这个 step」那段 narration 并进 step 段(默认关,与 pyramid2 Method E 相同)")
+    ap.add_argument("--enabling-actions", action="store_true", help="可选:让模型把 enabling / safety 动作(戴手套、开烤箱门……)留在它服务的 sub-goal 里并写进描述")
     ap.add_argument("--only-steps", nargs="*", help="只跑这些官方 step(不跑 no-step 窗口),用于快速测试")
     a = ap.parse_args()
     if a.stats: print(json.dumps(stats(a.stats), indent=1, ensure_ascii=False)); sys.exit(0)
+    ENABLING = a.enabling_actions
     nar, rec = load_annot(a.annot)
     for v in a.video: run(nar, rec, v, a.recipe, a.out if len(a.video) == 1 else None, a.model, annot=a.annot, gaps=a.audio_gaps, only_steps=a.only_steps)

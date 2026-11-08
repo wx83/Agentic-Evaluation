@@ -1,0 +1,150 @@
+{
+ "task_id": "P05-20240426-085333__P05_R02_S02",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "sound",
+   "description": "The microwave emits a beep sound.",
+   "skills": [
+    "sound_action_binding",
+    "sound_anchored_spatial_near"
+   ],
+   "matched": true,
+   "t0": 263.75,
+   "t1": 264.49,
+   "record": "sound:beep"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person picks up a spoon.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 252.37,
+   "t1": 253.87,
+   "record": "narration:P05-20240426-085333-125",
+   "record_text": "pick up spoon from the cutlery drawer",
+   "score": 4.0
+  },
+  {
+   "event_id": "s1e3",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person opens the microwave door and stirs the porridge in the porridge bowl with the spoon.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 257.86,
+   "t1": 260.14,
+   "record": "narration:P05-20240426-085333-130",
+   "record_text": "Stir the porridge in the microwave with the spoon in my right hand.",
+   "score": 9.0
+  },
+  {
+   "event_id": "s1e4",
+   "sub_goal": 1,
+   "type": "state",
+   "description": "The person closes the microwave door and starts the microwave.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 261.98,
+   "t1": 262.63,
+   "record": "narration:P05-20240426-085333-132",
+   "record_text": "Close the microwave door with my left hand.",
+   "score": 6.0
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "sound",
+   "description": "The microwave emits a beep sound.",
+   "skills": [
+    "sound_action_binding",
+    "sound_anchored_spatial_near"
+   ],
+   "matched": true,
+   "t0": 324.11,
+   "t1": 326.34,
+   "record": "sound:beep"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person opens the microwave door and stirs the porridge in the porridge bowl with the spoon.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 326.44,
+   "t1": 327.35,
+   "record": "narration:P05-20240426-085333-162",
+   "record_text": "Open the microwave by pressing the door release from the bottom right hand with my right hand, which is also holding a spoon.",
+   "score": 9.0
+  },
+  {
+   "event_id": "s2e3",
+   "sub_goal": 2,
+   "type": "state",
+   "description": "The person closes the microwave door and starts the microwave for another minute.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 332.27,
+   "t1": 333.21,
+   "record": "narration:P05-20240426-085333-165",
+   "record_text": "close the microwave door with my left hand",
+   "score": 6.0
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person opens the microwave door and holds the hot porridge bowl by the rim to take it out safely.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 413.86,
+   "t1": 415.67,
+   "record": "narration:P05-20240426-085333-187",
+   "record_text": "pick up porridge with both hands only by the rim of the bowl because it's very hot.",
+   "score": 7.0
+  },
+  {
+   "event_id": "s3e2",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person stirs the porridge in the porridge bowl with the spoon.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 416.77,
+   "t1": 423.94,
+   "record": "narration:P05-20240426-085333-189",
+   "record_text": "stir porridge using spoon in my right hand",
+   "score": 6.5
+  }
+ ],
+ "n_events": 9,
+ "n_matched": 9,
+ "n_sound": 2,
+ "n_sound_matched": 2
+}

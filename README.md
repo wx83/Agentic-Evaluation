@@ -40,6 +40,8 @@ python3 planner.py tasks/<video>__<step_id>.input.json -o tasks/<video>__<step_i
 Method E 只取 step 时间窗里的 narration,「在做别的事时听到 alarm → 回来处理」那段常落进 no-step 窗口,声音 cue 和响应被拆开。打开 `--audio-gaps` 后:
 - 外部声音 cue(beep / sizzling / appliance,开始前 2.5 s 内没有按按钮 / 拧旋钮的 narration)落在这个 step 的两段窗口之间(或第一段前 30 s 内),且人在 cue 结束后 30 s 内回到这个 step:把 [cue − 5 s, 下一段开始] 里还没归入任何 step 的 narration 并进这个 step;
 - 这一段的外部 cue 列进 user message,并加一句「sub-goal 因声音开始时在描述里写出来」;system prompt 不变。
+`--enabling-actions`(可选):user message 加一句——戴手套、开烤箱门、掀盖子、开火这类 enabling / safety 动作归它服务的 sub-goal,不判成 unrelated;防烫 / 防割的要写进描述。
+
 `--only-steps S1 S2` 只跑指定 step(不跑 no-step 窗口),用于快速测试。
 
 `ground_events.py`(sg.match_events 的简化版)把 planner event 对到标注拿时间:action / placement / state → 同 sub-goal 内物体和动词都对得上的 narration(open / close 等反义不算);sound → sub-goal 时间段内类别对得上的声音标注。
@@ -54,6 +56,10 @@ Method E 只取 step 时间窗里的 narration,「在做别的事时听到 alarm
 | `P02-20240211-182630__P02_R10_S05` mushroom kebab(oven 计时器) | 4 · 6/10(0/0) | 5 · 7/12(2/3) |
 | `P03-20240216-185832__P03_R04_S02` tortilla(sizzling) | 9 · 13/20(1/1) | 14 · 16/20(5/5) |
 | 合计 | 27/41(2/3) | 31/41(9/10) |
+
+(上表是旧匹配器的数;动词按同义类匹配后:Method E 34/41、+ audio gap 38/41、+ audio gap + enabling 42/46,其中戴手套 / 端热碗 4/4。见 `tasks_gap_en/`;`tasks_gap_p/` = 只改 planner prompt 的对照。)
+
+planner prompt(`prompts/hdepic.md`)11-08 起把 event 分两类:改变食物的,和 ENABLING event(不改变食物,但没有它做不成或不安全:戴手套拿热烤盘、开烤箱门、开火);sub-goal 涉及这种危险 / 前提时即使文字没写也要列出,relevance 写明不做会怎样。
 
 可视化(两种做法并排,event 落在视频时间轴上):Space `WitneyWW/hdepic-audio-subgoals`(私有)。
 

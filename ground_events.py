@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """把 planner 的 expected event 对到 HD-EPIC 标注上拿时间(pyramid2 sg.match_events 的简化版,只用于统计 / 可视化)。
 
-- action / placement / state event:在本 sub-goal 的 narration(action_ids)里找,物体与动词都要有交集(反义动词 open / close、put / take 不算),取分数 = 物体交集 × 2 + 动词交集 + 描述词交集 × 0.5 最高的一条;
+- action / placement / state event:在本 sub-goal 的 narration(action_ids)里找,物体与动词(按同义类:put / place / insert / wear,take / remove / pick / lift ……)都要有交集,反义类(put / take、open / close)不算,取分数 = 物体交集 × 2 + 动词交集 + 描述词交集 × 0.5 最高的一条;
 - sound event:在本 sub-goal 时间段(± 3 s)的声音标注里找类别对得上的(beep / alarm -> beep;sizzle / fry -> sizzling;microwave / oven / blender -> appliance;……)。
 对不上的 event 在 pyramid2 里不出题。
 
@@ -18,8 +18,16 @@ SOUND_MAP = [(r"beep|alarm|timer|ding", {"beep"}), (r"sizzl|fry|frying|boil", {"
              (r"water|tap|rinse", {"water"}), (r"open|close|door|lid", {"open / close"}), (r"scrape|scrub|wipe", {"scrub / scrape / scour / wipe"})]
 
 
-ANTONYM = {"open": ("close", "shut"), "close": ("open",), "put": ("take", "remove", "pick"), "place": ("take", "remove", "pick"),
-           "take": ("put", "place"), "remove": ("put", "place", "insert"), "turn": (), "pick": ("put", "place")}
+VCLASS = {**{v: "put" for v in ("put", "place", "set", "insert", "wear", "don", "return", "lay")},
+          **{v: "take" for v in ("take", "remove", "pull", "grab", "pick", "retrieve", "lift", "get", "fetch")},
+          **{v: "open" for v in ("open", "uncover", "unwrap")}, **{v: "close" for v in ("close", "shut", "cover")},
+          **{v: "stir" for v in ("stir", "mix", "whisk", "toss")}, **{v: "cut" for v in ("cut", "chop", "slice", "dice", "split")}}
+CONFLICT = {("put", "take"), ("take", "put"), ("open", "close"), ("close", "open")}
+
+
+def vclass(w):
+    w = stem(w.split()[0]) if w else w
+    return VCLASS.get(w, w)
 
 
 def stem(w):
@@ -56,14 +64,14 @@ def ground(task, plan, annot):
                 if cands:
                     x = cands[0]; g.update(matched=True, t0=round(x["t0"], 2), t1=round(x["t1"], 2), record=f"sound:{x['class']}")
             else:
-                eo = {t for o in e.get("objects", []) for t in toks(o)}; ev = {stem(v) for v in e.get("verbs", [])}; ed = toks(e["description"])
+                eo = {t for o in e.get("objects", []) for t in toks(o)}; ev = {vclass(v) for v in e.get("verbs", [])}; ed = toks(e["description"])
                 best = None
                 for i in s["action_ids"]:
                     if i not in N.index: continue
                     r = N.loc[i]
-                    rn = {t for n in r.nouns for t in toks(n)}; rv = {stem(v) for v in r.verbs}; rt = toks(r.narration)
-                    ov, vv = eo & (rn | rt), ev & (rv | rt)
-                    if not ov or not vv or any(stem(x) in rv | rt for v in ev for x in ANTONYM.get(v, ())): continue      # 物体、动词都要对上;反义动词(open / close)不算
+                    rn = {t for n in r.nouns for t in toks(n)}; rv = {vclass(v) for v in r.verbs}; rt = toks(r.narration)
+                    ov, vv = eo & (rn | rt), ev & (rv | {vclass(w) for w in rt})
+                    if not ov or not vv or any((x, y) in CONFLICT for x in ev for y in rv): continue      # 物体、动词(同义类)都要对上;反义类(put / take、open / close)不算
                     sc = 2 * len(ov) + len(vv) + len(ed & rt) * 0.5
                     if best is None or sc > best[0]: best = (sc, i, r)
                 if best:

@@ -1,0 +1,330 @@
+{
+ "task_id": "P05-20240426-085333__P05_R02_S02",
+ "prompt_hash": "7eba6439cc",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-08T22:02:07",
+ "input": {
+  "task_id": "P05-20240426-085333__P05_R02_S02",
+  "goal": "Stir the porridge and microwave it for an additional minute.",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Hear the microwave beep, get a spoon, stir the porridge in the microwave, and microwave it for another minute."
+   },
+   {
+    "idx": 2,
+    "text": "Hear the microwave beep, stir the porridge in the microwave again, and microwave it for another minute."
+   },
+   {
+    "idx": 3,
+    "text": "Carefully take the hot porridge out of the microwave by the rim and stir it."
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L1: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L1: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L2: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L2: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 3
+ },
+ "plan": {
+  "task_id": "P05-20240426-085333__P05_R02_S02",
+  "goal": "Stir the porridge and microwave it for an additional minute.",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "sound",
+      "description": "The microwave emits a beep sound.",
+      "objects": [
+       "microwave"
+      ],
+      "verbs": [
+       "beep"
+      ],
+      "skills": [
+       "sound_action_binding",
+       "sound_anchored_spatial_near"
+      ],
+      "relevance": "the beep signals that the previous microwave cycle is complete and the next step can begin",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The person picks up a spoon.",
+      "objects": [
+       "spoon"
+      ],
+      "verbs": [
+       "pick up"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the spoon is required as a tool to stir the porridge",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e3",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The person opens the microwave door and stirs the porridge in the porridge bowl with the spoon.",
+      "objects": [
+       "microwave door",
+       "spoon",
+       "porridge",
+       "porridge bowl"
+      ],
+      "verbs": [
+       "open",
+       "stir"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "opening the door provides access to the porridge, and stirring ensures even cooking",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e4",
+      "sub_goal": 1,
+      "type": "state",
+      "description": "The person closes the microwave door and starts the microwave.",
+      "objects": [
+       "microwave door",
+       "microwave"
+      ],
+      "verbs": [
+       "close",
+       "start"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "closing the door and starting the microwave cooks the porridge for the required additional time",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "sound",
+      "description": "The microwave emits a beep sound.",
+      "objects": [
+       "microwave"
+      ],
+      "verbs": [
+       "beep"
+      ],
+      "skills": [
+       "sound_action_binding",
+       "sound_anchored_spatial_near"
+      ],
+      "relevance": "the beep signals that the additional minute of microwaving is complete",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person opens the microwave door and stirs the porridge in the porridge bowl with the spoon.",
+      "objects": [
+       "microwave door",
+       "spoon",
+       "porridge",
+       "porridge bowl"
+      ],
+      "verbs": [
+       "open",
+       "stir"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "opening the door provides access, and stirring again ensures the porridge cooks evenly",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e3",
+      "sub_goal": 2,
+      "type": "state",
+      "description": "The person closes the microwave door and starts the microwave for another minute.",
+      "objects": [
+       "microwave door",
+       "microwave"
+      ],
+      "verbs": [
+       "close",
+       "start"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "closing the door and starting the microwave continues the cooking process",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person opens the microwave door and holds the hot porridge bowl by the rim to take it out safely.",
+      "objects": [
+       "microwave door",
+       "porridge bowl",
+       "microwave"
+      ],
+      "verbs": [
+       "open",
+       "hold",
+       "take out"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "opening the door provides access, and holding the hot bowl by the rim protects the person from burns while removing it",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person stirs the porridge in the porridge bowl with the spoon.",
+      "objects": [
+       "spoon",
+       "porridge",
+       "porridge bowl"
+      ],
+      "verbs": [
+       "stir"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "stirring the porridge after heating ensures a consistent temperature and texture",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e4",
+     "s2e1"
+    ],
+    "ask": "What caused the microwave to beep?",
+    "answer_hint": "The microwave was started for another minute in the previous step."
+   },
+   {
+    "rel_id": "r2",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s1e4",
+     "s2e2"
+    ],
+    "ask": "What must be done to the microwave door before stirring the porridge?",
+    "answer_hint": "The microwave door was closed to start it in the previous step, so it must be opened."
+   },
+   {
+    "rel_id": "r3",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e2"
+    ],
+    "ask": "How does the person have a spoon ready to stir the porridge?",
+    "answer_hint": "The spoon was retrieved in the first step."
+   },
+   {
+    "rel_id": "r4",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s2e3",
+     "s3e1"
+    ],
+    "ask": "What is the state of the microwave door before taking the bowl out?",
+    "answer_hint": "The microwave door was closed to start it in the previous step, so it must be opened."
+   },
+   {
+    "rel_id": "r5",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e3",
+     "s3e1"
+    ],
+    "ask": "Why does the person hold the porridge bowl carefully by the rim?",
+    "answer_hint": "The microwave was run in the previous step, heating the bowl and making it hot to touch."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The person must wait for the microwave to finish cooking, cued by the beep sound, before deciding to stir it again."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The person must wait for the microwave to finish cooking again, cued by the beep sound, before deciding to take the porridge out."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "The person decides the porridge is fully cooked and adequately stirred, completing the task."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 1740,
+  "tok_out": 6485,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 7368,
+ "prompt_variant": "hdepic"
+}
