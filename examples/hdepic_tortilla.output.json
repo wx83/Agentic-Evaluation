@@ -1,11 +1,11 @@
 {
  "task_id": "P03-20240216-185832__P03_R04_S02",
- "prompt_hash": "a473d41bbf",
+ "prompt_hash": "d1be562f83",
  "model": "gcp/google/gemini-3.1-pro-preview",
- "created": "2026-11-08T10:03:02",
+ "created": "2026-11-08T10:23:45",
  "input": {
   "task_id": "P03-20240216-185832__P03_R04_S02",
-  "goal": "Fry the potatoes on a medium-heat pan with abundant oil turning the potatoes frequently so that they don't burn. Split larger chunks with a spatula as they soften while cooking to ensure an even size of chunks. Add a pinch of salt while frying the potatoes.",
+  "goal": "Dry the pan, add oil, fry the potatoes with salt by repeatedly stirring and splitting chunks, and when you hear sizzling, continue stirring to check doneness.",
   "sub_goals": [
    {
     "idx": 1,
@@ -92,7 +92,7 @@
  },
  "plan": {
   "task_id": "P03-20240216-185832__P03_R04_S02",
-  "goal": "Fry the potatoes on a medium-heat pan with abundant oil turning the potatoes frequently so that they don't burn. Split larger chunks with a spatula as they soften while cooking to ensure an even size of chunks. Add a pinch of salt while frying the potatoes.",
+  "goal": "Dry the pan, add oil, fry the potatoes with salt by repeatedly stirring and splitting chunks, and when you hear sizzling, continue stirring to check doneness.",
   "sub_goals": [
    {
     "idx": 1,
@@ -101,7 +101,7 @@
       "event_id": "s1e1",
       "sub_goal": 1,
       "type": "action",
-      "description": "Wipe the frying pan with a towel to dry it.",
+      "description": "Wipe the frying pan with a towel.",
       "objects": [
        "frying pan",
        "towel"
@@ -110,10 +110,11 @@
        "wipe"
       ],
       "skills": [
+       "object_recognition",
        "action_recognition",
        "event_object_role"
       ],
-      "relevance": "prepares the pan for frying",
+      "relevance": "prepares the pan for cooking",
       "source_ids": []
      },
      {
@@ -129,10 +130,11 @@
        "place"
       ],
       "skills": [
+       "object_recognition",
        "action_recognition",
        "spatial_near"
       ],
-      "relevance": "positions the pan on the heat source",
+      "relevance": "positions the pan for heating",
       "source_ids": []
      }
     ],
@@ -145,37 +147,21 @@
       "event_id": "s2e1",
       "sub_goal": 2,
       "type": "action",
-      "description": "Pour olive oil into the frying pan.",
+      "description": "Pour olive oil from a bottle into the frying pan.",
       "objects": [
        "olive oil",
+       "bottle",
        "frying pan"
       ],
       "verbs": [
        "pour"
       ],
       "skills": [
+       "object_recognition",
        "action_recognition",
        "event_object_role"
       ],
-      "relevance": "adds the frying medium to the pan",
-      "source_ids": []
-     },
-     {
-      "event_id": "s2e2",
-      "sub_goal": 2,
-      "type": "sound",
-      "description": "Sound of liquid pouring into the pan.",
-      "objects": [
-       "olive oil",
-       "frying pan"
-      ],
-      "verbs": [
-       "pour"
-      ],
-      "skills": [
-       "sound_action_binding"
-      ],
-      "relevance": "indicates the oil is being added",
+      "relevance": "adds cooking fat to the pan",
       "source_ids": []
      }
     ],
@@ -198,10 +184,11 @@
        "stir"
       ],
       "skills": [
+       "object_recognition",
        "action_recognition",
        "event_object_role"
       ],
-      "relevance": "ensures the potatoes cook evenly without burning",
+      "relevance": "mixes the potatoes with oil",
       "source_ids": []
      },
      {
@@ -217,28 +204,31 @@
        "sprinkle"
       ],
       "skills": [
+       "object_recognition",
        "action_recognition",
        "event_object_role"
       ],
-      "relevance": "seasons the potatoes as required by the goal",
+      "relevance": "seasons the potatoes",
       "source_ids": []
      },
      {
       "event_id": "s3e3",
       "sub_goal": 3,
-      "type": "sound",
-      "description": "Sizzling sound of frying potatoes.",
+      "type": "action",
+      "description": "Stir the potatoes again with the spatula.",
       "objects": [
        "potatoes",
-       "frying pan"
+       "spatula"
       ],
       "verbs": [
-       "fry"
+       "stir"
       ],
       "skills": [
-       "sound_action_binding"
+       "object_recognition",
+       "action_recognition",
+       "action_temporal_order"
       ],
-      "relevance": "indicates the potatoes are actively frying",
+      "relevance": "distributes the salt evenly",
       "source_ids": []
      }
     ],
@@ -259,33 +249,14 @@
        "pick"
       ],
       "skills": [
-       "action_recognition",
-       "object_recognition"
+       "object_recognition",
+       "action_recognition"
       ],
-      "relevance": "prepares to cover the pan",
-      "source_ids": []
-     },
-     {
-      "event_id": "s4e2",
-      "sub_goal": 4,
-      "type": "placement",
-      "description": "Place the glass lid on the frying pan.",
-      "objects": [
-       "glass lid",
-       "frying pan"
-      ],
-      "verbs": [
-       "place"
-      ],
-      "skills": [
-       "action_recognition",
-       "event_object_role"
-      ],
-      "relevance": "covers the pan to trap heat",
+      "relevance": "prepares to cover or uncover the pan",
       "source_ids": []
      }
     ],
-    "irrelevant": ""
+    "irrelevant": "stirring the potatoes is a continuation of the previous sub-goal"
    },
    {
     "idx": 5,
@@ -303,14 +274,15 @@
        "remove"
       ],
       "skills": [
+       "object_recognition",
        "action_recognition",
        "event_object_role"
       ],
-      "relevance": "allows access to stir the potatoes",
+      "relevance": "allows access to the potatoes for stirring",
       "source_ids": []
      }
     ],
-    "irrelevant": "Drying hands is not part of the goal of frying potatoes."
+    "irrelevant": "drying hands is not part of the goal; stirring is a continuation"
    },
    {
     "idx": 6,
@@ -319,22 +291,22 @@
       "event_id": "s6e1",
       "sub_goal": 6,
       "type": "state",
-      "description": "Turn the hob knob to lower the heat.",
+      "description": "Lower the heat on the hob.",
       "objects": [
-       "hob knob"
+       "hob"
       ],
       "verbs": [
-       "turn"
+       "lower"
       ],
       "skills": [
-       "action_recognition",
-       "event_object_role"
+       "object_recognition",
+       "action_recognition"
       ],
-      "relevance": "prevents the potatoes from burning",
+      "relevance": "adjusts the cooking temperature",
       "source_ids": []
      }
     ],
-    "irrelevant": ""
+    "irrelevant": "removing the lid and stirring are repetitions"
    },
    {
     "idx": 7,
@@ -343,46 +315,27 @@
       "event_id": "s7e1",
       "sub_goal": 7,
       "type": "state",
-      "description": "Adjust the hob knob settings.",
+      "description": "Adjust the hob settings.",
       "objects": [
-       "hob knob"
+       "hob"
       ],
       "verbs": [
        "adjust"
       ],
       "skills": [
-       "action_recognition",
-       "event_object_role"
+       "object_recognition",
+       "action_recognition"
       ],
-      "relevance": "maintains the medium heat required by the goal",
+      "relevance": "fine-tunes the cooking temperature",
       "source_ids": []
      }
     ],
-    "irrelevant": "Cleaning the hob is not part of the goal of frying potatoes."
+    "irrelevant": "cleaning the hob is not part of the goal; stirring is a continuation"
    },
    {
     "idx": 8,
-    "events": [
-     {
-      "event_id": "s8e1",
-      "sub_goal": 8,
-      "type": "state",
-      "description": "Turn the hob knob to lower the heat again.",
-      "objects": [
-       "hob knob"
-      ],
-      "verbs": [
-       "turn"
-      ],
-      "skills": [
-       "action_recognition",
-       "event_object_role"
-      ],
-      "relevance": "further reduces heat to prevent burning",
-      "source_ids": []
-     }
-    ],
-    "irrelevant": ""
+    "events": [],
+    "irrelevant": "stirring the potatoes and lowering the heat are continuations of previous actions"
    },
    {
     "idx": 9,
@@ -401,40 +354,20 @@
        "return"
       ],
       "skills": [
+       "object_recognition",
        "action_recognition",
        "event_object_role"
       ],
-      "relevance": "ensures all potatoes are cooked",
+      "relevance": "recovers spilled food",
       "source_ids": []
      }
     ],
-    "irrelevant": ""
+    "irrelevant": "removing the lid and stirring are repetitions"
    },
    {
     "idx": 10,
-    "events": [
-     {
-      "event_id": "s10e1",
-      "sub_goal": 10,
-      "type": "action",
-      "description": "Pick up more spilled potato chunks and return them to the frying pan.",
-      "objects": [
-       "potato chunks",
-       "frying pan"
-      ],
-      "verbs": [
-       "pick",
-       "return"
-      ],
-      "skills": [
-       "action_recognition",
-       "event_object_role"
-      ],
-      "relevance": "ensures all potatoes are cooked",
-      "source_ids": []
-     }
-    ],
-    "irrelevant": ""
+    "events": [],
+    "irrelevant": "removing the lid, stirring, and returning spilled chunks are repetitions"
    },
    {
     "idx": 11,
@@ -443,18 +376,18 @@
       "event_id": "s11e1",
       "sub_goal": 11,
       "type": "state",
-      "description": "Turn the hob knob to turn on the hob.",
+      "description": "Turn on the hob.",
       "objects": [
-       "hob knob"
+       "hob"
       ],
       "verbs": [
        "turn"
       ],
       "skills": [
-       "action_recognition",
-       "event_object_role"
+       "object_recognition",
+       "action_recognition"
       ],
-      "relevance": "resumes the application of heat",
+      "relevance": "resumes heating the pan",
       "source_ids": []
      },
      {
@@ -470,14 +403,15 @@
        "split"
       ],
       "skills": [
+       "object_recognition",
        "action_recognition",
        "event_object_role"
       ],
-      "relevance": "ensures an even size of chunks as required by the goal",
+      "relevance": "breaks down larger pieces for even cooking",
       "source_ids": []
      }
     ],
-    "irrelevant": ""
+    "irrelevant": "removing the lid and stirring are repetitions"
    },
    {
     "idx": 12,
@@ -486,27 +420,27 @@
       "event_id": "s12e1",
       "sub_goal": 12,
       "type": "sound",
-      "description": "Sizzling sound of the potatoes frying.",
+      "description": "Sizzling sound is heard from the frying pan.",
       "objects": [
-       "potatoes",
        "frying pan"
       ],
       "verbs": [
-       "fry"
+       "hear"
       ],
       "skills": [
-       "sound_action_binding"
+       "sound_action_binding",
+       "sound_anchored_spatial_near"
       ],
-      "relevance": "prompts the removal of the lid to check the food",
+      "relevance": "indicates the pan is hot and frying has resumed",
       "source_ids": []
      }
     ],
-    "irrelevant": ""
+    "irrelevant": "removing the lid and stirring are repetitions"
    },
    {
     "idx": 13,
     "events": [],
-    "irrelevant": "Removing the lid and stirring are repeated actions with nothing new added."
+    "irrelevant": "removing the lid and stirring are repetitions"
    },
    {
     "idx": 14,
@@ -521,17 +455,19 @@
        "spatula"
       ],
       "verbs": [
-       "split"
+       "split",
+       "check"
       ],
       "skills": [
+       "object_recognition",
        "action_recognition",
        "event_object_role"
       ],
-      "relevance": "checks if the potatoes are fully cooked and soft",
+      "relevance": "evaluates if the potatoes are fully cooked",
       "source_ids": []
      }
     ],
-    "irrelevant": ""
+    "irrelevant": "stirring is a continuation"
    },
    {
     "idx": 15,
@@ -540,28 +476,28 @@
       "event_id": "s15e1",
       "sub_goal": 15,
       "type": "placement",
-      "description": "Put down the spatula on the counter.",
+      "description": "Put down the spatula.",
       "objects": [
-       "spatula",
-       "counter"
+       "spatula"
       ],
       "verbs": [
        "put"
       ],
       "skills": [
+       "object_recognition",
        "action_recognition",
        "spatial_near"
       ],
-      "relevance": "finishes the active stirring phase",
+      "relevance": "frees hands after stirring",
       "source_ids": []
      }
     ],
-    "irrelevant": ""
+    "irrelevant": "stirring is a continuation"
    },
    {
     "idx": 16,
     "events": [],
-    "irrelevant": "Stirring the potatoes is a repeated action with nothing new added."
+    "irrelevant": "stirring the potatoes is a continuation"
    }
   ],
   "relations": [
@@ -573,134 +509,145 @@
      "s1e2",
      "s2e1"
     ],
-    "ask": "Where is the olive oil poured?",
-    "answer_hint": "The frying pan was placed on the hob."
+    "ask": "what was poured into the pan",
+    "answer_hint": "the pan was placed on the hob"
    },
    {
     "rel_id": "r2",
     "type": "causal_prerequisite",
     "skill": "causal_prerequisite_reasoning",
     "events": [
-     "s4e2",
-     "s5e1"
+     "s2e1",
+     "s3e1"
     ],
-    "ask": "What object is removed from the frying pan?",
-    "answer_hint": "The glass lid was placed on it earlier."
+    "ask": "what was stirred in the pan",
+    "answer_hint": "oil was poured into the pan"
    },
    {
     "rel_id": "r3",
     "type": "causal_prerequisite",
     "skill": "causal_prerequisite_reasoning",
     "events": [
-     "s11e1",
-     "s12e1"
+     "s4e1",
+     "s5e1"
     ],
-    "ask": "What causes the sizzling sound to start?",
-    "answer_hint": "The hob was turned on."
+    "ask": "what was removed from the pan",
+    "answer_hint": "the glass lid was picked up"
    },
    {
     "rel_id": "r4",
     "type": "causal_prerequisite",
     "skill": "causal_prerequisite_reasoning",
     "events": [
+     "s11e1",
+     "s12e1"
+    ],
+    "ask": "what sound was heard from the pan",
+    "answer_hint": "the hob was turned on, causing the pan to heat up"
+   },
+   {
+    "rel_id": "r5",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
      "s14e1",
      "s15e1"
     ],
-    "ask": "What tool is put down on the counter?",
-    "answer_hint": "The spatula was used to split the potato chunks."
+    "ask": "what tool was put down",
+    "answer_hint": "potato chunks were split with the spatula"
    }
   ],
   "decision_points": [
    {
     "idx": 2,
     "real": true,
-    "why": "The frying pan is ready on the hob, prompting the addition of olive oil."
+    "why": "Adding oil is a distinct new step after placing the pan."
    },
    {
     "idx": 3,
     "real": true,
-    "why": "The oil is hot, prompting the addition and seasoning of the potatoes."
+    "why": "Adding salt and stirring is a new step after adding oil."
    },
    {
     "idx": 4,
-    "real": true,
-    "why": "Deciding to cover the frying pan with the glass lid to trap heat."
+    "real": false,
+    "why": "Continues stirring the potatoes."
    },
    {
     "idx": 5,
     "real": true,
-    "why": "Deciding to check the potatoes after they have been covered for a while."
+    "why": "Removing the lid to stir is a new action sequence."
    },
    {
     "idx": 6,
     "real": true,
-    "why": "The frying pan is getting too hot, prompting the decision to lower the heat to prevent burning."
+    "why": "Lowering the heat is a decision to adjust the cooking temperature."
    },
    {
     "idx": 7,
-    "real": true,
-    "why": "Fine-tuning the hob temperature to maintain a medium heat."
+    "real": false,
+    "why": "Adjusting settings is a continuation of heat management."
    },
    {
     "idx": 8,
-    "real": true,
-    "why": "The heat is still too high, prompting another adjustment."
+    "real": false,
+    "why": "Continues lowering the heat and stirring."
    },
    {
     "idx": 9,
-    "real": false,
-    "why": "Returning spilled potato chunks is a reactive action to a mistake during stirring."
+    "real": true,
+    "why": "Returning spilled chunks is a reaction to a spill."
    },
    {
     "idx": 10,
     "real": false,
-    "why": "Returning spilled potato chunks is a reactive action to a mistake during stirring."
+    "why": "Continues returning spilled chunks."
    },
    {
     "idx": 11,
     "real": true,
-    "why": "Deciding to resume cooking by turning on the hob and checking the size of the potato chunks."
+    "why": "Turning on the hob and splitting chunks is a new phase of cooking."
    },
    {
     "idx": 12,
     "real": true,
-    "why": "The sizzling sound cues the person to remove the lid and check the potatoes."
+    "why": "Hearing sizzling prompts the action to remove the lid and stir."
    },
    {
     "idx": 13,
     "real": false,
-    "why": "Routine checking and stirring of the potatoes."
+    "why": "Continues stirring."
    },
    {
     "idx": 14,
     "real": true,
-    "why": "Deciding to test if the potatoes are fully cooked by splitting them."
+    "why": "Splitting chunks to check doneness is a specific evaluation step."
    },
    {
     "idx": 15,
-    "real": true,
-    "why": "Finishing the active stirring phase and putting the tool away."
+    "real": false,
+    "why": "Continues stirring."
    },
    {
     "idx": 16,
     "real": false,
-    "why": "A final routine stir before finishing."
+    "why": "Continues stirring."
    },
    {
     "idx": 17,
     "real": true,
-    "why": "The potatoes are fully cooked and the frying task is complete."
+    "why": "Deciding the potatoes are done and stopping the task."
    }
   ]
  },
  "warnings": [],
  "usage": {
-  "tok_in": 1826,
-  "tok_out": 8417,
+  "tok_in": 1805,
+  "tok_out": 7329,
   "finish_reason": "stop",
   "model": "gcp/google/gemini-3.1-pro-preview"
  },
  "status": "ok",
- "raw_len": 13599,
+ "raw_len": 12461,
  "prompt_variant": "hdepic"
 }

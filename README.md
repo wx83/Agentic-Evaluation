@@ -53,6 +53,7 @@ python3 planner.py examples/hdepic_porridge.input.json -o examples/hdepic_porrid
 ```
 
 task = 一个官方 recipe step 在一个视频里的 prep_times + step_times(与 pyramid2 1023t 相同),sub-goal 由 Gemini 把窗口内 narration 分组(`prompts/hdepic_subgoals.md`)。
+goal 不直接用官方 step 原文(那是书面菜谱,有视频看不到的用量 / 时长,也不含等待时做的事和声音 cue):由 `prompts/hdepic_goal.md` 依据官方 step + 已定 sub-goal 写一句,原文留在 `official_step`(`--official-goal` 保留原文,`--goal-only <input.json>` 只改 goal)。
 audio 扩展:两段窗口之间若有外部声音 cue(beep / sizzling / appliance,排除本人按按钮触发的),且人在 30 s 内回到这个 step,就把这段并进 task,sub-goal 写成 "Hear the oven alarm and turn it off"。
 
 examples 里的三个 audio 重要的 task:`hdepic_porridge`(P05_R02_S02,微波炉 beep)、`hdepic_mushroom_kebab`(P02_R10_S05,oven 计时器)、`hdepic_tortilla`(P03_R04_S02,煎土豆 sizzling)。

@@ -1,11 +1,11 @@
 {
  "task_id": "P05-20240426-085333__P05_R02_S02",
- "prompt_hash": "37beb79092",
+ "prompt_hash": "e1d1b5f5ec",
  "model": "gcp/google/gemini-3.1-pro-preview",
- "created": "2026-11-08T10:03:02",
+ "created": "2026-11-08T10:23:45",
  "input": {
   "task_id": "P05-20240426-085333__P05_R02_S02",
-  "goal": "Leave for a few minutes, stir, then microwave for a further minute.",
+  "goal": "Stir the porridge and start the microwave, peel a banana while waiting, and when the microwave beeps, restart the timer before removing and stirring the porridge.",
   "sub_goals": [
    {
     "idx": 1,
@@ -52,7 +52,7 @@
  },
  "plan": {
   "task_id": "P05-20240426-085333__P05_R02_S02",
-  "goal": "Leave for a few minutes, stir, then microwave for a further minute.",
+  "goal": "Stir the porridge and start the microwave, peel a banana while waiting, and when the microwave beeps, restart the timer before removing and stirring the porridge.",
   "sub_goals": [
    {
     "idx": 1,
@@ -60,11 +60,11 @@
      {
       "event_id": "s1e1",
       "sub_goal": 1,
-      "type": "action",
+      "type": "state",
       "description": "The microwave door is opened.",
       "objects": [
-       "microwave",
-       "microwave door"
+       "microwave door",
+       "microwave"
       ],
       "verbs": [
        "open"
@@ -74,18 +74,18 @@
        "action_recognition",
        "event_object_role"
       ],
-      "relevance": "to access the porridge inside",
+      "relevance": "provides access to the porridge inside the microwave",
       "source_ids": []
      },
      {
       "event_id": "s1e2",
       "sub_goal": 1,
       "type": "action",
-      "description": "The porridge in the bowl is stirred with a spoon.",
+      "description": "The porridge is stirred with a spoon.",
       "objects": [
+       "spoon",
        "porridge",
-       "bowl",
-       "spoon"
+       "bowl"
       ],
       "verbs": [
        "stir"
@@ -93,28 +93,32 @@
       "skills": [
        "object_recognition",
        "action_recognition",
-       "event_object_role"
+       "event_object_role",
+       "spatial_near"
       ],
-      "relevance": "to mix the porridge",
+      "relevance": "mixes the porridge before heating",
       "source_ids": []
      },
      {
       "event_id": "s1e3",
       "sub_goal": 1,
-      "type": "state",
-      "description": "The microwave timer is started.",
+      "type": "action",
+      "description": "The microwave door is closed and the start button is pressed.",
       "objects": [
-       "microwave",
-       "timer"
+       "microwave door",
+       "microwave button",
+       "microwave"
       ],
       "verbs": [
-       "start"
+       "close",
+       "press"
       ],
       "skills": [
        "action_recognition",
-       "event_object_role"
+       "event_object_role",
+       "action_temporal_order"
       ],
-      "relevance": "to cook the porridge",
+      "relevance": "starts the heating process for the porridge",
       "source_ids": []
      }
     ],
@@ -132,14 +136,15 @@
        "banana"
       ],
       "verbs": [
-       "pick"
+       "pick",
+       "retrieve"
       ],
       "skills": [
        "object_recognition",
        "action_recognition",
-       "event_object_role"
+       "spatial_side"
       ],
-      "relevance": "to prepare the banana",
+      "relevance": "obtains the fruit to be prepared",
       "source_ids": []
      },
      {
@@ -151,14 +156,15 @@
        "knife"
       ],
       "verbs": [
-       "pick"
+       "pick",
+       "retrieve"
       ],
       "skills": [
        "object_recognition",
        "action_recognition",
-       "event_object_role"
+       "action_temporal_order"
       ],
-      "relevance": "to cut the banana",
+      "relevance": "obtains the tool needed to cut the banana",
       "source_ids": []
      }
     ],
@@ -171,10 +177,11 @@
       "event_id": "s3e1",
       "sub_goal": 3,
       "type": "action",
-      "description": "The ends of the banana are cut off using the knife.",
+      "description": "The ends of the banana are cut off with the knife.",
       "objects": [
+       "knife",
        "banana",
-       "knife"
+       "cutting board"
       ],
       "verbs": [
        "cut"
@@ -184,27 +191,28 @@
        "action_recognition",
        "event_object_role"
       ],
-      "relevance": "to prepare the banana for eating",
+      "relevance": "prepares the banana for peeling",
       "source_ids": []
      },
      {
       "event_id": "s3e2",
       "sub_goal": 3,
       "type": "action",
-      "description": "The banana is peeled.",
+      "description": "The banana peel is removed from the banana.",
       "objects": [
        "banana",
-       "peel"
+       "banana peel"
       ],
       "verbs": [
-       "peel"
+       "peel",
+       "remove"
       ],
       "skills": [
        "object_recognition",
        "action_recognition",
        "event_object_role"
       ],
-      "relevance": "to remove the skin from the banana",
+      "relevance": "separates the edible part of the banana from the skin",
       "source_ids": []
      }
     ],
@@ -217,21 +225,22 @@
       "event_id": "s4e1",
       "sub_goal": 4,
       "type": "action",
-      "description": "The banana peel is dropped into the recycling bin.",
+      "description": "The banana peel is thrown into the recycling bin.",
       "objects": [
        "banana peel",
        "recycling bin"
       ],
       "verbs": [
-       "drop",
+       "throw",
        "discard"
       ],
       "skills": [
        "object_recognition",
        "action_recognition",
-       "event_object_role"
+       "event_object_role",
+       "spatial_near"
       ],
-      "relevance": "to dispose of the waste",
+      "relevance": "disposes of the waste generated from peeling",
       "source_ids": []
      }
     ],
@@ -255,46 +264,46 @@
        "sound_action_binding",
        "sound_anchored_spatial_near"
       ],
-      "relevance": "signals that the microwave has finished",
+      "relevance": "signals that the microwave timer has finished",
       "source_ids": []
      },
      {
       "event_id": "s5e2",
       "sub_goal": 5,
-      "type": "action",
+      "type": "state",
       "description": "The microwave door is opened.",
       "objects": [
-       "microwave",
-       "microwave door"
+       "microwave door",
+       "microwave"
       ],
       "verbs": [
        "open"
       ],
       "skills": [
        "object_recognition",
-       "action_recognition",
-       "event_object_role"
+       "action_recognition"
       ],
-      "relevance": "to access the porridge",
+      "relevance": "allows access to the porridge",
       "source_ids": []
      },
      {
       "event_id": "s5e3",
       "sub_goal": 5,
-      "type": "state",
-      "description": "The microwave timer is restarted.",
+      "type": "action",
+      "description": "The microwave button is pressed to restart the timer.",
       "objects": [
-       "microwave",
-       "timer"
+       "microwave button",
+       "microwave"
       ],
       "verbs": [
+       "press",
        "restart"
       ],
       "skills": [
        "action_recognition",
        "event_object_role"
       ],
-      "relevance": "to continue cooking",
+      "relevance": "resets the microwave timer as instructed",
       "source_ids": []
      }
     ],
@@ -307,21 +316,22 @@
       "event_id": "s6e1",
       "sub_goal": 6,
       "type": "action",
-      "description": "The bowl of porridge is removed from the microwave.",
+      "description": "The bowl of porridge is taken out of the microwave.",
       "objects": [
        "bowl",
        "porridge",
        "microwave"
       ],
       "verbs": [
-       "remove"
+       "remove",
+       "take"
       ],
       "skills": [
        "object_recognition",
        "action_recognition",
        "event_object_role"
       ],
-      "relevance": "to take the porridge out for stirring",
+      "relevance": "brings the heated porridge out for final stirring",
       "source_ids": []
      },
      {
@@ -330,8 +340,8 @@
       "type": "action",
       "description": "The porridge is stirred with a spoon.",
       "objects": [
-       "porridge",
        "spoon",
+       "porridge",
        "bowl"
       ],
       "verbs": [
@@ -342,7 +352,7 @@
        "action_recognition",
        "event_object_role"
       ],
-      "relevance": "to mix the porridge",
+      "relevance": "mixes the heated porridge",
       "source_ids": []
      }
     ],
@@ -352,14 +362,14 @@
   "relations": [
    {
     "rel_id": "r1",
-    "type": "causal_prerequisite",
-    "skill": "causal_prerequisite_reasoning",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
     "events": [
-     "s2e1",
-     "s3e1"
+     "s1e3",
+     "s2e1"
     ],
-    "ask": "What object was cut with the knife?",
-    "answer_hint": "The banana that was picked up in the previous step."
+    "ask": "Is the microwave running while the banana is being retrieved?",
+    "answer_hint": "The microwave was started in the previous step and is running in the background."
    },
    {
     "rel_id": "r2",
@@ -369,8 +379,8 @@
      "s2e2",
      "s3e1"
     ],
-    "ask": "What tool was used to cut the ends off the banana?",
-    "answer_hint": "The knife that was retrieved in the previous step."
+    "ask": "What tool is used to cut the ends off the banana?",
+    "answer_hint": "The knife was retrieved in the previous step specifically for this purpose."
    },
    {
     "rel_id": "r3",
@@ -380,8 +390,8 @@
      "s3e2",
      "s4e1"
     ],
-    "ask": "What was discarded into the recycling bin?",
-    "answer_hint": "The peel removed from the banana in the previous step."
+    "ask": "What object is being thrown into the recycling bin?",
+    "answer_hint": "The banana peel was separated from the banana in the previous step."
    },
    {
     "rel_id": "r4",
@@ -391,51 +401,51 @@
      "s5e2",
      "s6e1"
     ],
-    "ask": "From where was the bowl of porridge removed?",
-    "answer_hint": "The microwave that was opened in the previous step."
+    "ask": "Why is it possible to remove the bowl of porridge from the microwave?",
+    "answer_hint": "The microwave door was opened in the previous step."
    }
   ],
   "decision_points": [
    {
     "idx": 2,
     "real": true,
-    "why": "Finished starting the microwave, deciding to prepare a banana while waiting."
+    "why": "The person finishes starting the microwave and must decide to switch tasks to prep the banana while waiting."
    },
    {
     "idx": 3,
     "real": false,
-    "why": "Cutting and peeling the banana is the immediate next step after retrieving the banana and knife."
+    "why": "Cutting and peeling the banana is the immediate and natural continuation of retrieving the banana and knife."
    },
    {
     "idx": 4,
     "real": false,
-    "why": "Discarding the peel is a natural continuation of peeling the banana."
+    "why": "Discarding the peel is a standard cleanup action that directly follows the peeling process."
    },
    {
     "idx": 5,
     "real": true,
-    "why": "The microwave beeps, which is an auditory cue prompting the person to attend to the microwave."
+    "why": "The decision to stop waiting and attend to the microwave is triggered by the sound of the microwave beeping."
    },
    {
     "idx": 6,
-    "real": true,
-    "why": "After restarting the timer, the person decides to remove the porridge to stir it."
+    "real": false,
+    "why": "Removing and stirring the porridge immediately follows opening the microwave door."
    },
    {
     "idx": 7,
     "real": true,
-    "why": "Finished stirring the porridge, completing the task."
+    "why": "The porridge has been stirred, completing the task, and the person must decide what to do next."
    }
   ]
  },
  "warnings": [],
  "usage": {
-  "tok_in": 1566,
-  "tok_out": 7761,
+  "tok_in": 1583,
+  "tok_out": 4764,
   "finish_reason": "stop",
   "model": "gcp/google/gemini-3.1-pro-preview"
  },
  "status": "ok",
- "raw_len": 8406,
+ "raw_len": 9270,
  "prompt_variant": "hdepic"
 }

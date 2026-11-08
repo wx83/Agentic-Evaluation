@@ -1,6 +1,6 @@
 {
  "task_id": "P03-20240216-185832__P03_R04_S02",
- "goal": "Fry the potatoes on a medium-heat pan with abundant oil turning the potatoes frequently so that they don't burn. Split larger chunks with a spatula as they soften while cooking to ensure an even size of chunks. Add a pinch of salt while frying the potatoes.",
+ "goal": "Dry the pan, add oil, fry the potatoes with salt by repeatedly stirring and splitting chunks, and when you hear sizzling, continue stirring to check doneness.",
  "recipe_id": "P03_R04",
  "recipe_name": "Spanish Tortilla",
  "video_id": "P03-20240216-185832",
@@ -766,6 +766,17 @@
   "usage": {
    "tok_in": 15306,
    "tok_out": 17143,
+   "finish_reason": "stop",
+   "model": "gcp/google/gemini-3.1-pro-preview"
+  }
+ },
+ "official_step": "Fry the potatoes on a medium-heat pan with abundant oil turning the potatoes frequently so that they don't burn. Split larger chunks with a spatula as they soften while cooking to ensure an even size of chunks. Add a pinch of salt while frying the potatoes.",
+ "goal_note": "it includes drying the pan, adding oil, and reacting to a sizzling sound",
+ "goal_writer": {
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "usage": {
+   "tok_in": 1040,
+   "tok_out": 1930,
    "finish_reason": "stop",
    "model": "gcp/google/gemini-3.1-pro-preview"
   }

@@ -93,14 +93,38 @@ def build(ann, video, step, audio_gaps=True, model=None, backend=PL.DEFAULT_BACK
             "segmenter": {"model": model, "usage": usage}}
 
 
+def rewrite_goal(task, ann, model=None, backend=PL.DEFAULT_BACKEND):
+    """goal = 这段视频实际完成的事(Gemini 依据官方 step + 已定的 sub-goal 写);官方原文留在 official_step。sub-goal 不变。"""
+    R = json.load(open(Path(ann) / "high-level/complete_recipes.json"))
+    step = task["task_id"].split("__", 1)[1]; rec = R[task["recipe_id"]]
+    cue_sg = {s["idx"] for s in task["sub_goals"] if s.get("sound_ids")}
+    user = {"task_id": task["task_id"], "recipe": rec["name"], "official_step": rec["steps"][step],
+            "other_steps": {k: v for k, v in rec["steps"].items() if k != step},
+            "sub_goals": [{"idx": s["idx"], "text": s["text"], **({"starts_on_sound_cue": True} if s["idx"] in cue_sg else {})} for s in task["sub_goals"]]}
+    model = model or PL.BACKENDS[backend][2]
+    text, usage = PL.call_llm((HERE / "prompts" / "hdepic_goal.md").read_text(), json.dumps(user, ensure_ascii=False), model, max_tokens=8192, backend=backend)
+    out = PL.jparse(text)
+    task["official_step"] = rec["steps"][step]
+    task["goal"] = str(out["goal"]).strip(); task["goal_note"] = str(out.get("why") or "")
+    task["goal_writer"] = {"model": model, "usage": usage}
+    return task
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--ann", required=True, help="HD-EPIC annotations/data directory"); ap.add_argument("--video", required=True); ap.add_argument("--step", required=True)
+    ap.add_argument("--ann", required=True, help="HD-EPIC annotations/data directory"); ap.add_argument("--video"); ap.add_argument("--step")
     ap.add_argument("--no-audio-gaps", action="store_true"); ap.add_argument("--model"); ap.add_argument("--backend", default=PL.DEFAULT_BACKEND, choices=list(PL.BACKENDS))
+    ap.add_argument("--official-goal", action="store_true", help="keep the official recipe step text as goal (no rewrite)")
+    ap.add_argument("--goal-only", metavar="INPUT_JSON", help="only rewrite the goal of an existing task input (sub-goals unchanged)")
     ap.add_argument("-o", "--out")
     a = ap.parse_args()
-    t = build(a.ann, a.video, a.step, audio_gaps=not a.no_audio_gaps, model=a.model, backend=a.backend)
+    if a.goal_only:
+        t = rewrite_goal(json.load(open(a.goal_only)), a.ann, model=a.model, backend=a.backend)
+    else:
+        t = build(a.ann, a.video, a.step, audio_gaps=not a.no_audio_gaps, model=a.model, backend=a.backend)
+        if not a.official_goal: t = rewrite_goal(t, a.ann, model=a.model, backend=a.backend)
     s = json.dumps(t, indent=1, ensure_ascii=False)
     (Path(a.out).write_text(s) if a.out else print(s))
+    print(f"[task] goal: {t['goal']}", file=sys.stderr)
     print(f"[task] {t['task_id']}: {len(t['sub_goals'])} sub-goals from {t['n_narrations']} narrations ({t['n_unassigned']} unassigned); "
           f"{len(t['sound_cues'])} sound cues, {len(t['audio_gap_windows'])} audio-gap windows", file=sys.stderr)
