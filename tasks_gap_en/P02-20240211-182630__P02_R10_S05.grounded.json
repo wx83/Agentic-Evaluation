@@ -5,11 +5,10 @@
    "event_id": "s1e1",
    "sub_goal": 1,
    "type": "action",
-   "description": "The person stirs the syrup mixture in a bowl.",
+   "description": "The person stirs the syrup mixture in the bowl.",
    "skills": [
     "action_recognition",
-    "event_object_role",
-    "object_recognition"
+    "event_object_role"
    ],
    "matched": true,
    "t0": 62.14,
@@ -22,7 +21,7 @@
    "event_id": "s1e2",
    "sub_goal": 1,
    "type": "action",
-   "description": "The person pours the syrup mixture over the roasted mushrooms.",
+   "description": "The person pours the syrup mixture over the roasted mushrooms on the tray.",
    "skills": [
     "action_recognition",
     "event_object_role",
@@ -39,7 +38,7 @@
    "event_id": "s2e1",
    "sub_goal": 2,
    "type": "sound",
-   "description": "The oven alarm beeps.",
+   "description": "The oven alarm beeps loudly.",
    "skills": [
     "sound_action_binding",
     "sound_anchored_spatial_near"
@@ -56,7 +55,7 @@
    "description": "The person puts on oven gloves.",
    "skills": [
     "action_recognition",
-    "object_recognition"
+    "event_object_role"
    ],
    "matched": true,
    "t0": 32.33,
@@ -72,8 +71,7 @@
    "description": "The person takes the hot trays out of the oven.",
    "skills": [
     "action_recognition",
-    "event_object_role",
-    "spatial_near"
+    "event_object_role"
    ],
    "matched": true,
    "t0": 39.43,
@@ -86,23 +84,23 @@
    "event_id": "s2e4",
    "sub_goal": 2,
    "type": "action",
-   "description": "The person uncovers the mushrooms on the tray.",
+   "description": "The person uncovers the mushrooms by removing the foil from the trays.",
    "skills": [
     "action_recognition",
     "event_object_role"
    ],
    "matched": true,
-   "t0": 57.33,
-   "t1": 59.28,
-   "record": "narration:P02-20240211-182630-29",
-   "record_text": "Gently push the baking tray down so that it uncovers the dial for the hob, taking care not to burn the finger.",
-   "score": 5.0
+   "t0": 54.05,
+   "t1": 55.45,
+   "record": "narration:P02-20240211-182630-27",
+   "record_text": "Shake the foil to remove any excess mushrooms from it.",
+   "score": 6.0
   },
   {
    "event_id": "s3e1",
    "sub_goal": 3,
    "type": "action",
-   "description": "The person covers the mushrooms on the tray.",
+   "description": "The person covers the mushrooms on the trays with foil.",
    "skills": [
     "action_recognition",
     "event_object_role"
@@ -116,7 +114,7 @@
    "description": "The person puts on oven gloves.",
    "skills": [
     "action_recognition",
-    "object_recognition"
+    "event_object_role"
    ],
    "matched": true,
    "t0": 103.69,
@@ -132,8 +130,7 @@
    "description": "The person returns the trays to the oven.",
    "skills": [
     "action_recognition",
-    "event_object_role",
-    "spatial_near"
+    "event_object_role"
    ],
    "matched": true,
    "t0": 109.12,
@@ -179,7 +176,7 @@
    "description": "The person puts on oven gloves.",
    "skills": [
     "action_recognition",
-    "object_recognition"
+    "event_object_role"
    ],
    "matched": true,
    "t0": 447.26,
@@ -195,8 +192,7 @@
    "description": "The person takes the hot trays out of the oven.",
    "skills": [
     "action_recognition",
-    "event_object_role",
-    "spatial_near"
+    "event_object_role"
    ],
    "matched": true,
    "t0": 452.71,

@@ -5,10 +5,9 @@
    "event_id": "s1e1",
    "sub_goal": 1,
    "type": "sound",
-   "description": "The microwave beeps.",
+   "description": "The microwave emits a beeping sound indicating it has finished.",
    "skills": [
-    "sound_action_binding",
-    "sound_anchored_spatial_near"
+    "sound_action_binding"
    ],
    "matched": true,
    "t0": 263.75,
@@ -19,7 +18,7 @@
    "event_id": "s1e2",
    "sub_goal": 1,
    "type": "action",
-   "description": "The person opens the microwave door.",
+   "description": "The person opens the microwave door to access the bowl.",
    "skills": [
     "action_recognition",
     "event_object_role"
@@ -35,7 +34,7 @@
    "event_id": "s1e3",
    "sub_goal": 1,
    "type": "action",
-   "description": "The person stirs the porridge in the bowl with a spoon.",
+   "description": "The person stirs the porridge inside the bowl using a spoon.",
    "skills": [
     "action_recognition",
     "event_object_role",
@@ -52,7 +51,7 @@
    "event_id": "s1e4",
    "sub_goal": 1,
    "type": "action",
-   "description": "The person closes the microwave door and starts the microwave.",
+   "description": "The person closes the microwave door and starts it for another minute.",
    "skills": [
     "action_recognition",
     "event_object_role"
@@ -68,10 +67,9 @@
    "event_id": "s2e1",
    "sub_goal": 2,
    "type": "sound",
-   "description": "The microwave beeps again.",
+   "description": "The microwave beeps again to signal the end of the added minute.",
    "skills": [
-    "sound_action_binding",
-    "sound_anchored_spatial_near"
+    "sound_action_binding"
    ],
    "matched": true,
    "t0": 324.11,
@@ -82,10 +80,9 @@
    "event_id": "s2e2",
    "sub_goal": 2,
    "type": "action",
-   "description": "The person opens the microwave door.",
+   "description": "The person opens the microwave door again.",
    "skills": [
-    "action_recognition",
-    "event_object_role"
+    "action_recognition"
    ],
    "matched": true,
    "t0": 326.44,
@@ -98,11 +95,10 @@
    "event_id": "s2e3",
    "sub_goal": 2,
    "type": "action",
-   "description": "The person stirs the porridge in the bowl again.",
+   "description": "The person stirs the porridge in the bowl with the spoon again.",
    "skills": [
     "action_recognition",
-    "event_object_role",
-    "object_recognition"
+    "event_object_role"
    ],
    "matched": true,
    "t0": 327.38,
@@ -115,7 +111,7 @@
    "event_id": "s2e4",
    "sub_goal": 2,
    "type": "action",
-   "description": "The person closes the microwave door and starts the microwave.",
+   "description": "The person closes the microwave and starts it for a final heating cycle.",
    "skills": [
     "action_recognition",
     "event_object_role"
@@ -125,16 +121,15 @@
    "t1": 333.21,
    "record": "narration:P05-20240426-085333-165",
    "record_text": "close the microwave door with my left hand",
-   "score": 6.0
+   "score": 5.5
   },
   {
    "event_id": "s3e1",
    "sub_goal": 3,
    "type": "action",
-   "description": "The person opens the microwave door.",
+   "description": "The person opens the microwave door to retrieve the bowl.",
    "skills": [
-    "action_recognition",
-    "event_object_role"
+    "action_recognition"
    ],
    "matched": true,
    "t0": 411.18,
@@ -147,7 +142,7 @@
    "event_id": "s3e2",
    "sub_goal": 3,
    "type": "action",
-   "description": "The person holds the hot porridge bowl by the rim.",
+   "description": "The person carefully grips the bowl by its top rim.",
    "skills": [
     "action_recognition",
     "event_object_role"
@@ -158,7 +153,7 @@
    "event_id": "s3e3",
    "sub_goal": 3,
    "type": "action",
-   "description": "The person takes the porridge bowl out of the microwave.",
+   "description": "The person lifts the bowl of porridge out of the microwave.",
    "skills": [
     "action_recognition",
     "event_object_role",
@@ -169,13 +164,13 @@
    "t1": 415.67,
    "record": "narration:P05-20240426-085333-187",
    "record_text": "pick up porridge with both hands only by the rim of the bowl because it's very hot.",
-   "score": 4.0
+   "score": 6.0
   },
   {
    "event_id": "s3e4",
    "sub_goal": 3,
    "type": "action",
-   "description": "The person stirs the porridge in the bowl.",
+   "description": "The person stirs the hot porridge one last time.",
    "skills": [
     "action_recognition",
     "event_object_role"
