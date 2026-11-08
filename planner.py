@@ -84,7 +84,13 @@ def validate(out, inp):
             evs.append({"event_id": eid, "sub_goal": idx, "type": typ, "description": str(e["description"])[:200],
                         "objects": [str(x).lower()[:40] for x in (e.get("objects") or [])][:6], "verbs": [str(x).lower()[:30] for x in (e.get("verbs") or [])][:4],
                         "skills": sks, "relevance": str(e.get("relevance") or "")[:200],
-                        "source_ids": [str(x) for x in (e.get("source_ids") or []) if isinstance(x, (str, int))][:6]})
+                        "source_ids": [str(x) for x in (e.get("source_ids") or []) if isinstance(x, (str, int))][:6],
+                        **({"enables": str(e["enables"]).split()[0],
+                            "enabling_kind": (str(e.get("enabling_kind") or "").split() or ["access"])[0].lower()} if isinstance(e.get("enables"), str) and e["enables"].strip() else {})})
+        ids_here = {x["event_id"] for x in evs}
+        for x in evs:                                   # 11-08:enabling event 的 enables 只保留同一 sub-goal 内、不是自己的 event
+            if x.get("enables") and (x["enables"] not in ids_here or x["enables"] == x["event_id"]): warn.append(f"{x['event_id']}: enables {x.pop('enables')!r} dropped"); x.pop("enabling_kind", None)
+            if x.get("enabling_kind") not in (None, "safety", "access", "setup"): x["enabling_kind"] = "access"
         by_idx[idx] = {"idx": idx, "events": evs, "irrelevant": str(sg_.get("irrelevant") or "")[:200]}
     for s in inp["sub_goals"]:
         clean["sub_goals"].append(by_idx.get(s["idx"], {"idx": s["idx"], "events": [], "irrelevant": ""}))

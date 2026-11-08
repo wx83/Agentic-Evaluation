@@ -59,7 +59,7 @@ Method E 只取 step 时间窗里的 narration,「在做别的事时听到 alarm
 
 (上表是旧匹配器的数;动词按同义类匹配后:Method E 34/41、+ audio gap 38/41、+ audio gap + enabling 42/46,其中戴手套 / 端热碗 4/4。见 `tasks_gap_en/`;`tasks_gap_p/` = 只改 planner prompt 的对照。)
 
-planner prompt(`prompts/hdepic.md`)11-08 起把 event 分两类:改变食物的,和 ENABLING event(不改变食物,但没有它做不成或不安全:戴手套拿热烤盘、开烤箱门、开火);sub-goal 涉及这种危险 / 前提时即使文字没写也要列出,relevance 写明不做会怎样。
+planner prompt(`prompts/hdepic.md`)11-08 起把 event 分两类:改变食物的,和 ENABLING event(不改变食物,但没有它做不成或不安全:戴手套拿热烤盘、开烤箱门、开火);sub-goal 涉及这种危险 / 前提时即使文字没写也要列出,relevance 写明不做会怎样;enabling event 带 `enables`(它准备的同 sub-goal event)和 `enabling_kind`(safety / access / setup)。pyramid2 合约 `l2_enabling_pairs: true` 时,safety 对(戴手套 → 拿出热烤盘)在 L2 action_temporal_order 里优先出,问「拿出热烤盘之前人做了什么」;access 对(掀盖子 → 翻炒)不优先(太简单、重复)。
 
 可视化(两种做法并排,event 落在视频时间轴上):Space `WitneyWW/hdepic-audio-subgoals`(私有)。
 

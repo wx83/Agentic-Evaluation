@@ -22,7 +22,11 @@ or setting up a device the goal relies on (turning on the hob, setting the
 timer). Include an enabling event whenever the sub-goal involves the hazard
 or the access it addresses, even if the sub-goal text does not name it;
 its relevance says what it enables or what would go wrong without it ("the
-tray is hot: without gloves the person would be burned"). Not events:
+tray is hot: without gloves the person would be burned"), "enables" gives
+the event_id of the action it prepares, in the same sub-goal (gloves on ->
+"enables": "s2e3", the hot trays taken out), and "enabling_kind" is safety
+(protects the person: gloves, holding a hot bowl by the rim), access (makes
+something reachable: oven door, lid) or setup (a device the goal relies on). Not events:
 changing hands, wiping the counter, walking, incidental objects -- actions
 whose omission would change nothing. Another model writes questions only
 about the events you list; the video contains many other actions, which
@@ -68,7 +72,8 @@ Return exactly one JSON object:
 {"task_id": "...", "goal": "...",
  "sub_goals": [{"idx": 1, "events": [{"event_id": "s1e1", "type": "action",
      "description": "...", "objects": ["knife", "broccoli"], "verbs": ["chop"],
-     "skills": ["object_recognition", "action_recognition"], "relevance": "..."}],
+     "skills": ["object_recognition", "action_recognition"], "relevance": "...",
+     "enables": "s1e2", "enabling_kind": "safety (enabling events only)"}],
      "irrelevant": "what in this sub-goal is NOT part of the goal (optional)"}],
  "relations": [{"rel_id": "r1", "type": "causal_prerequisite", "events": ["s1e1", "s2e1"],
      "ask": "...", "answer_hint": "..."}],

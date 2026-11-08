@@ -5,11 +5,11 @@
    "event_id": "s1e1",
    "sub_goal": 1,
    "type": "action",
-   "description": "The person stirs the syrup mixture in the bowl.",
+   "description": "The person stirs the syrup mixture in a bowl.",
    "skills": [
-    "object_recognition",
     "action_recognition",
-    "event_object_role"
+    "event_object_role",
+    "object_recognition"
    ],
    "matched": true,
    "t0": 62.14,
@@ -24,9 +24,9 @@
    "type": "action",
    "description": "The person pours the syrup mixture over the roasted mushrooms.",
    "skills": [
-    "object_recognition",
     "action_recognition",
-    "event_object_role"
+    "event_object_role",
+    "spatial_near"
    ],
    "matched": true,
    "t0": 88.12,
@@ -39,9 +39,10 @@
    "event_id": "s2e1",
    "sub_goal": 2,
    "type": "sound",
-   "description": "The oven alarm sounds.",
+   "description": "The oven alarm beeps.",
    "skills": [
-    "sound_action_binding"
+    "sound_action_binding",
+    "sound_anchored_spatial_near"
    ],
    "matched": true,
    "t0": 22.46,
@@ -54,8 +55,8 @@
    "type": "action",
    "description": "The person puts on oven gloves.",
    "skills": [
-    "object_recognition",
-    "action_recognition"
+    "action_recognition",
+    "object_recognition"
    ],
    "matched": true,
    "t0": 32.33,
@@ -70,9 +71,9 @@
    "type": "action",
    "description": "The person takes the hot trays out of the oven.",
    "skills": [
-    "object_recognition",
     "action_recognition",
-    "event_object_role"
+    "event_object_role",
+    "spatial_near"
    ],
    "matched": true,
    "t0": 39.43,
@@ -87,16 +88,15 @@
    "type": "action",
    "description": "The person uncovers the mushrooms on the tray.",
    "skills": [
-    "object_recognition",
     "action_recognition",
     "event_object_role"
    ],
    "matched": true,
-   "t0": 55.47,
-   "t1": 57.23,
-   "record": "narration:P02-20240211-182630-28",
-   "record_text": "Place the foil down on the side, fully uncovering the baking tray.",
-   "score": 6.0
+   "t0": 57.33,
+   "t1": 59.28,
+   "record": "narration:P02-20240211-182630-29",
+   "record_text": "Gently push the baking tray down so that it uncovers the dial for the hob, taking care not to burn the finger.",
+   "score": 5.0
   },
   {
    "event_id": "s3e1",
@@ -104,7 +104,6 @@
    "type": "action",
    "description": "The person covers the mushrooms on the tray.",
    "skills": [
-    "object_recognition",
     "action_recognition",
     "event_object_role"
    ],
@@ -116,8 +115,8 @@
    "type": "action",
    "description": "The person puts on oven gloves.",
    "skills": [
-    "object_recognition",
-    "action_recognition"
+    "action_recognition",
+    "object_recognition"
    ],
    "matched": true,
    "t0": 103.69,
@@ -132,9 +131,9 @@
    "type": "action",
    "description": "The person returns the trays to the oven.",
    "skills": [
-    "object_recognition",
     "action_recognition",
-    "event_object_role"
+    "event_object_role",
+    "spatial_near"
    ],
    "matched": true,
    "t0": 109.12,
@@ -149,8 +148,8 @@
    "type": "action",
    "description": "The person sets the oven timer.",
    "skills": [
-    "object_recognition",
-    "action_recognition"
+    "action_recognition",
+    "event_object_role"
    ],
    "matched": true,
    "t0": 110.0,
@@ -163,9 +162,10 @@
    "event_id": "s4e1",
    "sub_goal": 4,
    "type": "sound",
-   "description": "The oven alarm sounds.",
+   "description": "The oven alarm beeps.",
    "skills": [
-    "sound_action_binding"
+    "sound_action_binding",
+    "sound_anchored_spatial_near"
    ],
    "matched": true,
    "t0": 441.18,
@@ -178,8 +178,8 @@
    "type": "action",
    "description": "The person puts on oven gloves.",
    "skills": [
-    "object_recognition",
-    "action_recognition"
+    "action_recognition",
+    "object_recognition"
    ],
    "matched": true,
    "t0": 447.26,
@@ -194,9 +194,9 @@
    "type": "action",
    "description": "The person takes the hot trays out of the oven.",
    "skills": [
-    "object_recognition",
     "action_recognition",
-    "event_object_role"
+    "event_object_role",
+    "spatial_near"
    ],
    "matched": true,
    "t0": 452.71,
@@ -211,7 +211,6 @@
    "type": "action",
    "description": "The person returns one tray to the oven.",
    "skills": [
-    "object_recognition",
     "action_recognition",
     "event_object_role"
    ],

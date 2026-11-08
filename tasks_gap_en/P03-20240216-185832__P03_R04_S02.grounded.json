@@ -4,12 +4,27 @@
   {
    "event_id": "s1e1",
    "sub_goal": 1,
+   "type": "action",
+   "description": "The frying pan is dried with a towel.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 1136.26,
+   "t1": 1147.67,
+   "record": "narration:P03-20240216-185832-491",
+   "record_text": "Using the cloth that I'm holding in my right hand, dry the frying pan, which I'm holding in my left hand, by rubbing the cloth against the frying pan.",
+   "score": 6.0
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
    "type": "placement",
    "description": "The frying pan is placed on the hob.",
    "skills": [
-    "object_recognition",
     "action_recognition",
-    "event_object_role"
+    "spatial_near"
    ],
    "matched": true,
    "t0": 1147.64,
@@ -19,12 +34,11 @@
    "score": 8.5
   },
   {
-   "event_id": "s1e2",
+   "event_id": "s1e3",
    "sub_goal": 1,
    "type": "action",
-   "description": "Olive oil is poured into the frying pan.",
+   "description": "Olive oil is poured from a bottle into the frying pan.",
    "skills": [
-    "object_recognition",
     "action_recognition",
     "event_object_role"
    ],
@@ -36,13 +50,12 @@
    "score": 11.5
   },
   {
-   "event_id": "s1e3",
+   "event_id": "s1e4",
    "sub_goal": 1,
    "type": "sound",
-   "description": "The sound of oil pouring into the pan.",
+   "description": "The sound of oil pouring into the pan is heard.",
    "skills": [
-    "sound_action_binding",
-    "sound_movement_binding"
+    "sound_action_binding"
    ],
    "matched": true,
    "t0": 1529.13,
@@ -69,9 +82,8 @@
    "event_id": "s3e1",
    "sub_goal": 3,
    "type": "action",
-   "description": "The potatoes are stirred in the pan with a utensil.",
+   "description": "The potatoes in the pan are stirred with a utensil.",
    "skills": [
-    "object_recognition",
     "action_recognition",
     "event_object_role"
    ],
@@ -88,7 +100,6 @@
    "type": "action",
    "description": "Salt is sprinkled over the potatoes in the pan.",
    "skills": [
-    "object_recognition",
     "action_recognition",
     "event_object_role"
    ],
@@ -105,7 +116,6 @@
    "type": "state",
    "description": "The extractor fan is turned on.",
    "skills": [
-    "object_recognition",
     "action_recognition"
    ],
    "matched": true,
@@ -118,22 +128,40 @@
   {
    "event_id": "s4e1",
    "sub_goal": 4,
-   "type": "state",
-   "description": "The pan is covered with a lid.",
+   "type": "action",
+   "description": "The potatoes in the pan are stirred.",
    "skills": [
-    "object_recognition",
+    "action_recognition"
+   ],
+   "matched": true,
+   "t0": 1668.93,
+   "t1": 1674.47,
+   "record": "narration:P03-20240216-185832-715",
+   "record_text": "While holding the frying pan with my left hand, using the spatula that I'm holding in my right hand, stir the potatoes in the frying pan so that they are cooked evenly.",
+   "score": 8.5
+  },
+  {
+   "event_id": "s4e2",
+   "sub_goal": 4,
+   "type": "state",
+   "description": "A lid is placed on the frying pan.",
+   "skills": [
     "action_recognition",
     "event_object_role"
    ],
-   "matched": false
+   "matched": true,
+   "t0": 1688.37,
+   "t1": 1689.81,
+   "record": "narration:P03-20240216-185832-718",
+   "record_text": "I place the lid on top of the frying pan with my right hand so that the oil doesn't spill over from the pan.",
+   "score": 8.5
   },
   {
    "event_id": "s5e1",
    "sub_goal": 5,
-   "type": "state",
-   "description": "The lid is removed from the pan.",
+   "type": "action",
+   "description": "The lid is removed from the frying pan.",
    "skills": [
-    "object_recognition",
     "action_recognition",
     "event_object_role"
    ],
@@ -142,15 +170,29 @@
    "t1": 1743.33,
    "record": "narration:P03-20240216-185832-746",
    "record_text": "With my left hand, pick up the glass lid from the frying pan.",
-   "score": 8.0
+   "score": 8.5
+  },
+  {
+   "event_id": "s5e2",
+   "sub_goal": 5,
+   "type": "action",
+   "description": "The potatoes in the pan are stirred.",
+   "skills": [
+    "action_recognition"
+   ],
+   "matched": true,
+   "t0": 1747.58,
+   "t1": 1771.86,
+   "record": "narration:P03-20240216-185832-749",
+   "record_text": "Continue stirring the potatoes using the spatula that I'm holding in my right hand. This time I'm holding the frying pan with my left hand, so I have a steady grip of the frying pan and the pan doesn't move.",
+   "score": 8.5
   },
   {
    "event_id": "s6e1",
    "sub_goal": 6,
-   "type": "state",
-   "description": "The lid is removed from the pan.",
+   "type": "action",
+   "description": "The lid is removed from the frying pan.",
    "skills": [
-    "object_recognition",
     "action_recognition",
     "event_object_role"
    ],
@@ -159,26 +201,70 @@
    "t1": 1828.28,
    "record": "narration:P03-20240216-185832-783",
    "record_text": "with my left hand grab the glass lid from the frying pan",
-   "score": 8.0
+   "score": 8.5
   },
   {
    "event_id": "s6e2",
    "sub_goal": 6,
-   "type": "state",
-   "description": "The heat on the hob is lowered.",
+   "type": "action",
+   "description": "The potatoes in the pan are stirred.",
    "skills": [
-    "object_recognition",
+    "action_recognition"
+   ],
+   "matched": true,
+   "t0": 1836.19,
+   "t1": 1838.53,
+   "record": "narration:P03-20240216-185832-787",
+   "record_text": "Continue stirring the potatoes in the frying pan using the spatula that I'm holding in my right hand, this time holding the frying pan with my left hand so that the frying pan doesn't move.",
+   "score": 8.5
+  },
+  {
+   "event_id": "s6e3",
+   "sub_goal": 6,
+   "type": "state",
+   "description": "The hob heat is lowered.",
+   "skills": [
     "action_recognition"
    ],
    "matched": false
   },
   {
+   "event_id": "s7e1",
+   "sub_goal": 7,
+   "type": "action",
+   "description": "Spilled oil and potato are wiped from the hob with a cloth.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "matched": true,
+   "t0": 1871.19,
+   "t1": 1873.09,
+   "record": "narration:P03-20240216-185832-798",
+   "record_text": "Wipe the lower part of the hob with the cloth I'm holding in my right hand to absorb the oil that is now on the pan because I spilled a potato on the hob earlier. I'm also holding the frying pan with my left hand so that I don't knock over the frying pan accidentally as I wipe the hob.",
+   "score": 11.5
+  },
+  {
    "event_id": "s8e1",
    "sub_goal": 8,
    "type": "action",
-   "description": "A spilled potato chunk is returned to the pan.",
+   "description": "The potatoes in the pan are stirred.",
    "skills": [
-    "object_recognition",
+    "action_recognition"
+   ],
+   "matched": true,
+   "t0": 1885.73,
+   "t1": 1888.03,
+   "record": "narration:P03-20240216-185832-803",
+   "record_text": "I stir the potatoes in the frying pan using the spatula that I'm holding in my right hand, while holding the frying pan with my left hand. I stir the potatoes so that they are cooked evenly and they don't get burnt or stuck at the bottom of the pan.",
+   "score": 8.5
+  },
+  {
+   "event_id": "s8e2",
+   "sub_goal": 8,
+   "type": "action",
+   "description": "A spilled potato chunk is picked up and returned to the frying pan.",
+   "skills": [
     "action_recognition",
     "event_object_role"
    ],
@@ -187,15 +273,29 @@
    "t1": 1888.03,
    "record": "narration:P03-20240216-185832-803",
    "record_text": "I stir the potatoes in the frying pan using the spatula that I'm holding in my right hand, while holding the frying pan with my left hand. I stir the potatoes so that they are cooked evenly and they don't get burnt or stuck at the bottom of the pan.",
-   "score": 8.0
+   "score": 9.5
   },
   {
    "event_id": "s9e1",
    "sub_goal": 9,
-   "type": "state",
-   "description": "The heat on the hob is turned down.",
+   "type": "action",
+   "description": "The potatoes in the pan are stirred.",
    "skills": [
-    "object_recognition",
+    "action_recognition"
+   ],
+   "matched": true,
+   "t0": 2007.73,
+   "t1": 2014.75,
+   "record": "narration:P03-20240216-185832-853",
+   "record_text": "stir the potatoes in the frying pan using the spatula that I'm holding in my right hand while holding the frying pan with my left hand. I stir the potatoes so that they are cooked evenly, they don't get stuck or burned at the bottom of the pan.",
+   "score": 8.5
+  },
+  {
+   "event_id": "s9e2",
+   "sub_goal": 9,
+   "type": "state",
+   "description": "The hob heat is turned down.",
+   "skills": [
     "action_recognition"
    ],
    "matched": false
@@ -203,10 +303,9 @@
   {
    "event_id": "s10e1",
    "sub_goal": 10,
-   "type": "state",
-   "description": "The lid is removed from the pan.",
+   "type": "action",
+   "description": "The lid is removed from the frying pan.",
    "skills": [
-    "object_recognition",
     "action_recognition",
     "event_object_role"
    ],
@@ -215,15 +314,29 @@
    "t1": 2127.62,
    "record": "narration:P03-20240216-185832-899",
    "record_text": "with my left hand pick up glass lid from the frying pan.",
-   "score": 8.0
+   "score": 8.5
   },
   {
    "event_id": "s10e2",
    "sub_goal": 10,
    "type": "action",
-   "description": "A spilled potato chunk is returned to the pan.",
+   "description": "The potatoes in the pan are stirred.",
    "skills": [
-    "object_recognition",
+    "action_recognition"
+   ],
+   "matched": true,
+   "t0": 2128.7,
+   "t1": 2130.43,
+   "record": "narration:P03-20240216-185832-900",
+   "record_text": "With my right hand, stir potatoes using the spatula. I stir the potatoes in the frying pan so that they are cooked evenly and don't get burned or stuck at the bottom of the frying pan.",
+   "score": 8.5
+  },
+  {
+   "event_id": "s10e3",
+   "sub_goal": 10,
+   "type": "action",
+   "description": "A spilled potato chunk is returned to the frying pan.",
+   "skills": [
     "action_recognition",
     "event_object_role"
    ],
@@ -232,15 +345,14 @@
    "t1": 2130.43,
    "record": "narration:P03-20240216-185832-900",
    "record_text": "With my right hand, stir potatoes using the spatula. I stir the potatoes in the frying pan so that they are cooked evenly and don't get burned or stuck at the bottom of the frying pan.",
-   "score": 8.0
+   "score": 8.5
   },
   {
    "event_id": "s11e1",
    "sub_goal": 11,
-   "type": "state",
-   "description": "The lid is removed from the pan.",
+   "type": "action",
+   "description": "The lid is removed from the frying pan.",
    "skills": [
-    "object_recognition",
     "action_recognition",
     "event_object_role"
    ],
@@ -249,23 +361,38 @@
    "t1": 2265.87,
    "record": "narration:P03-20240216-185832-935",
    "record_text": "with my left hand pick up lead from the frying pan.",
-   "score": 5.5
+   "score": 6.0
   },
   {
    "event_id": "s11e2",
    "sub_goal": 11,
    "type": "action",
-   "description": "Spilled potato chunks are collected.",
+   "description": "The potatoes in the pan are stirred.",
    "skills": [
-    "object_recognition",
     "action_recognition"
+   ],
+   "matched": true,
+   "t0": 2269.42,
+   "t1": 2277.78,
+   "record": "narration:P03-20240216-185832-937",
+   "record_text": "Stir potatoes using the spatula that I'm holding in my right hand, while holding the frying pan with my left hand. I stir the potatoes so that they are cooked evenly and don't get stuck or burnt at the bottom of the frying pan.",
+   "score": 8.5
+  },
+  {
+   "event_id": "s11e3",
+   "sub_goal": 11,
+   "type": "action",
+   "description": "Spilled potato chunks are collected from the hob.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
    ],
    "matched": true,
    "t0": 2278.19,
    "t1": 2278.67,
    "record": "narration:P03-20240216-185832-938",
    "record_text": "collect chunk of potato that I accidentally spilled on the kitchen hob, pushing the potato chunk with my left hand on the spatula that I'm holding in my right hand.",
-   "score": 7.0
+   "score": 9.5
   },
   {
    "event_id": "s12e1",
@@ -273,7 +400,6 @@
    "type": "state",
    "description": "The hob is turned back on.",
    "skills": [
-    "object_recognition",
     "action_recognition"
    ],
    "matched": true,
@@ -286,10 +412,9 @@
   {
    "event_id": "s12e2",
    "sub_goal": 12,
-   "type": "state",
-   "description": "The lid is removed from the pan.",
+   "type": "action",
+   "description": "The lid is removed from the frying pan.",
    "skills": [
-    "object_recognition",
     "action_recognition",
     "event_object_role"
    ],
@@ -298,15 +423,29 @@
    "t1": 2757.45,
    "record": "narration:P03-20240216-185832-1011",
    "record_text": "with my left hand pick up glass lid from the frying pan",
-   "score": 8.0
+   "score": 8.5
   },
   {
    "event_id": "s12e3",
    "sub_goal": 12,
    "type": "action",
-   "description": "Potato chunks are split in the pan with a utensil.",
+   "description": "The potatoes in the pan are stirred.",
    "skills": [
-    "object_recognition",
+    "action_recognition"
+   ],
+   "matched": true,
+   "t0": 2759.46,
+   "t1": 2763.62,
+   "record": "narration:P03-20240216-185832-1013",
+   "record_text": "Stir potatoes in the frying pan using the spatula that I'm holding in my right hand while holding the pan with my left hand. I stir the potatoes so they are cooked evenly and they don't get burned or stuck at the bottom of the pan.",
+   "score": 8.5
+  },
+  {
+   "event_id": "s12e4",
+   "sub_goal": 12,
+   "type": "action",
+   "description": "Potato chunks in the pan are split with a utensil.",
+   "skills": [
     "action_recognition",
     "event_object_role"
    ],
@@ -321,9 +460,23 @@
    "event_id": "s13e1",
    "sub_goal": 13,
    "type": "action",
-   "description": "The pan is aligned on the hob.",
+   "description": "The potatoes in the pan are stirred.",
    "skills": [
-    "object_recognition",
+    "action_recognition"
+   ],
+   "matched": true,
+   "t0": 2840.07,
+   "t1": 2842.03,
+   "record": "narration:P03-20240216-185832-1045",
+   "record_text": "With my right hand using the spatula, stir potatoes in the frying pan very briefly because the pan moves as I stir the potatoes, so I stop stirring.",
+   "score": 8.5
+  },
+  {
+   "event_id": "s13e2",
+   "sub_goal": 13,
+   "type": "action",
+   "description": "The frying pan is aligned on the hob.",
+   "skills": [
     "action_recognition",
     "event_object_role"
    ],
@@ -332,15 +485,14 @@
    "t1": 2852.87,
    "record": "narration:P03-20240216-185832-1048",
    "record_text": "Push the frying pan along the kitchen hob so that the pan is better aligned with the hob.",
-   "score": 8.5
+   "score": 9.0
   },
   {
    "event_id": "s14e1",
    "sub_goal": 14,
-   "type": "state",
-   "description": "The lid is removed from the pan.",
+   "type": "action",
+   "description": "The lid is removed from the frying pan.",
    "skills": [
-    "object_recognition",
     "action_recognition",
     "event_object_role"
    ],
@@ -349,15 +501,44 @@
    "t1": 2950.98,
    "record": "narration:P03-20240216-185832-1105",
    "record_text": "With my left hand pick up glass lid from the frying pan.",
+   "score": 8.5
+  },
+  {
+   "event_id": "s14e2",
+   "sub_goal": 14,
+   "type": "action",
+   "description": "The potatoes in the pan are stirred.",
+   "skills": [
+    "action_recognition"
+   ],
+   "matched": true,
+   "t0": 2954.03,
+   "t1": 2960.51,
+   "record": "narration:P03-20240216-185832-1107",
+   "record_text": "With my right hand, using the spatula, stir the potatoes in the frying pan while holding the frying pan with my left hand. I stir the potatoes so that they don't get burnt or they get stuck at the bottom of the frying pan.",
    "score": 8.0
   },
   {
    "event_id": "s15e1",
    "sub_goal": 15,
    "type": "action",
-   "description": "Potato chunks are split in the pan to check if they are cooked.",
+   "description": "The potatoes in the pan are stirred.",
    "skills": [
-    "object_recognition",
+    "action_recognition"
+   ],
+   "matched": true,
+   "t0": 3072.24,
+   "t1": 3085.32,
+   "record": "narration:P03-20240216-185832-1134",
+   "record_text": "Stir the potatoes in the frying pan using the spatula that I'm holding in my right hand while holding the pan with my left hand. As I stir the potatoes, I also split a few chunks to check if they are ready, which is not the case yet.",
+   "score": 8.5
+  },
+  {
+   "event_id": "s15e2",
+   "sub_goal": 15,
+   "type": "action",
+   "description": "Potato chunks in the pan are split with a utensil to check if they are cooked.",
+   "skills": [
     "action_recognition",
     "event_object_role"
    ],
@@ -366,11 +547,11 @@
    "t1": 3085.32,
    "record": "narration:P03-20240216-185832-1134",
    "record_text": "Stir the potatoes in the frying pan using the spatula that I'm holding in my right hand while holding the pan with my left hand. As I stir the potatoes, I also split a few chunks to check if they are ready, which is not the case yet.",
-   "score": 12.5
+   "score": 13.5
   }
  ],
- "n_events": 23,
- "n_matched": 20,
+ "n_events": 36,
+ "n_matched": 34,
  "n_sound": 1,
  "n_sound_matched": 1
 }
