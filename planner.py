@@ -28,15 +28,15 @@ L3_REL_SKILL = {"object_continuity": "cross_event_integration", "state_change": 
                 "causal_prerequisite": "causal_prerequisite_reasoning", "hidden_state": "hidden_state_inference", "spatial_end_state": "spatial_state_integration"}
 SKILL_DEFS = {      # v33i:planner 收到的 10 个 skill(合约 include_skills ∩ sg.SKILL_DEFS)
     "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
-    "spatial_near": "L1: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
-    "spatial_side": "L1: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+    "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+    "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
     "action_recognition": "L2: what action (verb + object) the event is",
     "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
     "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
     "sound_action_binding": "L2: which action / object produced the sound heard",
     "sound_movement_binding": "L2: which object movement coincides with the sound",
-    "sound_anchored_spatial_near": "L2: at the moment of a sound, which listed object is nearest to a reference object",
-    "sound_anchored_spatial_side": "L2: at the moment of a sound, which listed object is leftmost / rightmost for the wearer",
+    "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+    "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer",
 }
 REL_DEFS = {        # v33i:planner 只写这两类;object_continuity 由程序派生
     "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
