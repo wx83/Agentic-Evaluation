@@ -1,0 +1,73 @@
+{
+ "overall_goal": "Retrieve, weigh, peel, and slice the potatoes into strips",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve and weigh the potatoes",
+   "action_ids": [
+    "P09-20240624-160737-354",
+    "P09-20240624-160737-355",
+    "P09-20240624-160737-356",
+    "P09-20240624-160737-357",
+    "P09-20240624-160737-358",
+    "P09-20240624-160737-359",
+    "P09-20240624-160737-365",
+    "P09-20240624-160737-366",
+    "P09-20240624-160737-367",
+    "P09-20240624-160737-368",
+    "P09-20240624-160737-369",
+    "P09-20240624-160737-370",
+    "P09-20240624-160737-371"
+   ],
+   "rationale": "The person takes potatoes out of the bag and places them on the scale to weigh them."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Move the potatoes to the prep area, then peel and slice the first potato",
+   "action_ids": [
+    "P09-20240624-160737-394",
+    "P09-20240624-160737-395",
+    "P09-20240624-160737-396",
+    "P09-20240624-160737-397",
+    "P09-20240624-160737-462",
+    "P09-20240624-160737-465"
+   ],
+   "rationale": "The person carries the potatoes to the counter, peels one, and slices it into strips."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Peel and slice the second potato",
+   "action_ids": [
+    "P09-20240624-160737-476",
+    "P09-20240624-160737-477",
+    "P09-20240624-160737-478",
+    "P09-20240624-160737-500",
+    "P09-20240624-160737-501",
+    "P09-20240624-160737-502",
+    "P09-20240624-160737-503",
+    "P09-20240624-160737-504",
+    "P09-20240624-160737-511"
+   ],
+   "rationale": "The person picks up the peeler to peel another potato, then uses the knife to slice it."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Peel and slice the third potato and clear the peels",
+   "action_ids": [
+    "P09-20240624-160737-515",
+    "P09-20240624-160737-516",
+    "P09-20240624-160737-517",
+    "P09-20240624-160737-525",
+    "P09-20240624-160737-526",
+    "P09-20240624-160737-527",
+    "P09-20240624-160737-528"
+   ],
+   "rationale": "The person peels a third potato, slices it, and pushes the peels off the chopping board."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

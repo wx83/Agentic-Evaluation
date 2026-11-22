@@ -1,0 +1,294 @@
+{
+ "task_id": "loc2_script5_seq6_rec1__s0",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person buttons the shirt.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd6"
+   ],
+   "matched": true,
+   "t0": 68.05,
+   "t1": 72.05,
+   "record": "caption:loc2_script5_seq6_rec1-n19",
+   "record_text": "Buttoning shirt",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person begins folding the shirt.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd5"
+   ],
+   "matched": true,
+   "t0": 65.05,
+   "t1": 66.05,
+   "record": "caption:loc2_script5_seq6_rec1-n16",
+   "record_text": "Folding shirt",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person finishes folding the shirt.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd7",
+    "snd8"
+   ],
+   "matched": true,
+   "t0": 76.05,
+   "t1": 77.05,
+   "record": "caption:loc2_script5_seq6_rec1-n21",
+   "record_text": "Folding shirt",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person opens the clothes dryer door.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd9"
+   ],
+   "matched": true,
+   "t0": 90.09,
+   "t1": 90.63,
+   "record": "sound:snd9",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s2e3",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person puts the folded shirt into the clothes dryer.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd10"
+   ],
+   "matched": true,
+   "t0": 90.66,
+   "t1": 91.14,
+   "record": "sound:snd10",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person removes clothes from the clothes dryer.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 90.05,
+   "t1": 91.05,
+   "record": "caption:loc2_script5_seq6_rec1-n28",
+   "record_text": "Removing clothes from dryer",
+   "score": 6.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e2",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person places the clothes on top of the clothes dryer.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd11",
+    "snd12"
+   ],
+   "matched": true,
+   "t0": 94.05,
+   "t1": 95.05,
+   "record": "caption:loc2_script5_seq6_rec1-n31",
+   "record_text": "Placing shirt on dryer",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e3",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person folds the clothes.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd13",
+    "snd15"
+   ],
+   "matched": true,
+   "t0": 94.24,
+   "t1": 95.14,
+   "record": "sound:snd13",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s3e4",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person puts some clothes into the clothes dryer.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd14"
+   ],
+   "matched": true,
+   "t0": 94.05,
+   "t1": 95.05,
+   "record": "caption:loc2_script5_seq6_rec1-n31",
+   "record_text": "Placing shirt on dryer",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s4e1",
+   "sub_goal": 4,
+   "type": "action",
+   "description": "The person folds the remaining clothes.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd17",
+    "snd18"
+   ],
+   "matched": true,
+   "t0": 97.05,
+   "t1": 98.05,
+   "record": "caption:loc2_script5_seq6_rec1-n33",
+   "record_text": "Folding clothes",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s4e2",
+   "sub_goal": 4,
+   "type": "action",
+   "description": "The person puts some clothes into the clothes dryer.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd16"
+   ],
+   "matched": true,
+   "t0": 100.05,
+   "t1": 101.05,
+   "record": "caption:loc2_script5_seq6_rec1-n34",
+   "record_text": "Placing clothes",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s5e1",
+   "sub_goal": 5,
+   "type": "action",
+   "description": "The person gathers the laundry bag.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 110.05,
+   "t1": 111.05,
+   "record": "caption:loc2_script5_seq6_rec1-n38",
+   "record_text": "Grabbing laundry bag",
+   "score": 6.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s5e2",
+   "sub_goal": 5,
+   "type": "action",
+   "description": "The person places the folded laundry on the clothes dryer.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd21"
+   ],
+   "matched": true,
+   "t0": 113.05,
+   "t1": 114.05,
+   "record": "caption:loc2_script5_seq6_rec1-n39",
+   "record_text": "Putting laundry on dryer",
+   "score": 6.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s5e3",
+   "sub_goal": 5,
+   "type": "action",
+   "description": "The person closes the clothes dryer door.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd20"
+   ],
+   "matched": true,
+   "t0": 111.43,
+   "t1": 111.96,
+   "record": "sound:snd20",
+   "via": "sound_via_source"
+  }
+ ],
+ "n_events": 14,
+ "n_matched": 14,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 1
+}

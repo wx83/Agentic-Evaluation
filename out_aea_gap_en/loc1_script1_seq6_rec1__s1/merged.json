@@ -1,0 +1,108 @@
+{
+ "video_id": "loc1_script1_seq6_rec1",
+ "seg_id": "loc1_script1_seq6_rec1__s1",
+ "method": "E_aea+audio_gap+enabling",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "clip": {
+  "goal": "Serve a plate of pretzels",
+  "steps": [
+   "Retrieve the bag of pretzels.",
+   "Take a plate from the cabinet.",
+   "Pour pretzels from the bag onto the plate.",
+   "Store the pretzel bag in the cabinet."
+  ],
+  "clip_start_sec": 97.0,
+  "clip_end_sec": 143.0,
+  "clip_start_device_sec": 2335.305,
+  "clip_end_device_sec": 2381.305,
+  "spatial_audio_score": 0.158
+ },
+ "device_offset_s": 2238.305,
+ "audio_gaps": [],
+ "cues_shown": [],
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Retrieve the bag of pretzels and place it on the counter",
+   "action_ids": [
+    "loc1_script1_seq6_rec1-n19",
+    "loc1_script1_seq6_rec1-n20",
+    "loc1_script1_seq6_rec1-n21"
+   ],
+   "segment": "loc1_script1_seq6_rec1__s1",
+   "segment_summary": "Serve a plate of pretzels",
+   "segment_overall_goal": "Prepare a plate of pretzels to serve",
+   "model_goal_id": "e1",
+   "start_s": 98.05,
+   "end_s": 105.05,
+   "n_actions": 3,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Take a bowl out of the cabinet",
+   "action_ids": [
+    "loc1_script1_seq6_rec1-n22",
+    "loc1_script1_seq6_rec1-n23",
+    "loc1_script1_seq6_rec1-n24",
+    "loc1_script1_seq6_rec1-n25"
+   ],
+   "segment": "loc1_script1_seq6_rec1__s1",
+   "segment_summary": "Serve a plate of pretzels",
+   "segment_overall_goal": "Prepare a plate of pretzels to serve",
+   "model_goal_id": "e2",
+   "start_s": 108.05,
+   "end_s": 119.05,
+   "n_actions": 4,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g3",
+   "description": "Open the pretzel bag and pour pretzels onto the plate",
+   "action_ids": [
+    "loc1_script1_seq6_rec1-n26",
+    "loc1_script1_seq6_rec1-n27",
+    "loc1_script1_seq6_rec1-n28",
+    "loc1_script1_seq6_rec1-n29"
+   ],
+   "segment": "loc1_script1_seq6_rec1__s1",
+   "segment_summary": "Serve a plate of pretzels",
+   "segment_overall_goal": "Prepare a plate of pretzels to serve",
+   "model_goal_id": "e3",
+   "start_s": 120.05,
+   "end_s": 127.05,
+   "n_actions": 4,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g4",
+   "description": "Put the pretzel bag back into the cabinet",
+   "action_ids": [
+    "loc1_script1_seq6_rec1-n30",
+    "loc1_script1_seq6_rec1-n31",
+    "loc1_script1_seq6_rec1-n32",
+    "loc1_script1_seq6_rec1-n33",
+    "loc1_script1_seq6_rec1-n34",
+    "loc1_script1_seq6_rec1-n35"
+   ],
+   "segment": "loc1_script1_seq6_rec1__s1",
+   "segment_summary": "Serve a plate of pretzels",
+   "segment_overall_goal": "Prepare a plate of pretzels to serve",
+   "model_goal_id": "e4",
+   "start_s": 134.05,
+   "end_s": 142.05,
+   "n_actions": 6,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [],
+ "window_validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "verification_status": "candidate (provisional, not verified)"
+}

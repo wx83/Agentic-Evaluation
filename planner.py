@@ -17,7 +17,7 @@ import json, hashlib, time, re, sys, os, argparse, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PROMPTS = {"hdepic": HERE / "prompts" / "hdepic.md"}   # --prompt 也可以给一个 prompt 文件路径
+PROMPTS = {"hdepic": HERE / "prompts" / "hdepic.md", "aea": HERE / "prompts" / "aea.md"}   # --prompt 也可以给一个 prompt 文件路径
 PROMPT = PROMPTS["hdepic"]
 BACKENDS = {"nvidia": ("https://inference-api.nvidia.com/v1", "NVIDIA_API_KEY", "gcp/google/gemini-3.1-pro-preview"),
             "openrouter": ("https://openrouter.ai/api/v1", "OPENROUTER_API_KEY", "google/gemini-3.1-pro-preview")}

@@ -87,14 +87,46 @@ def segments(rec, vid, acts, recipe_id=None):
     return [{"seg_id": sid, "kind": "step", "spans": sorted(sp[sid]), **v} for sid, v in by_step.items()], covered, recipe
 
 
+# ---------------------------------------------------------------- 可选:bridge gaps(11-11)
+BRIDGE_LEAD = 20.0
+def bridge_gaps(segs, covered, acts, max_gap):
+    """官方 step 标注是碎片(只标了核心动作),拿碗 / 称重 / 拿锅这类准备动作常落在同一 step 两段标注之间。
+    把「前后两段都属于同一 step、空隙 <= max_gap 秒」里还没归入任何 step 的 narration(按中点)并进这个 step;
+    另外每个 step 第一段之前 / 最后一段之后 BRIDGE_LEAD 秒内、且不属于别的 step 时间段的 narration 也并入。
+    返回 {seg_id: [added_ids]};segs / covered 原地修改。"""
+    allsp = sorted((a, b, s["seg_id"]) for s in segs for a, b in (s.get("spans") or []))
+    by_id = {s["seg_id"]: s for s in segs}; rec = {}; t = {a["action_id"]: a["start_s"] for a in acts}
+    for a in acts:
+        if a["action_id"] in covered: continue
+        mid = (a["start_s"] + a["end_s"]) / 2
+        prev = max([(b, sid) for x, b, sid in allsp if b <= mid], default=None); nxt = min([(x, sid) for x, b, sid in allsp if x >= mid], default=None)
+        tgt = None
+        if prev and nxt and prev[1] == nxt[1] and nxt[0] - prev[0] <= max_gap: tgt = prev[1]
+        else:                                                   # 首尾延伸:离哪段标注更近(<= BRIDGE_LEAD 秒)就归哪个 step
+            dp = mid - prev[0] if prev else 1e9; dn = nxt[0] - mid if nxt else 1e9
+            if min(dp, dn) <= BRIDGE_LEAD: tgt = prev[1] if dp <= dn else nxt[1]
+        if tgt and tgt in by_id:
+            by_id[tgt]["ids"].append(a["action_id"]); covered.add(a["action_id"]); rec.setdefault(tgt, []).append(a["action_id"])
+    for s in segs: s["ids"].sort(key=lambda i: t[i])
+    return rec
+
+
 # ---------------------------------------------------------------- 可选:audio gap(11-08)
 CUE_CLASSES = {"beep", "sizzling / boiling", "kettle / mixer / appliance"}
 SELF_RE = re.compile(r"press|button|setting|adjust|switch (on|off)|turn (on|off)|knob|dial|set the|start the|plug", re.I)
 GAP_PRE, GAP_RESP, GAP_LEAD = 5.0, 30.0, 30.0
 ENABLING = False
+REPEAT = False
 ENABLING_NOTE = """
 
 Enabling and safety actions (putting on oven gloves before handling something hot, opening the oven door, lifting a lid, turning on the hob) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description when they protect against a hazard, e.g. "Put on oven gloves and take the hot trays out of the oven"."""
+REPEAT_NOTE = """
+
+Repeated work (peeling several onions, slicing many mushrooms, chopping carrots in rounds, cracking eggs):
+- Split it only at a real completion event in the narrations: the cut pieces are transferred somewhere (scraped into the pan, dropped into a tray or bowl), weighed, or the person switches to a different object or tool. Never split at an arbitrary point just to keep goals short; a long run of the same action with no completion event stays one goal (more than 20 actions is fine here).
+- Do NOT number repeats ("first", "second", "third batch", "fifth onion half", "final batch") unless you counted the objects from the narrations and the number is exact. Describe each repeat by what it contains instead, e.g. "Slice two onion halves and scrape them into the pan", "Slice and chop mushrooms, then add them to the tray".
+- Count objects from explicit narration events (each "chop the root off", "cut in half", "crack the egg", "pick up another mushroom" is one object). If a goal covers 2 or 3 objects, say so; if you cannot count reliably, use a plural without a number.
+- Mark such goals with "repetitive": true (false or absent otherwise)."""
 GAP_NOTE = """
 
 Sound cues heard in this segment (official sound annotations; the person was doing something else when some of them started):
@@ -185,10 +217,12 @@ def attach_times(goals, acts):
 
 
 # ---------------------------------------------------------------- 主流程
-def run(nar, rec, vid, recipe_id=None, out=None, model=MODEL, annot=None, gaps=False, only_steps=None):
+def run(nar, rec, vid, recipe_id=None, out=None, model=MODEL, annot=None, gaps=False, only_steps=None, bridge=0.0):
     acts, label = load_actions(nar, rec, vid); out = out or f"out/{vid}"; os.makedirs(out, exist_ok=True)
     json.dump({"video_id": vid, "existing_label": label, "source": "HD_EPIC_Narrations.pkl (official)", "actions": acts}, open(f"{out}/input_actions.json", "w"), indent=1)
     T = {a["action_id"]: a for a in acts}; segs, covered, recipe = segments(rec, vid, acts, recipe_id)
+    bridge_rec = bridge_gaps(segs, covered, acts, bridge) if bridge else {}
+    for sid, ids_ in bridge_rec.items(): print(f"  bridge {sid}: +{len(ids_)} narrations from gaps <= {bridge:g}s", flush=True)
     gap_rec = audio_gaps(segs, covered, acts, load_sounds(annot, vid)) if gaps else {}
     for sid, g in gap_rec.items(): print(f"  audio gap {sid}: +{sum(len(x['added_ids']) for x in g)} narrations from {len(g)} cues", flush=True)
     if only_steps: segs = [x for x in segs if x["seg_id"] in set(only_steps)]
@@ -206,6 +240,7 @@ def run(nar, rec, vid, recipe_id=None, out=None, model=MODEL, annot=None, gaps=F
                 usr = USR.format(VID=vid, RECIPE=recipe or label or "unknown", SEG=seg["seg_id"], SUMMARY=seg["summary"], N=len(ids), ACTIONS="\n".join(fmt_action(T[i]) for i in ids))
                 if seg.get("cues"): usr += GAP_NOTE.format(CUES="\n".join(seg["cues"]))
                 if ENABLING: usr += ENABLING_NOTE
+                if REPEAT: usr += REPEAT_NOTE
                 r = call_llm(SYS, usr, model)
                 r.setdefault("unassigned_action_ids", r.pop("unrelated_action_ids", [])); errs, warns = validate_window(r, ids); r["_validation"] = {"errors": errs, "warnings": warns}
                 if not errs: break
@@ -216,7 +251,7 @@ def run(nar, rec, vid, recipe_id=None, out=None, model=MODEL, annot=None, gaps=F
             ids_ok = [i for i in g["action_ids"] if i in T]          # 模型偶尔引用不存在的 action_id:丢掉
             if not ids_ok: continue
             goals.append({"goal_id": f"E_g{len(goals) + 1}", "description": g["description"], "action_ids": ids_ok, "segment": seg["seg_id"], "segment_summary": seg["summary"],
-                          "segment_overall_goal": r.get("overall_goal"), "model_goal_id": g.get("goal_id")})
+                          "segment_overall_goal": r.get("overall_goal"), "model_goal_id": g.get("goal_id"), "repetitive": bool(g.get("repetitive"))})
         print(f"  {seg['seg_id']} ({seg['kind']}, {len(ids)} narr): {len(r.get('goals', []))} goals, {len(r.get('unassigned_action_ids', []))} unrelated | {r.get('overall_goal')}", flush=True)
         return [i for i in r.get("unassigned_action_ids", []) if i in T]
     for seg in segs: unrelated_pool += do(seg)
@@ -226,7 +261,8 @@ def run(nar, rec, vid, recipe_id=None, out=None, model=MODEL, annot=None, gaps=F
     attach_times(goals, acts)
     for g in goals: g["size_ok_4_20"] = 4 <= g["n_actions"] <= 20
     assigned = {i for g in goals for i in g["action_ids"]}; un = [a["action_id"] for a in acts if a["action_id"] not in assigned]
-    merged = {"video_id": vid, "method": "E+audio_gap" if gaps else "E", "audio_gaps": gap_rec, "only_steps": only_steps, "model": model, "existing_label": label, "recipe": recipe, "goals": goals, "unassigned_action_ids": un,
+    merged = {"video_id": vid, "method": ("E+audio_gap" if gaps else "E") + (f"+bridge{bridge:g}" if bridge else "") + ("+repeat" if REPEAT else ""), "audio_gaps": gap_rec, "bridged": bridge_rec, "bridge_gaps_sec": bridge or None,
+              "only_steps": only_steps, "model": model, "existing_label": label, "recipe": recipe, "goals": goals, "unassigned_action_ids": un,
               "window_validation": log, "verification_status": "candidate (provisional, not verified)"}
     json.dump(merged, open(f"{out}/merged.json", "w"), indent=1, ensure_ascii=False)
     print(f"  {vid}: {len(goals)} sub-goals from {len(segs)} step segments; unassigned {len(un)} -> {out}/merged.json", flush=True)
@@ -264,8 +300,10 @@ if __name__ == "__main__":
     ap.add_argument("--audio-gaps", action="store_true", help="可选:把「step 窗口之间的外部声音 cue → 人回到这个 step」那段 narration 并进 step 段(默认关,与 pyramid2 Method E 相同)")
     ap.add_argument("--enabling-actions", action="store_true", help="可选:让模型把 enabling / safety 动作(戴手套、开烤箱门……)留在它服务的 sub-goal 里并写进描述")
     ap.add_argument("--only-steps", nargs="*", help="只跑这些官方 step(不跑 no-step 窗口),用于快速测试")
+    ap.add_argument("--repeat-rule", action="store_true", help="可选:重复动作只在真实完成事件(倒进锅/tray、称重、换物体)处切分,不编 first/second/batch 序号,并标 repetitive")
+    ap.add_argument("--bridge-gaps", type=float, default=0.0, metavar="SEC", help="可选:同一 step 两段官方时间标注之间空隙 <= SEC 秒的 narration 也并进这个 step(官方标注只标核心动作,拿碗 / 称重 / 拿锅常落在空隙里);首尾另加 20 s")
     a = ap.parse_args()
     if a.stats: print(json.dumps(stats(a.stats), indent=1, ensure_ascii=False)); sys.exit(0)
-    ENABLING = a.enabling_actions
+    ENABLING = a.enabling_actions; REPEAT = a.repeat_rule
     nar, rec = load_annot(a.annot)
-    for v in a.video: run(nar, rec, v, a.recipe, a.out if len(a.video) == 1 else None, a.model, annot=a.annot, gaps=a.audio_gaps, only_steps=a.only_steps)
+    for v in a.video: run(nar, rec, v, a.recipe, a.out if len(a.video) == 1 else None, a.model, annot=a.annot, gaps=a.audio_gaps, only_steps=a.only_steps, bridge=a.bridge_gaps)

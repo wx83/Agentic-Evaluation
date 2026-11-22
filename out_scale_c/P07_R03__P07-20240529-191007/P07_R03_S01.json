@@ -1,0 +1,85 @@
+{
+ "overall_goal": "Retrieve, measure, and transfer dried mushrooms into a bowl.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve the glass jug and weighing scales from the drawer.",
+   "action_ids": [
+    "P07-20240529-191007-5",
+    "P07-20240529-191007-6",
+    "P07-20240529-191007-7",
+    "P07-20240529-191007-8",
+    "P07-20240529-191007-9"
+   ],
+   "rationale": "The person opens the drawer to take out a glass jug and weighing scales, then places them on the worktop."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Retrieve the mushrooms from the cupboard and pour them into the glass jug.",
+   "action_ids": [
+    "P07-20240529-191007-10",
+    "P07-20240529-191007-11",
+    "P07-20240529-191007-12",
+    "P07-20240529-191007-13",
+    "P07-20240529-191007-14",
+    "P07-20240529-191007-15",
+    "P07-20240529-191007-16",
+    "P07-20240529-191007-17",
+    "P07-20240529-191007-18",
+    "P07-20240529-191007-19",
+    "P07-20240529-191007-20"
+   ],
+   "rationale": "The person gets the packet of mushrooms from the cupboard, opens it, and empties the contents into the glass jug."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Retrieve a bowl and transfer the mushrooms into it.",
+   "action_ids": [
+    "P07-20240529-191007-21",
+    "P07-20240529-191007-22",
+    "P07-20240529-191007-23",
+    "P07-20240529-191007-24",
+    "P07-20240529-191007-25",
+    "P07-20240529-191007-26",
+    "P07-20240529-191007-27"
+   ],
+   "rationale": "The person searches for and picks up a bowl, then pours the mushrooms from the glass jug into the bowl."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Weigh the mushrooms and record the measurement.",
+   "action_ids": [
+    "P07-20240529-191007-28",
+    "P07-20240529-191007-29",
+    "P07-20240529-191007-30",
+    "P07-20240529-191007-31",
+    "P07-20240529-191007-32",
+    "P07-20240529-191007-33",
+    "P07-20240529-191007-34",
+    "P07-20240529-191007-35",
+    "P07-20240529-191007-36",
+    "P07-20240529-191007-37",
+    "P07-20240529-191007-38"
+   ],
+   "rationale": "The person places the jug on the scales, transfers the mushrooms back into the jug to weigh them, and writes down the weight."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Inspect the weighed mushrooms and review the recipe.",
+   "action_ids": [
+    "P07-20240529-191007-39",
+    "P07-20240529-191007-40",
+    "P07-20240529-191007-41",
+    "P07-20240529-191007-42",
+    "P07-20240529-191007-43",
+    "P07-20240529-191007-44"
+   ],
+   "rationale": "The person shakes and checks the jug of mushrooms, reads the recipe notes, and picks up the scale."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

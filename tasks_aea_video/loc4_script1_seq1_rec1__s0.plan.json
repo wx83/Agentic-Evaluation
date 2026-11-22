@@ -1,0 +1,222 @@
+{
+ "task_id": "loc4_script1_seq1_rec1__s0",
+ "prompt_hash": "6843fba65e",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-11T02:45:48",
+ "input": {
+  "task_id": "loc4_script1_seq1_rec1__s0",
+  "goal": "Perform push-ups using handles",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Place the push-up handles on the floor",
+    "annotated_events": [
+     {
+      "id": "snd0",
+      "type": "sound",
+      "label": "Footstep",
+      "object": "Human"
+     },
+     {
+      "id": "snd1",
+      "type": "sound",
+      "label": "Hand movement",
+      "object": "Human"
+     },
+     {
+      "id": "snd2",
+      "type": "sound",
+      "label": "Object movement"
+     },
+     {
+      "id": "snd3",
+      "type": "sound",
+      "label": "Footstep",
+      "object": "Human"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Do push-ups using the handles",
+    "annotated_events": [
+     {
+      "id": "snd4",
+      "type": "sound",
+      "label": "Object movement"
+     },
+     {
+      "id": "snd5",
+      "type": "sound",
+      "label": "Object movement"
+     },
+     {
+      "id": "snd6",
+      "type": "sound",
+      "label": "Object movement"
+     },
+     {
+      "id": "snd7",
+      "type": "sound",
+      "label": "Human respiration",
+      "object": "Human",
+      "direction": "front (9 deg off forward)"
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 2
+ },
+ "plan": {
+  "task_id": "loc4_script1_seq1_rec1__s0",
+  "goal": "Perform push-ups using handles",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "placement",
+      "description": "The push-up handles are placed down onto the floor.",
+      "objects": [
+       "push-up handles",
+       "floor"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "positions the equipment on the ground for the exercise",
+      "source_ids": [
+       "snd2"
+      ]
+     }
+    ],
+    "irrelevant": "Footsteps and general hand movements are incidental to the actual placement of the handles."
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person grips the push-up handles on the floor.",
+      "objects": [
+       "push-up handles"
+      ],
+      "verbs": [
+       "grip"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "connects the person to the equipment to support their body weight",
+      "source_ids": [],
+      "enables": "s2e2",
+      "enabling_kind": "setup"
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person lowers and raises their body to perform push-up repetitions.",
+      "objects": [
+       "push-up handles"
+      ],
+      "verbs": [
+       "lower",
+       "raise"
+      ],
+      "skills": [
+       "action_recognition"
+      ],
+      "relevance": "executes the core physical exercise of the goal",
+      "source_ids": [
+       "snd4",
+       "snd5",
+       "snd6"
+      ]
+     },
+     {
+      "event_id": "s2e3",
+      "sub_goal": 2,
+      "type": "sound",
+      "description": "Heavy human respiration is heard from the front as the person exerts effort.",
+      "objects": [
+       "human"
+      ],
+      "verbs": [
+       "breathe"
+      ],
+      "skills": [
+       "sound_action_binding"
+      ],
+      "relevance": "indicates the physical exertion required during the push-ups",
+      "source_ids": [
+       "snd7"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e1",
+     "s2e1"
+    ],
+    "ask": "Why are the push-up handles already on the floor when the person grips them?",
+    "answer_hint": "The handles were placed on the floor in the previous step."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The person must decide that the handles are positioned correctly on the floor and transition into the starting plank position to begin the exercise."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The person must decide they have completed the desired number of push-up repetitions and stop the exercise."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2232,
+  "tok_out": 2100,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 3279,
+ "prompt_variant": "aea"
+}

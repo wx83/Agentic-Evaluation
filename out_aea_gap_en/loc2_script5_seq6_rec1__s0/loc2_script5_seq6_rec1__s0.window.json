@@ -1,0 +1,78 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc2_script5_seq6_rec1\nClip loc2_script5_seq6_rec1__s0\nSummary: Task clip: fold a pile of laundry\n\nNarrations in this clip (28):\nloc2_script5_seq6_rec1-n12 [38.05-39.05s] putting red shirt in the machine\nloc2_script5_seq6_rec1-n13 [39.05-59.05s] handling purple shirt\nloc2_script5_seq6_rec1-n14 [59.05-60.05s] putting purple shirt in the machine\nloc2_script5_seq6_rec1-n15 [60.05-65.05s] Holding shirt\nloc2_script5_seq6_rec1-n16 [65.05-66.05s] Folding shirt\nloc2_script5_seq6_rec1-n17 [66.05-67.05s] Holding shirt\nloc2_script5_seq6_rec1-n18 [67.05-68.05s] Folding shirt\nloc2_script5_seq6_rec1-n19 [68.05-72.05s] Buttoning shirt\nloc2_script5_seq6_rec1-n20 [72.05-76.05s] Holding shirt\nloc2_script5_seq6_rec1-n21 [76.05-77.05s] Folding shirt\nloc2_script5_seq6_rec1-n22 [77.05-83.05s] Buttoning shirt\nloc2_script5_seq6_rec1-n23 [83.05-84.05s] Folding shirt\nloc2_script5_seq6_rec1-n24 [84.05-86.05s] Holding shirt\nloc2_script5_seq6_rec1-n25 [86.05-88.05s] Folding shirt\nloc2_script5_seq6_rec1-n26 [88.05-89.05s] Folding clothes\nloc2_script5_seq6_rec1-n27 [89.05-90.05s] Folding shirt\nloc2_script5_seq6_rec1-n28 [90.05-91.05s] Removing clothes from dryer\nloc2_script5_seq6_rec1-n29 [91.05-92.05s] Sorting clothes\nloc2_script5_seq6_rec1-n30 [92.05-93.05s] Examining shirt\nloc2_script5_seq6_rec1-n31 [94.05-95.05s] Placing shirt on dryer\nloc2_script5_seq6_rec1-n32 [96.05-97.05s] Removing remaining clothes from dryer\nloc2_script5_seq6_rec1-n33 [97.05-98.05s] Folding clothes\nloc2_script5_seq6_rec1-n34 [100.05-101.05s] Placing clothes\nloc2_script5_seq6_rec1-n35 [102.05-103.05s] Sorting clothes\nloc2_script5_seq6_rec1-n36 [106.05-107.05s] Folding clothes\nloc2_script5_seq6_rec1-n37 [109.05-110.05s] Grabbing phone\nloc2_script5_seq6_rec1-n38 [110.05-111.05s] Grabbing laundry bag\nloc2_script5_seq6_rec1-n39 [113.05-114.05s] Putting laundry on dryer\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".",
+ "response": {
+  "overall_goal": "Fold a pile of laundry and organize the clothes",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Begin folding and buttoning a shirt",
+    "action_ids": [
+     "loc2_script5_seq6_rec1-n15",
+     "loc2_script5_seq6_rec1-n16",
+     "loc2_script5_seq6_rec1-n17",
+     "loc2_script5_seq6_rec1-n18",
+     "loc2_script5_seq6_rec1-n19",
+     "loc2_script5_seq6_rec1-n20"
+    ],
+    "rationale": "The person holds, folds, and buttons a shirt to start the folding process."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Finish folding and buttoning the shirt",
+    "action_ids": [
+     "loc2_script5_seq6_rec1-n21",
+     "loc2_script5_seq6_rec1-n22",
+     "loc2_script5_seq6_rec1-n23",
+     "loc2_script5_seq6_rec1-n24",
+     "loc2_script5_seq6_rec1-n25",
+     "loc2_script5_seq6_rec1-n26",
+     "loc2_script5_seq6_rec1-n27"
+    ],
+    "rationale": "The person continues to fold and button the shirt until it is completely folded."
+   },
+   {
+    "goal_id": "e3",
+    "description": "Remove clothes from the dryer and sort them",
+    "action_ids": [
+     "loc2_script5_seq6_rec1-n28",
+     "loc2_script5_seq6_rec1-n29",
+     "loc2_script5_seq6_rec1-n30",
+     "loc2_script5_seq6_rec1-n31",
+     "loc2_script5_seq6_rec1-n32"
+    ],
+    "rationale": "The person takes more clothes out of the dryer, examines, and sorts them."
+   },
+   {
+    "goal_id": "e4",
+    "description": "Fold and sort the remaining clothes",
+    "action_ids": [
+     "loc2_script5_seq6_rec1-n33",
+     "loc2_script5_seq6_rec1-n34",
+     "loc2_script5_seq6_rec1-n35",
+     "loc2_script5_seq6_rec1-n36"
+    ],
+    "rationale": "The person folds, places, and sorts the remaining clothes from the pile."
+   },
+   {
+    "goal_id": "e5",
+    "description": "Gather the laundry bag and place laundry on the dryer",
+    "action_ids": [
+     "loc2_script5_seq6_rec1-n38",
+     "loc2_script5_seq6_rec1-n39"
+    ],
+    "rationale": "The person grabs a laundry bag and places the laundry on the dryer to finish up."
+   }
+  ],
+  "unassigned_action_ids": [
+   "loc2_script5_seq6_rec1-n12",
+   "loc2_script5_seq6_rec1-n13",
+   "loc2_script5_seq6_rec1-n14",
+   "loc2_script5_seq6_rec1-n37"
+  ],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ }
+}

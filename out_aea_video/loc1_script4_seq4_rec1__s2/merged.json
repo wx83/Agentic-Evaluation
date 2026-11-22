@@ -1,0 +1,143 @@
+{
+ "video_id": "loc1_script4_seq4_rec1",
+ "seg_id": "loc1_script4_seq4_rec1__s2",
+ "method": "E_aea+audio_gap+enabling+video",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "caption_corrections": [
+  {
+   "action_id": "loc1_script4_seq4_rec1-n60",
+   "original": "opens cabinet",
+   "corrected": "grabs salt"
+  },
+  {
+   "action_id": "loc1_script4_seq4_rec1-n62",
+   "original": "closes cabinet",
+   "corrected": "turns to stovetop"
+  },
+  {
+   "action_id": "loc1_script4_seq4_rec1-n66",
+   "original": "opens cabinet",
+   "corrected": "puts salt back"
+  },
+  {
+   "action_id": "loc1_script4_seq4_rec1-n69",
+   "original": "closes pepper container",
+   "corrected": "holds pepper container open"
+  },
+  {
+   "action_id": "loc1_script4_seq4_rec1-n72",
+   "original": "closes cabinet",
+   "corrected": "puts pepper back"
+  },
+  {
+   "action_id": "loc1_script4_seq4_rec1-n73",
+   "original": "Opens cabinet",
+   "corrected": "reaches for chili flakes"
+  }
+ ],
+ "merged_duplicates": [],
+ "clip": {
+  "goal": "Season the eggs",
+  "steps": [
+   "Open the cabinet and take out the salt",
+   "Sprinkle salt over the eggs",
+   "Return the salt and take out the pepper",
+   "Sprinkle pepper over the eggs",
+   "Return the pepper and close the cabinet"
+  ],
+  "clip_start_sec": 172.0,
+  "clip_end_sec": 216.0,
+  "clip_start_device_sec": 1213.304,
+  "clip_end_device_sec": 1257.304,
+  "spatial_audio_score": 0.134
+ },
+ "device_offset_s": 1041.304,
+ "audio_gaps": [],
+ "cues_shown": [],
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Open the cabinet, take out the salt, and season the eggs.",
+   "action_ids": [
+    "loc1_script4_seq4_rec1-n58",
+    "loc1_script4_seq4_rec1-n59",
+    "loc1_script4_seq4_rec1-n60",
+    "loc1_script4_seq4_rec1-n61",
+    "loc1_script4_seq4_rec1-n62",
+    "loc1_script4_seq4_rec1-n63",
+    "loc1_script4_seq4_rec1-n64"
+   ],
+   "segment": "loc1_script4_seq4_rec1__s2",
+   "segment_summary": "Season the eggs",
+   "segment_overall_goal": "Season the eggs with various spices from the cabinet",
+   "model_goal_id": "e1",
+   "start_s": 173.05,
+   "end_s": 186.05,
+   "n_actions": 7,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Return the salt, take out the pepper, open it, and season the eggs.",
+   "action_ids": [
+    "loc1_script4_seq4_rec1-n65",
+    "loc1_script4_seq4_rec1-n66",
+    "loc1_script4_seq4_rec1-n67",
+    "loc1_script4_seq4_rec1-n68",
+    "loc1_script4_seq4_rec1-n69",
+    "loc1_script4_seq4_rec1-n70",
+    "loc1_script4_seq4_rec1-n71"
+   ],
+   "segment": "loc1_script4_seq4_rec1__s2",
+   "segment_summary": "Season the eggs",
+   "segment_overall_goal": "Season the eggs with various spices from the cabinet",
+   "model_goal_id": "e2",
+   "start_s": 191.05,
+   "end_s": 203.05,
+   "n_actions": 7,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g3",
+   "description": "Return the pepper, take out chili flakes, and close the cabinet.",
+   "action_ids": [
+    "loc1_script4_seq4_rec1-n72",
+    "loc1_script4_seq4_rec1-n73",
+    "loc1_script4_seq4_rec1-n74",
+    "loc1_script4_seq4_rec1-n75",
+    "loc1_script4_seq4_rec1-n76"
+   ],
+   "segment": "loc1_script4_seq4_rec1__s2",
+   "segment_summary": "Season the eggs",
+   "segment_overall_goal": "Season the eggs with various spices from the cabinet",
+   "model_goal_id": "e3",
+   "start_s": 208.05,
+   "end_s": 218.5,
+   "n_actions": 5,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [],
+ "window_validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "verification_status": "candidate (provisional, not verified)",
+ "time_corrections": [
+  {
+   "action_id": "loc1_script4_seq4_rec1-n76",
+   "original": [
+    214.05,
+    215.05
+   ],
+   "corrected": [
+    216.0,
+    218.5
+   ],
+   "by": "manual frame check 2026-11-11 (doors close 215.5-218.5s)"
+  }
+ ]
+}

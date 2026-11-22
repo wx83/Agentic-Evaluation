@@ -1,0 +1,275 @@
+{
+ "task_id": "loc2_script5_seq6_rec1__s0",
+ "goal": "Fold a pile of laundry from the dryer",
+ "clip_goal": "fold a pile of laundry",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "loc2_script5_seq6_rec1",
+ "draft_steps": [
+  "Take out and fold the purple button-up shirt.",
+  "Take out and fold the black t-shirt.",
+  "Take out and fold the socks.",
+  "Fold the grey shorts.",
+  "Close the dryer door and gather belongings."
+ ],
+ "clip_start_sec": 37.0,
+ "clip_end_sec": 115.0,
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Take out, button, and fold the purple shirt.",
+   "t0": 38.05,
+   "t1": 88.05,
+   "action_ids": [
+    "loc2_script5_seq6_rec1-n12",
+    "loc2_script5_seq6_rec1-n13",
+    "loc2_script5_seq6_rec1-n14",
+    "loc2_script5_seq6_rec1-n15",
+    "loc2_script5_seq6_rec1-n16",
+    "loc2_script5_seq6_rec1-n17",
+    "loc2_script5_seq6_rec1-n18",
+    "loc2_script5_seq6_rec1-n19",
+    "loc2_script5_seq6_rec1-n20",
+    "loc2_script5_seq6_rec1-n21",
+    "loc2_script5_seq6_rec1-n22",
+    "loc2_script5_seq6_rec1-n23",
+    "loc2_script5_seq6_rec1-n24",
+    "loc2_script5_seq6_rec1-n25"
+   ],
+   "method_e_goal_id": "E_g1",
+   "annotated_events": [
+    {
+     "id": "snd2",
+     "type": "sound",
+     "label": "Cloth rubbing sound",
+     "object": "cloth",
+     "direction": "front (3 deg off forward)"
+    },
+    {
+     "id": "snd3",
+     "type": "sound",
+     "label": "Buttoning sound",
+     "object": "button",
+     "direction": "front (0 deg off forward)"
+    },
+    {
+     "id": "snd4",
+     "type": "sound",
+     "label": "Cloth rubbing sound",
+     "object": "cloth",
+     "direction": "front (3 deg off forward)"
+    },
+    {
+     "id": "snd5",
+     "type": "sound",
+     "label": "Clothing handling",
+     "object": "Clothing",
+     "direction": "front (21 deg off forward)"
+    },
+    {
+     "id": "snd6",
+     "type": "sound",
+     "label": "Buttoning",
+     "object": "Shirt",
+     "direction": "front (0 deg off forward)"
+    },
+    {
+     "id": "snd7",
+     "type": "sound",
+     "label": "Clothing handling",
+     "object": "Shirt",
+     "direction": "front (6 deg off forward)"
+    },
+    {
+     "id": "snd8",
+     "type": "sound",
+     "label": "Clothing handling",
+     "object": "Clothing",
+     "direction": "front (15 deg off forward)"
+    }
+   ]
+  },
+  {
+   "idx": 2,
+   "text": "Take out and place the black shirt.",
+   "t0": 88.05,
+   "t1": 95.05,
+   "action_ids": [
+    "loc2_script5_seq6_rec1-n26",
+    "loc2_script5_seq6_rec1-n27",
+    "loc2_script5_seq6_rec1-n28",
+    "loc2_script5_seq6_rec1-n29",
+    "loc2_script5_seq6_rec1-n30",
+    "loc2_script5_seq6_rec1-n31"
+   ],
+   "method_e_goal_id": "E_g2",
+   "annotated_events": [
+    {
+     "id": "snd8",
+     "type": "sound",
+     "label": "Clothing handling",
+     "object": "Clothing",
+     "direction": "front (15 deg off forward)"
+    },
+    {
+     "id": "snd9",
+     "type": "sound",
+     "label": "Clothes dryer opened or closed",
+     "object": "clothes dryer",
+     "direction": "front (9 deg off forward)"
+    },
+    {
+     "id": "snd10",
+     "type": "sound",
+     "label": "Putting clothing into dryer",
+     "object": "clothing",
+     "direction": "front (3 deg off forward)"
+    },
+    {
+     "id": "snd11",
+     "type": "sound",
+     "label": "Putting clothing on top of dryer",
+     "object": "clothing",
+     "direction": "front (6 deg off forward)"
+    },
+    {
+     "id": "snd12",
+     "type": "sound",
+     "label": "Putting clothing on top of dryer",
+     "object": "clothing",
+     "direction": "front (3 deg off forward)"
+    },
+    {
+     "id": "snd13",
+     "type": "sound",
+     "label": "Folding clothing",
+     "object": "clothing",
+     "direction": "front (6 deg off forward)"
+    },
+    {
+     "id": "snd14",
+     "type": "sound",
+     "label": "Putting clothing into dryer",
+     "object": "clothing",
+     "direction": "front (18 deg off forward)"
+    }
+   ]
+  },
+  {
+   "idx": 3,
+   "text": "Take out and fold the socks.",
+   "t0": 96.05,
+   "t1": 101.05,
+   "action_ids": [
+    "loc2_script5_seq6_rec1-n32",
+    "loc2_script5_seq6_rec1-n33",
+    "loc2_script5_seq6_rec1-n34"
+   ],
+   "method_e_goal_id": "E_g3",
+   "annotated_events": [
+    {
+     "id": "snd14",
+     "type": "sound",
+     "label": "Putting clothing into dryer",
+     "object": "clothing",
+     "direction": "front (18 deg off forward)"
+    },
+    {
+     "id": "snd15",
+     "type": "sound",
+     "label": "Folding clothing",
+     "object": "clothing",
+     "direction": "front (0 deg off forward)"
+    },
+    {
+     "id": "snd16",
+     "type": "sound",
+     "label": "Putting clothing into dryer",
+     "object": "clothing",
+     "direction": "behind (177 deg off forward)"
+    },
+    {
+     "id": "snd17",
+     "type": "sound",
+     "label": "Folding clothing",
+     "object": "clothing",
+     "direction": "side (90 deg off forward)"
+    }
+   ]
+  },
+  {
+   "idx": 4,
+   "text": "Fold the grey shirt.",
+   "t0": 102.05,
+   "t1": 107.05,
+   "action_ids": [
+    "loc2_script5_seq6_rec1-n35",
+    "loc2_script5_seq6_rec1-n36"
+   ],
+   "method_e_goal_id": "E_g4",
+   "annotated_events": [
+    {
+     "id": "snd17",
+     "type": "sound",
+     "label": "Folding clothing",
+     "object": "clothing",
+     "direction": "side (90 deg off forward)"
+    },
+    {
+     "id": "snd18",
+     "type": "sound",
+     "label": "Folding clothing",
+     "object": "clothing",
+     "direction": "front (6 deg off forward)"
+    }
+   ]
+  },
+  {
+   "idx": 5,
+   "text": "Close the dryer and gather items.",
+   "t0": 109.05,
+   "t1": 114.05,
+   "action_ids": [
+    "loc2_script5_seq6_rec1-n37",
+    "loc2_script5_seq6_rec1-n38",
+    "loc2_script5_seq6_rec1-n39"
+   ],
+   "method_e_goal_id": "E_g5",
+   "annotated_events": [
+    {
+     "id": "snd19",
+     "type": "sound",
+     "label": "Using a mobile phone",
+     "object": "mobile phone",
+     "direction": "side (54 deg off forward)"
+    },
+    {
+     "id": "snd20",
+     "type": "sound",
+     "label": "Clothes dryer closed",
+     "object": "clothes dryer",
+     "direction": "front (6 deg off forward)"
+    },
+    {
+     "id": "snd21",
+     "type": "sound",
+     "label": "Folding clothing",
+     "object": "clothing",
+     "direction": "front (9 deg off forward)"
+    },
+    {
+     "id": "snd22",
+     "type": "sound",
+     "label": "Using a mobile phone",
+     "object": "mobile phone",
+     "direction": "front (6 deg off forward)"
+    }
+   ]
+  }
+ ],
+ "sound_cues": [],
+ "source": {
+  "method": "E_aea+audio_gap+enabling+video",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out_aea_video/loc2_script5_seq6_rec1__s0/merged.json"
+ }
+}

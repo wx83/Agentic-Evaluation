@@ -1,0 +1,115 @@
+{
+ "overall_goal": "Cook and drain the rice, prepare and stir coriander into the curry, and serve the meal.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Prepare a pan with salted boiling water.",
+   "action_ids": [
+    "P05-20240423-180529-42",
+    "P05-20240423-180529-43",
+    "P05-20240423-180529-44",
+    "P05-20240423-180529-57",
+    "P05-20240423-180529-58",
+    "P05-20240423-180529-59",
+    "P05-20240423-180529-66",
+    "P05-20240423-180529-67",
+    "P05-20240423-180529-68"
+   ],
+   "rationale": "The person gets a pan, adds salt, and pours in boiling water from the kettle to prepare for cooking the rice."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Measure and add rice to the boiling water.",
+   "action_ids": [
+    "P05-20240423-180529-61",
+    "P05-20240423-180529-62",
+    "P05-20240423-180529-63",
+    "P05-20240423-180529-64",
+    "P05-20240423-180529-65",
+    "P05-20240423-180529-73",
+    "P05-20240423-180529-74",
+    "P05-20240423-180529-75",
+    "P05-20240423-180529-76",
+    "P05-20240423-180529-77",
+    "P05-20240423-180529-78",
+    "P05-20240423-180529-79",
+    "P05-20240423-180529-80",
+    "P05-20240423-180529-81"
+   ],
+   "rationale": "The person retrieves a bag of rice, measures it out using a cup, and adds it to the pan of boiling water to cook."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Retrieve and chop frozen coriander.",
+   "action_ids": [
+    "P05-20240423-180529-155",
+    "P05-20240423-180529-156",
+    "P05-20240423-180529-157",
+    "P05-20240423-180529-167",
+    "P05-20240423-180529-168",
+    "P05-20240423-180529-169",
+    "P05-20240423-180529-170"
+   ],
+   "rationale": "The person takes frozen coriander from the freezer and chops it into smaller pieces on a chopping board."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Add the chopped coriander to the curry and stir.",
+   "action_ids": [
+    "P05-20240423-180529-317",
+    "P05-20240423-180529-318",
+    "P05-20240423-180529-327",
+    "P05-20240423-180529-329",
+    "P05-20240423-180529-330"
+   ],
+   "rationale": "The person scrapes the chopped coriander into the curry pan and stirs it in with a wooden spoon."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Drain and rinse the cooked rice.",
+   "action_ids": [
+    "P05-20240423-180529-362",
+    "P05-20240423-180529-363",
+    "P05-20240423-180529-364",
+    "P05-20240423-180529-365",
+    "P05-20240423-180529-366",
+    "P05-20240423-180529-367",
+    "P05-20240423-180529-368",
+    "P05-20240423-180529-369",
+    "P05-20240423-180529-370",
+    "P05-20240423-180529-371",
+    "P05-20240423-180529-372",
+    "P05-20240423-180529-373",
+    "P05-20240423-180529-374",
+    "P05-20240423-180529-375",
+    "P05-20240423-180529-376",
+    "P05-20240423-180529-377",
+    "P05-20240423-180529-379",
+    "P05-20240423-180529-380",
+    "P05-20240423-180529-381"
+   ],
+   "rationale": "The person pours the cooked rice into a colander, rinses it with boiling water to remove starch, and sets it aside on the cooker."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Serve the rice and curry onto a plate.",
+   "action_ids": [
+    "P05-20240423-180529-389",
+    "P05-20240423-180529-390",
+    "P05-20240423-180529-391",
+    "P05-20240423-180529-392",
+    "P05-20240423-180529-393",
+    "P05-20240423-180529-394",
+    "P05-20240423-180529-395"
+   ],
+   "rationale": "The person spoons the drained rice and the finished curry onto a plate to serve the meal."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P05-20240423-180529-378"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

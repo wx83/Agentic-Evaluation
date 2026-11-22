@@ -1,0 +1,99 @@
+{
+ "overall_goal": "Add yoghurt and ginger-garlic paste to the saucepan and stir",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Get a spoon and open the yoghurt container",
+   "action_ids": [
+    "P09-20240623-120359-203-6",
+    "P09-20240623-120359-203-7",
+    "P09-20240623-120359-203-8",
+    "P09-20240623-120359-203-9",
+    "P09-20240623-120359-203-10",
+    "P09-20240623-120359-203-11",
+    "P09-20240623-120359-203-12",
+    "P09-20240623-120359-204"
+   ],
+   "rationale": "The person retrieves a spoon from the drawer and opens the yoghurt container to prepare for adding it to the dish."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Add yoghurt to the saucepan and store the container in the fridge",
+   "action_ids": [
+    "P09-20240623-120359-245",
+    "P09-20240623-120359-246",
+    "P09-20240623-120359-247",
+    "P09-20240623-120359-248",
+    "P09-20240623-120359-249",
+    "P09-20240623-120359-250",
+    "P09-20240623-120359-272",
+    "P09-20240623-120359-273",
+    "P09-20240623-120359-273-1"
+   ],
+   "rationale": "The person adds yoghurt to the saucepan using the spoon and then places the remaining yoghurt in the fridge."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Open the ginger and garlic paste jar and rinse the spoon",
+   "action_ids": [
+    "P09-20240623-120359-273-2",
+    "P09-20240623-120359-273-3",
+    "P09-20240623-120359-274",
+    "P09-20240623-120359-275",
+    "P09-20240623-120359-275-1"
+   ],
+   "rationale": "The person opens the jar of ginger and garlic paste and washes the spoon to reuse it."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Remove the saucepan lid and add ginger and garlic paste",
+   "action_ids": [
+    "P09-20240623-120359-276",
+    "P09-20240623-120359-276-1",
+    "P09-20240623-120359-276-2",
+    "P09-20240623-120359-277",
+    "P09-20240623-120359-276-3",
+    "P09-20240623-120359-277-1",
+    "P09-20240623-120359-277-2",
+    "P09-20240623-120359-277-3",
+    "P09-20240623-120359-277-4",
+    "P09-20240623-120359-277-5"
+   ],
+   "rationale": "The person takes the lid off the saucepan and scoops ginger and garlic paste into the pan."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Stir the saucepan contents and cover with the lid",
+   "action_ids": [
+    "P09-20240623-120359-277-6",
+    "P09-20240623-120359-277-7",
+    "P09-20240623-120359-277-8",
+    "P09-20240623-120359-277-9",
+    "P09-20240623-120359-277-10",
+    "P09-20240623-120359-277-11",
+    "P09-20240623-120359-277-12"
+   ],
+   "rationale": "The person stirs the ingredients in the saucepan and then places the lid back on."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Store the ginger and garlic paste jar in the fridge",
+   "action_ids": [
+    "P09-20240623-120359-277-13",
+    "P09-20240623-120359-277-14",
+    "P09-20240623-120359-278",
+    "P09-20240623-120359-278-1"
+   ],
+   "rationale": "The person puts the jar of ginger and garlic paste away in the fridge."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P09-20240623-120359-204-1",
+  "P09-20240623-120359-243",
+  "P09-20240623-120359-244"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

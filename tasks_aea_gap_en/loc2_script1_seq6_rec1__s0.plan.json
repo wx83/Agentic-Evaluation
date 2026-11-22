@@ -1,0 +1,145 @@
+{
+ "task_id": "loc2_script1_seq6_rec1__s0",
+ "prompt_hash": "410aca628d",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-10T00:06:38",
+ "input": {
+  "task_id": "loc2_script1_seq6_rec1__s0",
+  "goal": "Portion pretzels into bowls",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Grab the pretzels and pour them into bowls",
+    "annotated_events": [
+     {
+      "id": "snd22",
+      "type": "sound",
+      "label": "pouring",
+      "object": "pretzels",
+      "direction": "front (12 deg off forward)"
+     },
+     {
+      "id": "snd23",
+      "type": "sound",
+      "label": "pouring",
+      "object": "pretzels",
+      "direction": "front (12 deg off forward)"
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 1
+ },
+ "plan": {
+  "task_id": "loc2_script1_seq6_rec1__s0",
+  "goal": "Portion pretzels into bowls",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The person grabs the bag of pretzels.",
+      "objects": [
+       "pretzel bag"
+      ],
+      "verbs": [
+       "grab"
+      ],
+      "skills": [
+       "action_recognition",
+       "object_recognition"
+      ],
+      "relevance": "the pretzels must be held in order to pour them",
+      "source_ids": [],
+      "enables": "s1e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The person pours pretzels into the first bowl, making a pouring sound.",
+      "objects": [
+       "pretzels",
+       "bowl"
+      ],
+      "verbs": [
+       "pour"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding",
+       "sound_movement_binding"
+      ],
+      "relevance": "portions the pretzels into the first container",
+      "source_ids": [
+       "snd22"
+      ]
+     },
+     {
+      "event_id": "s1e3",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The person pours pretzels into the second bowl, making a pouring sound.",
+      "objects": [
+       "pretzels",
+       "bowl"
+      ],
+      "verbs": [
+       "pour"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding",
+       "sound_movement_binding"
+      ],
+      "relevance": "portions the pretzels into the second container",
+      "source_ids": [
+       "snd23"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": false,
+    "why": "The task is complete once the pretzels have been portioned into the bowls."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2091,
+  "tok_out": 2142,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 2134,
+ "prompt_variant": "aea"
+}

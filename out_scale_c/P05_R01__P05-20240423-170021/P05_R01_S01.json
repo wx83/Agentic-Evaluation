@@ -1,0 +1,36 @@
+{
+ "overall_goal": "Prepare a pan with oil, heat it on the cooker, and stir in chillies and garlic",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve a pan, pour oil into it, and place it on the hot cooker",
+   "action_ids": [
+    "P05-20240423-170021-3",
+    "P05-20240423-170021-4",
+    "P05-20240423-170021-9",
+    "P05-20240423-170021-10",
+    "P05-20240423-170021-185",
+    "P05-20240423-170021-186"
+   ],
+   "rationale": "The person gets a pan, adds oil, and moves it to the heated cooker to start cooking."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Stir chillies and garlic into the pan",
+   "action_ids": [
+    "P05-20240423-170021-391",
+    "P05-20240423-170021-392"
+   ],
+   "rationale": "The person stirs the added chillies and garlic into the pan while shaking it to mix the ingredients."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P05-20240423-170021-1",
+  "P05-20240423-170021-2",
+  "P05-20240423-170021-393"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

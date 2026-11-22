@@ -1,0 +1,46 @@
+{
+ "overall_goal": "Add the dried and chopped mushrooms to the frying pan and stir them in",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Pour the mushrooms from the glass jug into the frying pan",
+   "action_ids": [
+    "P07-20240529-191007-546",
+    "P07-20240529-191007-547",
+    "P07-20240529-191007-548",
+    "P07-20240529-191007-549"
+   ],
+   "rationale": "The person picks up the glass jug and uses a spatula to pour its mushroom contents into the frying pan before setting the jug down."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Empty the trays of chopped mushrooms into the frying pan",
+   "action_ids": [
+    "P07-20240529-191007-550",
+    "P07-20240529-191007-551",
+    "P07-20240529-191007-552",
+    "P07-20240529-191007-553",
+    "P07-20240529-191007-554",
+    "P07-20240529-191007-555",
+    "P07-20240529-191007-556"
+   ],
+   "rationale": "The person picks up two successive cardboard trays of chopped mushrooms, tips them into the frying pan, and ensures they are completely emptied."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Stir the ingredients in the frying pan with a spatula",
+   "action_ids": [
+    "P07-20240529-191007-560",
+    "P07-20240529-191007-561",
+    "P07-20240529-191007-562",
+    "P07-20240529-191007-563"
+   ],
+   "rationale": "The person picks up the spatula, stirs the ingredients in the frying pan, and taps the spatula to remove any stuck pieces."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

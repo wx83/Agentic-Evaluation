@@ -1,0 +1,80 @@
+{
+ "task_id": "loc4_script1_seq1_rec1__s0",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "placement",
+   "description": "The push-up handles are placed down onto the floor.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd2"
+   ],
+   "matched": true,
+   "t0": 2.05,
+   "t1": 3.05,
+   "record": "caption:loc4_script1_seq1_rec1-n1",
+   "record_text": "placing push-up handles on floor",
+   "score": 9.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person grips the push-up handles on the floor.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": false,
+   "miss_kind": "inferred_no_annotation"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person lowers and raises their body to perform push-up repetitions.",
+   "skills": [
+    "action_recognition"
+   ],
+   "source_ids": [
+    "snd4",
+    "snd5",
+    "snd6"
+   ],
+   "matched": true,
+   "t0": 10.46,
+   "t1": 12.04,
+   "record": "sound:snd4",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s2e3",
+   "sub_goal": 2,
+   "type": "sound",
+   "description": "Heavy human respiration is heard from the front as the person exerts effort.",
+   "skills": [
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd7"
+   ],
+   "matched": true,
+   "t0": 18.64,
+   "t1": 20.06,
+   "record": "sound:snd7",
+   "via": "source_ids"
+  }
+ ],
+ "n_events": 4,
+ "n_matched": 3,
+ "n_sound_speech": 1,
+ "n_sound_speech_matched": 1,
+ "n_enabling": 1
+}

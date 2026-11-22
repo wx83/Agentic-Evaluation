@@ -1,0 +1,28 @@
+{
+ "overall_goal": "Pour the batter into the pan to form a thick pancake and lower the flame",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Pour the batter into the frying pan and lower the gas flame",
+   "action_ids": [
+    "P06-20240510-090328-392",
+    "P06-20240510-090328-393",
+    "P06-20240510-090328-394",
+    "P06-20240510-090328-407"
+   ],
+   "rationale": "The person places the batter into the pan, sets the bowl aside, and adjusts the flame to properly cook the thick pancake."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P06-20240510-090328-404",
+  "P06-20240510-090328-405",
+  "P06-20240510-090328-406",
+  "P06-20240510-090328-408",
+  "P06-20240510-090328-409",
+  "P06-20240510-090328-410"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

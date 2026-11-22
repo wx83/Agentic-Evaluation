@@ -1,0 +1,104 @@
+{
+ "task_id": "loc3_script5_seq1_rec1__s0",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The wearer unzips or opens the backpack.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": false,
+   "miss_kind": "inferred_no_annotation"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The wearer pulls clothes out of the backpack.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd7"
+   ],
+   "matched": true,
+   "t0": 64.05,
+   "t1": 65.05,
+   "record": "caption:loc3_script5_seq1_rec1-n17",
+   "record_text": "Grabbing items from backpack",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e3",
+   "sub_goal": 1,
+   "type": "placement",
+   "description": "The wearer places the clothes onto the bed.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "spatial_near",
+    "spatial_side"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 69.05,
+   "t1": 70.05,
+   "record": "caption:loc3_script5_seq1_rec1-n21",
+   "record_text": "Placing clothes on bed",
+   "score": 6.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The wearer pulls a case out of the backpack.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 74.05,
+   "t1": 75.05,
+   "record": "caption:loc3_script5_seq1_rec1-n23",
+   "record_text": "Retrieving a case from the backpack",
+   "score": 6.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "placement",
+   "description": "The wearer places the case onto the bed.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "spatial_near",
+    "spatial_side"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 76.05,
+   "t1": 77.05,
+   "record": "caption:loc3_script5_seq1_rec1-n24",
+   "record_text": "Placing the case on the bed",
+   "score": 6.5,
+   "via": "caption"
+  }
+ ],
+ "n_events": 5,
+ "n_matched": 4,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 1
+}

@@ -1,0 +1,53 @@
+{
+ "task_id": "loc2_script1_seq6_rec1__s0",
+ "goal": "Portion pretzels into bowls",
+ "clip_goal": "Portion pretzels into bowls",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "loc2_script1_seq6_rec1",
+ "draft_steps": [
+  "Grab the bag of pretzels",
+  "Pour pretzels into the first bowl",
+  "Pour pretzels into the second bowl",
+  "Put the bag of pretzels down on the counter"
+ ],
+ "clip_start_sec": 61.0,
+ "clip_end_sec": 77.0,
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Pour pretzels into the bowls",
+   "t0": 62.05,
+   "t1": 66.05,
+   "action_ids": [
+    "loc2_script1_seq6_rec1-n24",
+    "loc2_script1_seq6_rec1-n25"
+   ],
+   "method_e_goal_id": "E_g1",
+   "annotated_events": [
+    {
+     "id": "snd22",
+     "type": "sound",
+     "label": "pouring",
+     "object": "pretzels",
+     "direction": "front (12 deg off forward)"
+    }
+   ]
+  },
+  {
+   "idx": 2,
+   "text": "Pick up the filled bowls",
+   "t0": 75.05,
+   "t1": 76.05,
+   "action_ids": [
+    "loc2_script1_seq6_rec1-n26"
+   ],
+   "method_e_goal_id": "E_g2"
+  }
+ ],
+ "sound_cues": [],
+ "source": {
+  "method": "E_aea+audio_gap+enabling+video",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out_aea_video/loc2_script1_seq6_rec1__s0/merged.json"
+ }
+}

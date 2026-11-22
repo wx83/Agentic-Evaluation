@@ -1,0 +1,101 @@
+{
+ "seg_id": "loc1_script5_seq2_rec1__s1",
+ "clip_goal": "prepare and start the washing machine",
+ "method": "E_aea+audio_gap+enabling",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "gemini_input": {
+  "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+  "user": "Recording: loc1_script5_seq2_rec1\nClip loc1_script5_seq2_rec1__s1\nSummary: Task clip: prepare and start the washing machine\n\nNarrations in this clip (16):\nloc1_script5_seq2_rec1-n9 [24.05-29.05s] opening washing machine\nloc1_script5_seq2_rec1-n10 [31.05-32.05s] Opens dryer door\nloc1_script5_seq2_rec1-n11 [32.05-33.05s] Removes clothes from dryer\nloc1_script5_seq2_rec1-n12 [33.05-34.05s] Places clothes in laundry basket\nloc1_script5_seq2_rec1-n13 [35.05-36.05s] Closes dryer door\nloc1_script5_seq2_rec1-n14 [46.05-47.05s] Grabs laundry detergent\nloc1_script5_seq2_rec1-n15 [50.05-51.05s] Removes detergent cap\nloc1_script5_seq2_rec1-n16 [51.05-52.05s] Pours detergent\nloc1_script5_seq2_rec1-n17 [55.05-56.05s] Places detergent and cap on dryer\nloc1_script5_seq2_rec1-n18 [56.05-57.05s] Opens dryer\nloc1_script5_seq2_rec1-n19 [59.05-60.05s] Closes dryer\nloc1_script5_seq2_rec1-n20 [60.05-62.05s] Holding detergent\nloc1_script5_seq2_rec1-n21 [62.05-63.05s] Moving detergent\nloc1_script5_seq2_rec1-n22 [63.05-66.05s] Pressing button on washing machine\nloc1_script5_seq2_rec1-n23 [66.05-67.05s] Moving detergent\nloc1_script5_seq2_rec1-n24 [67.05-68.05s] Holding detergent\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\"."
+ },
+ "gemini_raw_response": {
+  "overall_goal": "Prepare and start the washing machine",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Open the washing machine and add laundry detergent",
+    "action_ids": [
+     "loc1_script5_seq2_rec1-n9",
+     "loc1_script5_seq2_rec1-n14",
+     "loc1_script5_seq2_rec1-n15",
+     "loc1_script5_seq2_rec1-n16",
+     "loc1_script5_seq2_rec1-n17"
+    ],
+    "rationale": "The user opens the washing machine to prepare it, then grabs the detergent, removes the cap, pours it in, and sets the bottle down."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Start the washing machine",
+    "action_ids": [
+     "loc1_script5_seq2_rec1-n22"
+    ],
+    "rationale": "The user presses the button on the washing machine to begin the wash cycle."
+   }
+  ],
+  "unassigned_action_ids": [
+   "loc1_script5_seq2_rec1-n10",
+   "loc1_script5_seq2_rec1-n11",
+   "loc1_script5_seq2_rec1-n12",
+   "loc1_script5_seq2_rec1-n13",
+   "loc1_script5_seq2_rec1-n18",
+   "loc1_script5_seq2_rec1-n19",
+   "loc1_script5_seq2_rec1-n20",
+   "loc1_script5_seq2_rec1-n21",
+   "loc1_script5_seq2_rec1-n23",
+   "loc1_script5_seq2_rec1-n24"
+  ],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ },
+ "sub_goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Open the washing machine and add laundry detergent",
+   "action_ids": [
+    "loc1_script5_seq2_rec1-n9",
+    "loc1_script5_seq2_rec1-n14",
+    "loc1_script5_seq2_rec1-n15",
+    "loc1_script5_seq2_rec1-n16",
+    "loc1_script5_seq2_rec1-n17"
+   ],
+   "segment": "loc1_script5_seq2_rec1__s1",
+   "segment_summary": "prepare and start the washing machine",
+   "segment_overall_goal": "Prepare and start the washing machine",
+   "model_goal_id": "e1",
+   "start_s": 24.05,
+   "end_s": 56.05,
+   "n_actions": 5,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Start the washing machine",
+   "action_ids": [
+    "loc1_script5_seq2_rec1-n22"
+   ],
+   "segment": "loc1_script5_seq2_rec1__s1",
+   "segment_summary": "prepare and start the washing machine",
+   "segment_overall_goal": "Prepare and start the washing machine",
+   "model_goal_id": "e2",
+   "start_s": 63.05,
+   "end_s": 66.05,
+   "n_actions": 1,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [
+  "loc1_script5_seq2_rec1-n10",
+  "loc1_script5_seq2_rec1-n11",
+  "loc1_script5_seq2_rec1-n12",
+  "loc1_script5_seq2_rec1-n13",
+  "loc1_script5_seq2_rec1-n18",
+  "loc1_script5_seq2_rec1-n19",
+  "loc1_script5_seq2_rec1-n20",
+  "loc1_script5_seq2_rec1-n21",
+  "loc1_script5_seq2_rec1-n23",
+  "loc1_script5_seq2_rec1-n24"
+ ]
+}

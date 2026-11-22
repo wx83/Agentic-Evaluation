@@ -1,0 +1,53 @@
+{
+ "overall_goal": "Pour mushroom stock into the pan and simmer the rice while stirring",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Adjust the hob heat, stir the stock, and pour it into the frying pan",
+   "action_ids": [
+    "P07-20240529-194518-135",
+    "P07-20240529-194518-136",
+    "P07-20240529-194518-137",
+    "P07-20240529-194518-138",
+    "P07-20240529-194518-139",
+    "P07-20240529-194518-140",
+    "P07-20240529-194518-141",
+    "P07-20240529-194518-142",
+    "P07-20240529-194518-143",
+    "P07-20240529-194518-144"
+   ],
+   "rationale": "The person lowers the heat, stirs the stock in its saucepan, and pours a portion of it into the frying pan."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Stir the contents of the pan to prevent burning",
+   "action_ids": [
+    "P07-20240529-194518-147",
+    "P07-20240529-194518-148",
+    "P07-20240529-194518-149",
+    "P07-20240529-194518-150"
+   ],
+   "rationale": "The person uses a wooden spatula to stir the rice and mushrooms in the pan, then taps the spatula to clean it."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Stir and shake the frying pan to simmer the rice",
+   "action_ids": [
+    "P07-20240529-194518-190",
+    "P07-20240529-194518-191",
+    "P07-20240529-194518-192",
+    "P07-20240529-194518-193"
+   ],
+   "rationale": "The person stirs the pan again with the spatula and shakes it to ensure the rice absorbs the liquid evenly."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P07-20240529-194518-145",
+  "P07-20240529-194518-146",
+  "P07-20240529-194518-189"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

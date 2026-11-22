@@ -1,0 +1,47 @@
+{
+ "overall_goal": "Add and mix tomato puree into the frying pan",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve and open the tomato puree tube",
+   "action_ids": [
+    "P03-20240218-190556-469",
+    "P03-20240218-190556-470",
+    "P03-20240218-190556-810",
+    "P03-20240218-190556-812",
+    "P03-20240218-190556-813",
+    "P03-20240218-190556-814",
+    "P03-20240218-190556-815",
+    "P03-20240218-190556-816"
+   ],
+   "rationale": "The person retrieves the tomato puree tube, places it on the counter, picks it up again, and uses the cap to break the foil seal."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Retrieve a spoon from the cupboard",
+   "action_ids": [
+    "P03-20240218-190556-817",
+    "P03-20240218-190556-818",
+    "P03-20240218-190556-819"
+   ],
+   "rationale": "The person opens the top cupboard, takes out a spoon from the cutlery tray, and closes the cupboard."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Add tomato puree to the pan and stir",
+   "action_ids": [
+    "P03-20240218-190556-820",
+    "P03-20240218-190556-821",
+    "P03-20240218-190556-829"
+   ],
+   "rationale": "The person squeezes tomato puree onto the spoon, transfers it into the frying pan, and stirs the ingredients together."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P03-20240218-190556-830"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

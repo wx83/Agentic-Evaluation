@@ -1,0 +1,185 @@
+{
+ "seg_id": "loc1_script5_seq3_rec1__s0",
+ "clip_goal": "Unpack a suitcase",
+ "method": "E_aea+audio_gap+enabling",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "gemini_input": {
+  "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+  "user": "Recording: loc1_script5_seq3_rec1\nClip loc1_script5_seq3_rec1__s0\nSummary: Task clip: Unpack a suitcase\n\nNarrations in this clip (26):\nloc1_script5_seq3_rec1-n2 [6.05-7.05s] opening suitcase\nloc1_script5_seq3_rec1-n3 [17.05-18.05s] taking clothes out of suitcase\nloc1_script5_seq3_rec1-n4 [27.05-28.05s] taking clothes out of suitcase\nloc1_script5_seq3_rec1-n5 [30.05-31.05s] opens drawer\nloc1_script5_seq3_rec1-n6 [32.05-33.05s] looks in drawer\nloc1_script5_seq3_rec1-n7 [33.05-34.05s] takes out clothes\nloc1_script5_seq3_rec1-n8 [36.05-37.05s] walks to bed\nloc1_script5_seq3_rec1-n9 [40.05-41.05s] picks up clothes\nloc1_script5_seq3_rec1-n10 [43.05-44.05s] walks to dresser\nloc1_script5_seq3_rec1-n11 [44.05-45.05s] puts clothes on bed\nloc1_script5_seq3_rec1-n12 [45.05-46.05s] puts clothes back\nloc1_script5_seq3_rec1-n13 [47.05-48.05s] grabs card\nloc1_script5_seq3_rec1-n14 [48.05-49.05s] grabs clothes\nloc1_script5_seq3_rec1-n15 [50.05-51.05s] grabs clothes\nloc1_script5_seq3_rec1-n16 [53.05-54.05s] puts clothes on bed\nloc1_script5_seq3_rec1-n17 [57.05-58.05s] grabs clothes\nloc1_script5_seq3_rec1-n18 [58.05-59.05s] puts clothes in drawer\nloc1_script5_seq3_rec1-n19 [60.05-61.05s] opens suitcase\nloc1_script5_seq3_rec1-n20 [63.05-64.05s] puts clothes in drawer\nloc1_script5_seq3_rec1-n21 [69.05-70.05s] closes drawer\nloc1_script5_seq3_rec1-n22 [71.05-72.05s] moves to bed\nloc1_script5_seq3_rec1-n23 [74.05-75.05s] closes suitcase\nloc1_script5_seq3_rec1-n24 [77.05-78.05s] moves suitcase\nloc1_script5_seq3_rec1-n25 [78.05-79.05s] opens closet\nloc1_script5_seq3_rec1-n26 [80.05-81.05s] places suitcase in closet\nloc1_script5_seq3_rec1-n27 [86.05-87.05s] closes closet\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\"."
+ },
+ "gemini_raw_response": {
+  "overall_goal": "Unpack clothes from a suitcase into a drawer and store the empty suitcase",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Open the suitcase and take out clothes",
+    "action_ids": [
+     "loc1_script5_seq3_rec1-n2",
+     "loc1_script5_seq3_rec1-n3",
+     "loc1_script5_seq3_rec1-n4"
+    ],
+    "rationale": "The person opens the suitcase and begins removing clothes from it."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Open the drawer and remove existing clothes",
+    "action_ids": [
+     "loc1_script5_seq3_rec1-n5",
+     "loc1_script5_seq3_rec1-n6",
+     "loc1_script5_seq3_rec1-n7"
+    ],
+    "rationale": "The person opens a drawer, looks inside, and takes out some clothes to make room."
+   },
+   {
+    "goal_id": "e3",
+    "description": "Sort and move clothes between the bed and dresser",
+    "action_ids": [
+     "loc1_script5_seq3_rec1-n8",
+     "loc1_script5_seq3_rec1-n9",
+     "loc1_script5_seq3_rec1-n10",
+     "loc1_script5_seq3_rec1-n11",
+     "loc1_script5_seq3_rec1-n12",
+     "loc1_script5_seq3_rec1-n13",
+     "loc1_script5_seq3_rec1-n14",
+     "loc1_script5_seq3_rec1-n15",
+     "loc1_script5_seq3_rec1-n16"
+    ],
+    "rationale": "The person walks between the bed and dresser, picking up, moving, and placing clothes on the bed."
+   },
+   {
+    "goal_id": "e4",
+    "description": "Put clothes into the drawer and close it",
+    "action_ids": [
+     "loc1_script5_seq3_rec1-n17",
+     "loc1_script5_seq3_rec1-n18",
+     "loc1_script5_seq3_rec1-n19",
+     "loc1_script5_seq3_rec1-n20",
+     "loc1_script5_seq3_rec1-n21"
+    ],
+    "rationale": "The person grabs clothes, places them into the drawer, interacts with the suitcase again, and finally closes the drawer."
+   },
+   {
+    "goal_id": "e5",
+    "description": "Close the suitcase and store it in the closet",
+    "action_ids": [
+     "loc1_script5_seq3_rec1-n22",
+     "loc1_script5_seq3_rec1-n23",
+     "loc1_script5_seq3_rec1-n24",
+     "loc1_script5_seq3_rec1-n25",
+     "loc1_script5_seq3_rec1-n26",
+     "loc1_script5_seq3_rec1-n27"
+    ],
+    "rationale": "The person moves to the bed to close the suitcase, then carries it to the closet, places it inside, and closes the closet door."
+   }
+  ],
+  "unassigned_action_ids": [],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ },
+ "sub_goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Open the suitcase and take out clothes",
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n2",
+    "loc1_script5_seq3_rec1-n3",
+    "loc1_script5_seq3_rec1-n4"
+   ],
+   "segment": "loc1_script5_seq3_rec1__s0",
+   "segment_summary": "Unpack a suitcase",
+   "segment_overall_goal": "Unpack clothes from a suitcase into a drawer and store the empty suitcase",
+   "model_goal_id": "e1",
+   "start_s": 6.05,
+   "end_s": 28.05,
+   "n_actions": 3,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Open the drawer and remove existing clothes",
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n5",
+    "loc1_script5_seq3_rec1-n6",
+    "loc1_script5_seq3_rec1-n7"
+   ],
+   "segment": "loc1_script5_seq3_rec1__s0",
+   "segment_summary": "Unpack a suitcase",
+   "segment_overall_goal": "Unpack clothes from a suitcase into a drawer and store the empty suitcase",
+   "model_goal_id": "e2",
+   "start_s": 30.05,
+   "end_s": 34.05,
+   "n_actions": 3,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g3",
+   "description": "Sort and move clothes between the bed and dresser",
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n8",
+    "loc1_script5_seq3_rec1-n9",
+    "loc1_script5_seq3_rec1-n10",
+    "loc1_script5_seq3_rec1-n11",
+    "loc1_script5_seq3_rec1-n12",
+    "loc1_script5_seq3_rec1-n13",
+    "loc1_script5_seq3_rec1-n14",
+    "loc1_script5_seq3_rec1-n15",
+    "loc1_script5_seq3_rec1-n16"
+   ],
+   "segment": "loc1_script5_seq3_rec1__s0",
+   "segment_summary": "Unpack a suitcase",
+   "segment_overall_goal": "Unpack clothes from a suitcase into a drawer and store the empty suitcase",
+   "model_goal_id": "e3",
+   "start_s": 36.05,
+   "end_s": 54.05,
+   "n_actions": 9,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g4",
+   "description": "Put clothes into the drawer and close it",
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n17",
+    "loc1_script5_seq3_rec1-n18",
+    "loc1_script5_seq3_rec1-n19",
+    "loc1_script5_seq3_rec1-n20",
+    "loc1_script5_seq3_rec1-n21"
+   ],
+   "segment": "loc1_script5_seq3_rec1__s0",
+   "segment_summary": "Unpack a suitcase",
+   "segment_overall_goal": "Unpack clothes from a suitcase into a drawer and store the empty suitcase",
+   "model_goal_id": "e4",
+   "start_s": 57.05,
+   "end_s": 70.05,
+   "n_actions": 5,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g5",
+   "description": "Close the suitcase and store it in the closet",
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n22",
+    "loc1_script5_seq3_rec1-n23",
+    "loc1_script5_seq3_rec1-n24",
+    "loc1_script5_seq3_rec1-n25",
+    "loc1_script5_seq3_rec1-n26",
+    "loc1_script5_seq3_rec1-n27"
+   ],
+   "segment": "loc1_script5_seq3_rec1__s0",
+   "segment_summary": "Unpack a suitcase",
+   "segment_overall_goal": "Unpack clothes from a suitcase into a drawer and store the empty suitcase",
+   "model_goal_id": "e5",
+   "start_s": 71.05,
+   "end_s": 87.05,
+   "n_actions": 6,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": []
+}

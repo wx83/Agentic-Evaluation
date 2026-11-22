@@ -1,0 +1,88 @@
+{
+ "video_id": "loc1_script5_seq2_rec1",
+ "seg_id": "loc1_script5_seq2_rec1__s1",
+ "method": "E_aea+audio_gap+enabling",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "clip": {
+  "goal": "prepare and start the washing machine",
+  "steps": [
+   "Open the washing machine",
+   "Remove clothes from the washing machine",
+   "Place the removed clothes into the laundry basket",
+   "Close the washing machine",
+   "Turn on the washing machine",
+   "Grab the laundry detergent",
+   "Remove the detergent cap",
+   "Pour detergent into the cap",
+   "Open the washing machine",
+   "Pour the detergent into the washing machine",
+   "Close the washing machine",
+   "Replace the cap on the detergent bottle",
+   "Press the start button on the washing machine",
+   "Return the detergent to the shelf"
+  ],
+  "clip_start_sec": 23.0,
+  "clip_end_sec": 68.0,
+  "clip_start_device_sec": 3499.365,
+  "clip_end_device_sec": 3544.365,
+  "spatial_audio_score": 0.127
+ },
+ "device_offset_s": 3476.365,
+ "audio_gaps": [],
+ "cues_shown": [],
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Open the washing machine and add laundry detergent",
+   "action_ids": [
+    "loc1_script5_seq2_rec1-n9",
+    "loc1_script5_seq2_rec1-n14",
+    "loc1_script5_seq2_rec1-n15",
+    "loc1_script5_seq2_rec1-n16",
+    "loc1_script5_seq2_rec1-n17"
+   ],
+   "segment": "loc1_script5_seq2_rec1__s1",
+   "segment_summary": "prepare and start the washing machine",
+   "segment_overall_goal": "Prepare and start the washing machine",
+   "model_goal_id": "e1",
+   "start_s": 24.05,
+   "end_s": 56.05,
+   "n_actions": 5,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Start the washing machine",
+   "action_ids": [
+    "loc1_script5_seq2_rec1-n22"
+   ],
+   "segment": "loc1_script5_seq2_rec1__s1",
+   "segment_summary": "prepare and start the washing machine",
+   "segment_overall_goal": "Prepare and start the washing machine",
+   "model_goal_id": "e2",
+   "start_s": 63.05,
+   "end_s": 66.05,
+   "n_actions": 1,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [
+  "loc1_script5_seq2_rec1-n10",
+  "loc1_script5_seq2_rec1-n11",
+  "loc1_script5_seq2_rec1-n12",
+  "loc1_script5_seq2_rec1-n13",
+  "loc1_script5_seq2_rec1-n18",
+  "loc1_script5_seq2_rec1-n19",
+  "loc1_script5_seq2_rec1-n20",
+  "loc1_script5_seq2_rec1-n21",
+  "loc1_script5_seq2_rec1-n23",
+  "loc1_script5_seq2_rec1-n24"
+ ],
+ "window_validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "verification_status": "candidate (provisional, not verified)"
+}

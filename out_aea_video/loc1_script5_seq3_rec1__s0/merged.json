@@ -1,0 +1,169 @@
+{
+ "video_id": "loc1_script5_seq3_rec1",
+ "seg_id": "loc1_script5_seq3_rec1__s0",
+ "method": "E_aea+audio_gap+enabling+video",
+ "model": "google/gemini-3.1-pro-preview",
+ "caption_corrections": [
+  {
+   "action_id": "loc1_script5_seq3_rec1-n6",
+   "original": "looks in drawer",
+   "corrected": "puts clothes in drawer"
+  },
+  {
+   "action_id": "loc1_script5_seq3_rec1-n7",
+   "original": "takes out clothes",
+   "corrected": "puts clothes in drawer"
+  },
+  {
+   "action_id": "loc1_script5_seq3_rec1-n11",
+   "original": "puts clothes on bed",
+   "corrected": "puts clothes in drawer"
+  },
+  {
+   "action_id": "loc1_script5_seq3_rec1-n12",
+   "original": "puts clothes back",
+   "corrected": "puts clothes in drawer"
+  },
+  {
+   "action_id": "loc1_script5_seq3_rec1-n14",
+   "original": "grabs clothes",
+   "corrected": "puts card in drawer"
+  },
+  {
+   "action_id": "loc1_script5_seq3_rec1-n16",
+   "original": "puts clothes on bed",
+   "corrected": "grabs clothes from bed"
+  },
+  {
+   "action_id": "loc1_script5_seq3_rec1-n17",
+   "original": "grabs clothes",
+   "corrected": "puts clothes in drawer"
+  },
+  {
+   "action_id": "loc1_script5_seq3_rec1-n19",
+   "original": "opens suitcase",
+   "corrected": "grabs clothes from bed"
+  }
+ ],
+ "merged_duplicates": [
+  {
+   "kept": "loc1_script5_seq3_rec1-n6",
+   "merged": [
+    "loc1_script5_seq3_rec1-n7"
+   ],
+   "narration": "puts clothes in drawer"
+  },
+  {
+   "kept": "loc1_script5_seq3_rec1-n11",
+   "merged": [
+    "loc1_script5_seq3_rec1-n12"
+   ],
+   "narration": "puts clothes in drawer"
+  },
+  {
+   "kept": "loc1_script5_seq3_rec1-n17",
+   "merged": [
+    "loc1_script5_seq3_rec1-n18"
+   ],
+   "narration": "puts clothes in drawer"
+  }
+ ],
+ "clip": {
+  "goal": "Unpack a suitcase",
+  "steps": [
+   "Open the suitcase.",
+   "Take clothes out of the suitcase.",
+   "Open the dresser drawer.",
+   "Transfer the clothes into the dresser drawer.",
+   "Close the dresser drawer.",
+   "Zip the empty suitcase closed.",
+   "Open the closet door.",
+   "Place the suitcase in the closet.",
+   "Close the closet door."
+  ],
+  "clip_start_sec": 5.0,
+  "clip_end_sec": 88.0,
+  "clip_start_device_sec": 4395.327,
+  "clip_end_device_sec": 4478.327,
+  "spatial_audio_score": 0.288
+ },
+ "device_offset_s": 4390.327,
+ "audio_gaps": [],
+ "cues_shown": [],
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Open the suitcase and take out the clothes",
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n2",
+    "loc1_script5_seq3_rec1-n3",
+    "loc1_script5_seq3_rec1-n4"
+   ],
+   "segment": "loc1_script5_seq3_rec1__s0",
+   "segment_summary": "Unpack a suitcase",
+   "segment_overall_goal": "Unpack clothes from a suitcase and store the empty suitcase",
+   "model_goal_id": "e1",
+   "start_s": 6.05,
+   "end_s": 28.05,
+   "n_actions": 3,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Transfer the clothes from the bed to the dresser drawer",
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n5",
+    "loc1_script5_seq3_rec1-n6",
+    "loc1_script5_seq3_rec1-n8",
+    "loc1_script5_seq3_rec1-n9",
+    "loc1_script5_seq3_rec1-n10",
+    "loc1_script5_seq3_rec1-n11",
+    "loc1_script5_seq3_rec1-n13",
+    "loc1_script5_seq3_rec1-n14",
+    "loc1_script5_seq3_rec1-n15",
+    "loc1_script5_seq3_rec1-n16",
+    "loc1_script5_seq3_rec1-n17",
+    "loc1_script5_seq3_rec1-n19",
+    "loc1_script5_seq3_rec1-n20",
+    "loc1_script5_seq3_rec1-n21"
+   ],
+   "segment": "loc1_script5_seq3_rec1__s0",
+   "segment_summary": "Unpack a suitcase",
+   "segment_overall_goal": "Unpack clothes from a suitcase and store the empty suitcase",
+   "model_goal_id": "e2",
+   "start_s": 30.05,
+   "end_s": 70.05,
+   "n_actions": 14,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g3",
+   "description": "Close the empty suitcase and store it in the closet",
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n22",
+    "loc1_script5_seq3_rec1-n23",
+    "loc1_script5_seq3_rec1-n24",
+    "loc1_script5_seq3_rec1-n25",
+    "loc1_script5_seq3_rec1-n26",
+    "loc1_script5_seq3_rec1-n27"
+   ],
+   "segment": "loc1_script5_seq3_rec1__s0",
+   "segment_summary": "Unpack a suitcase",
+   "segment_overall_goal": "Unpack clothes from a suitcase and store the empty suitcase",
+   "model_goal_id": "e3",
+   "start_s": 71.05,
+   "end_s": 87.05,
+   "n_actions": 6,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [],
+ "window_validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "verification_status": "candidate (provisional, not verified)"
+}

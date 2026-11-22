@@ -1,0 +1,37 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc2_script1_seq6_rec1\nClip loc2_script1_seq6_rec1__s1\nSummary: Task clip: Fetch drinks from the fridge and place them on the table\n\nNarrations in this clip (9):\nloc2_script1_seq6_rec1-n33 [116.05-117.05s] walks to the refrigerator\nloc2_script1_seq6_rec1-n34 [116.05-117.05s] opens refrigerator\nloc2_script1_seq6_rec1-n35 [120.05-121.05s] opening fridge\nloc2_script1_seq6_rec1-n36 [122.05-123.05s] opening fridge\nloc2_script1_seq6_rec1-n37 [126.05-128.05s] taking drinks\nloc2_script1_seq6_rec1-n38 [135.05-136.05s] walking\nloc2_script1_seq6_rec1-n39 [137.05-138.05s] walking\nloc2_script1_seq6_rec1-n40 [139.05-140.05s] walking\nloc2_script1_seq6_rec1-n41 [143.05-144.05s] placing drinks\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".",
+ "response": {
+  "overall_goal": "Retrieve drinks from the refrigerator and put them on the table",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Walk to the refrigerator, open it, and take out the drinks",
+    "action_ids": [
+     "loc2_script1_seq6_rec1-n33",
+     "loc2_script1_seq6_rec1-n34",
+     "loc2_script1_seq6_rec1-n35",
+     "loc2_script1_seq6_rec1-n36",
+     "loc2_script1_seq6_rec1-n37"
+    ],
+    "rationale": "The person approaches the fridge, opens the door, and retrieves the drinks."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Walk to the table and place the drinks down",
+    "action_ids": [
+     "loc2_script1_seq6_rec1-n38",
+     "loc2_script1_seq6_rec1-n39",
+     "loc2_script1_seq6_rec1-n40",
+     "loc2_script1_seq6_rec1-n41"
+    ],
+    "rationale": "The person walks to the destination and places the drinks on the table."
+   }
+  ],
+  "unassigned_action_ids": [],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ }
+}

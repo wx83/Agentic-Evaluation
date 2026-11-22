@@ -1,0 +1,352 @@
+{
+ "task_id": "loc1_script5_seq2_rec1__s1",
+ "prompt_hash": "3449d9c30b",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-11T02:47:55",
+ "input": {
+  "task_id": "loc1_script5_seq2_rec1__s1",
+  "goal": "Prepare and start the washing machine",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Open the washing machine, remove the clothes, and place them in a laundry basket.",
+    "annotated_events": [
+     {
+      "id": "snd0",
+      "type": "sound",
+      "label": "Door open or close",
+      "object": "laundry dryer",
+      "direction": "front (12 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Measure laundry detergent and pour it into the washing machine dispenser.",
+    "annotated_events": [
+     {
+      "id": "snd1",
+      "type": "sound",
+      "label": "Bottle cap popping sound",
+      "object": "bottle cap",
+      "direction": "front (12 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 3,
+    "text": "Start the washing machine and return the detergent bottle to the shelf.",
+    "annotated_events": [
+     {
+      "id": "snd1",
+      "type": "sound",
+      "label": "Bottle cap popping sound",
+      "object": "bottle cap",
+      "direction": "front (12 deg off forward)"
+     },
+     {
+      "id": "snd2",
+      "type": "sound",
+      "label": "Switch clicked",
+      "object": "appliance",
+      "direction": "side (57 deg off forward)"
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 3
+ },
+ "plan": {
+  "task_id": "loc1_script5_seq2_rec1__s1",
+  "goal": "Prepare and start the washing machine",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The washing machine door is opened.",
+      "objects": [
+       "washing machine door",
+       "washing machine"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the washing machine must be open to access the clothes inside",
+      "source_ids": [
+       "snd0"
+      ],
+      "enables": "s1e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The clothes are removed from the washing machine.",
+      "objects": [
+       "clothes",
+       "washing machine"
+      ],
+      "verbs": [
+       "remove"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the machine must be emptied of the previous load",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e3",
+      "sub_goal": 1,
+      "type": "placement",
+      "description": "The clothes are placed into the laundry basket.",
+      "objects": [
+       "clothes",
+       "laundry basket"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the removed clothes must be stored in a basket",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The laundry detergent bottle cap is opened.",
+      "objects": [
+       "detergent bottle",
+       "bottle cap"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the bottle must be opened to pour the detergent",
+      "source_ids": [
+       "snd1"
+      ],
+      "enables": "s2e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The laundry detergent is poured into a measuring cap.",
+      "objects": [
+       "laundry detergent",
+       "measuring cap"
+      ],
+      "verbs": [
+       "pour",
+       "measure"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the correct amount of detergent must be measured for the wash",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e3",
+      "sub_goal": 2,
+      "type": "placement",
+      "description": "The measured detergent is poured into the washing machine dispenser.",
+      "objects": [
+       "laundry detergent",
+       "washing machine dispenser"
+      ],
+      "verbs": [
+       "pour"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the detergent must be added to the machine to clean the next load",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The detergent bottle cap is closed.",
+      "objects": [
+       "detergent bottle",
+       "bottle cap"
+      ],
+      "verbs": [
+       "close"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the bottle must be sealed before being put away",
+      "source_ids": [
+       "snd1"
+      ],
+      "enables": "s3e3",
+      "enabling_kind": "safety"
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The washing machine is started by clicking a switch.",
+      "objects": [
+       "washing machine",
+       "switch"
+      ],
+      "verbs": [
+       "start",
+       "click"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the machine must be turned on to begin the wash cycle",
+      "source_ids": [
+       "snd2"
+      ]
+     },
+     {
+      "event_id": "s3e3",
+      "sub_goal": 3,
+      "type": "placement",
+      "description": "The detergent bottle is returned to the shelf.",
+      "objects": [
+       "detergent bottle",
+       "shelf"
+      ],
+      "verbs": [
+       "return",
+       "place"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the detergent must be stored away after use",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e3"
+    ],
+    "ask": "Why is detergent being poured into the washing machine dispenser?",
+    "answer_hint": "The washing machine was emptied of its previous load in the earlier segment, preparing it for a new cycle."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e1",
+     "s3e1"
+    ],
+    "ask": "Why is the bottle cap being closed?",
+    "answer_hint": "The detergent bottle was opened in the previous segment to measure out soap."
+   },
+   {
+    "rel_id": "r3",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e3",
+     "s3e2"
+    ],
+    "ask": "What necessary step was completed before the washing machine was started?",
+    "answer_hint": "Detergent was poured into the dispenser in the previous segment."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "After emptying the washing machine, the person must decide to move on to the next phase of preparation, which is measuring the detergent."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "Once the detergent is added, the person decides to finalize the setup by starting the machine and cleaning up the supplies."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "The task is complete once the machine is running and the detergent is put away, requiring a decision to end the activity."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2242,
+  "tok_out": 4117,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 7010,
+ "prompt_variant": "aea"
+}

@@ -1,0 +1,93 @@
+{
+ "overall_goal": "Cook the meat by occasionally adding water and stirring to prevent burning",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Stir the meat and add water to the saucepan",
+   "action_ids": [
+    "P09-20240623-120359-610",
+    "P09-20240623-120359-612",
+    "P09-20240623-120359-613",
+    "P09-20240623-120359-614",
+    "P09-20240623-120359-615"
+   ],
+   "rationale": "The person stirs the saucepan and pours water from the kettle into it to prevent burning."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Add water to the saucepan and stir the meat",
+   "action_ids": [
+    "P09-20240623-120359-800",
+    "P09-20240623-120359-801",
+    "P09-20240623-120359-802",
+    "P09-20240623-120359-805",
+    "P09-20240623-120359-806",
+    "P09-20240623-120359-807"
+   ],
+   "rationale": "The person pours more water from the kettle into the saucepan and stirs the contents."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Stir the meat and place the saucepan on the hob",
+   "action_ids": [
+    "P09-20240623-120359-875",
+    "P09-20240623-120359-876",
+    "P09-20240623-120359-878",
+    "P09-20240623-120359-881"
+   ],
+   "rationale": "The person stirs the saucepan, moves the kettle, and places the saucepan on the hob."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Hear sizzling, add water to the saucepan, adjust the hob heating level, and stir the meat",
+   "action_ids": [
+    "P09-20240623-120359-914",
+    "P09-20240623-120359-915",
+    "P09-20240623-120359-916",
+    "P09-20240623-120359-918",
+    "P09-20240623-120359-926",
+    "P09-20240623-120359-927",
+    "P09-20240623-120359-929",
+    "P09-20240623-120359-930",
+    "P09-20240623-120359-931",
+    "P09-20240623-120359-932",
+    "P09-20240623-120359-933",
+    "P09-20240623-120359-934",
+    "P09-20240623-120359-935"
+   ],
+   "rationale": "Prompted by a sizzling sound, the person adds water to the saucepan, checks and adjusts the hob's heat, and stirs the meat."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Hear sizzling, add water to the saucepan and stir the meat",
+   "action_ids": [
+    "P09-20240623-120359-1144",
+    "P09-20240623-120359-1150",
+    "P09-20240623-120359-1151",
+    "P09-20240623-120359-1153"
+   ],
+   "rationale": "Prompted by a sizzling sound, the person pours water from the kettle into the saucepan and stirs it."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Hear sizzling, add water to the saucepan and stir the meat",
+   "action_ids": [
+    "P09-20240623-120359-1331",
+    "P09-20240623-120359-1332",
+    "P09-20240623-120359-1333",
+    "P09-20240623-120359-1335",
+    "P09-20240623-120359-1336",
+    "P09-20240623-120359-1337"
+   ],
+   "rationale": "Prompted by a sizzling sound, the person adds water to the saucepan and stirs the contents."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P09-20240623-120359-919",
+  "P09-20240623-120359-1143"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

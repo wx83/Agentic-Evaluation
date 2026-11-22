@@ -1,0 +1,23 @@
+{
+ "overall_goal": "Retrieve frozen garlic from the freezer",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Search for and retrieve a block of frozen garlic from the freezer",
+   "action_ids": [
+    "P05-20240423-170021-228",
+    "P05-20240423-170021-229",
+    "P05-20240423-170021-230",
+    "P05-20240423-170021-231",
+    "P05-20240423-170021-232",
+    "P05-20240423-170021-233"
+   ],
+   "rationale": "The person opens the freezer drawers to locate the frozen garlic, snaps off a block, and then closes the freezer."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

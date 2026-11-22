@@ -1,0 +1,93 @@
+{
+ "overall_goal": "Add chickpeas and frozen spinach to the curry",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve tins of chickpeas from the cupboard",
+   "action_ids": [
+    "P05-20240423-180529-37",
+    "P05-20240423-180529-38",
+    "P05-20240423-180529-39",
+    "P05-20240423-180529-40",
+    "P05-20240423-180529-41"
+   ],
+   "rationale": "The person opens the cupboard, takes out two tins of chickpeas, and places them on the counter."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Open and drain the tins of chickpeas",
+   "action_ids": [
+    "P05-20240423-180529-90",
+    "P05-20240423-180529-91",
+    "P05-20240423-180529-92",
+    "P05-20240423-180529-93",
+    "P05-20240423-180529-94",
+    "P05-20240423-180529-95",
+    "P05-20240423-180529-96",
+    "P05-20240423-180529-97",
+    "P05-20240423-180529-98"
+   ],
+   "rationale": "The person opens the tins of chickpeas and pours the excess liquid down the sink to prepare them for the curry."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Put on an oven glove and remove the hot pan lid",
+   "action_ids": [
+    "P05-20240423-180529-99",
+    "P05-20240423-180529-100",
+    "P05-20240423-180529-101",
+    "P05-20240423-180529-102",
+    "P05-20240423-180529-103"
+   ],
+   "rationale": "The person puts on an oven glove to safely remove the hot lid from the pan, shakes off the condensation, and sets the lid aside."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Add the drained chickpeas to the curry",
+   "action_ids": [
+    "P05-20240423-180529-105",
+    "P05-20240423-180529-106",
+    "P05-20240423-180529-107",
+    "P05-20240423-180529-108",
+    "P05-20240423-180529-109"
+   ],
+   "rationale": "The person pours the drained chickpeas from both tins into the pan with the curry."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Retrieve frozen spinach from the freezer",
+   "action_ids": [
+    "P05-20240423-180529-128",
+    "P05-20240423-180529-129",
+    "P05-20240423-180529-130",
+    "P05-20240423-180529-131"
+   ],
+   "rationale": "The person opens the freezer, takes out a bag of frozen spinach, and closes the freezer."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Add blocks of frozen spinach to the curry",
+   "action_ids": [
+    "P05-20240423-180529-132",
+    "P05-20240423-180529-133",
+    "P05-20240423-180529-134",
+    "P05-20240423-180529-135",
+    "P05-20240423-180529-136",
+    "P05-20240423-180529-137",
+    "P05-20240423-180529-138",
+    "P05-20240423-180529-139",
+    "P05-20240423-180529-141",
+    "P05-20240423-180529-142",
+    "P05-20240423-180529-140",
+    "P05-20240423-180529-143",
+    "P05-20240423-180529-144"
+   ],
+   "rationale": "The person repeatedly reaches into the bag of frozen spinach to take out blocks and adds them to the pan."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

@@ -1,0 +1,294 @@
+{
+ "task_id": "loc4_script1_seq6_rec1__s1",
+ "prompt_hash": "e90967e380",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-10T00:03:42",
+ "input": {
+  "task_id": "loc4_script1_seq6_rec1__s1",
+  "goal": "Retrieve drinks from the refrigerator and place them on the table",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Open the refrigerator, take out a can, and place it on the table",
+    "annotated_events": [
+     {
+      "id": "snd8",
+      "type": "sound",
+      "label": "Fridge opens",
+      "object": "fridge",
+      "direction": "front (6 deg off forward)"
+     },
+     {
+      "id": "snd9",
+      "type": "sound",
+      "label": "Object grabbed",
+      "object": "can",
+      "direction": "front (9 deg off forward)"
+     },
+     {
+      "id": "snd10",
+      "type": "sound",
+      "label": "Object placed",
+      "object": "can",
+      "direction": "front (9 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Open the refrigerator again, take out a second can, and place it on the table",
+    "annotated_events": [
+     {
+      "id": "snd11",
+      "type": "sound",
+      "label": "Fridge opens",
+      "object": "fridge",
+      "direction": "front (3 deg off forward)"
+     },
+     {
+      "id": "snd12",
+      "type": "sound",
+      "label": "Object grabbed",
+      "object": "can",
+      "direction": "front (6 deg off forward)"
+     },
+     {
+      "id": "snd13",
+      "type": "sound",
+      "label": "Object placed",
+      "object": "can",
+      "direction": "front (12 deg off forward)"
+     },
+     {
+      "id": "snd14",
+      "type": "sound",
+      "label": "chair slide",
+      "object": "chair",
+      "direction": "front (6 deg off forward)"
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 2
+ },
+ "plan": {
+  "task_id": "loc4_script1_seq6_rec1__s1",
+  "goal": "Retrieve drinks from the refrigerator and place them on the table",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The refrigerator door is opened.",
+      "objects": [
+       "refrigerator door",
+       "refrigerator"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the refrigerator is closed: the can cannot be taken out",
+      "source_ids": [
+       "snd8"
+      ],
+      "enables": "s1e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "A can is grabbed and taken out of the refrigerator.",
+      "objects": [
+       "can",
+       "refrigerator"
+      ],
+      "verbs": [
+       "grab",
+       "take"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the can is retrieved from storage",
+      "source_ids": [
+       "snd9"
+      ]
+     },
+     {
+      "event_id": "s1e3",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The can is placed on the table.",
+      "objects": [
+       "can",
+       "table"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the can reaches its destination",
+      "source_ids": [
+       "snd10"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The refrigerator door is opened again.",
+      "objects": [
+       "refrigerator door",
+       "refrigerator"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the refrigerator is closed: the second can cannot be taken out",
+      "source_ids": [
+       "snd11"
+      ],
+      "enables": "s2e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "A second can is grabbed and taken out of the refrigerator.",
+      "objects": [
+       "can",
+       "refrigerator"
+      ],
+      "verbs": [
+       "grab",
+       "take"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the second can is retrieved from storage",
+      "source_ids": [
+       "snd12"
+      ]
+     },
+     {
+      "event_id": "s2e3",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The second can is placed on the table.",
+      "objects": [
+       "can",
+       "table"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the second can reaches its destination",
+      "source_ids": [
+       "snd13"
+      ]
+     }
+    ],
+    "irrelevant": "the chair sliding sound is incidental and not part of the goal"
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e3",
+     "s2e2"
+    ],
+    "ask": "Why was the person able to grab the second can from the refrigerator?",
+    "answer_hint": "The person had freed their hand by placing the first can on the table."
+   },
+   {
+    "rel_id": "r2",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s1e3",
+     "s2e3"
+    ],
+    "ask": "How many cans are on the table after the second can is placed?",
+    "answer_hint": "The first can was already placed on the table in the previous step."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The person must decide to go back to the refrigerator to retrieve a second drink instead of stopping after the first one."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The person decides that enough drinks have been retrieved and the task is complete."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2330,
+  "tok_out": 2498,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 4877,
+ "prompt_variant": "aea"
+}

@@ -1,0 +1,49 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc1_script1_seq3_rec1\nClip loc1_script1_seq3_rec1__s1\nSummary: Task clip: Wind the cord and put away the vacuum cleaner\n\nNarrations in this clip (20):\nloc1_script1_seq3_rec1-n20 [138.05-139.05s] Standing on the carpet\nloc1_script1_seq3_rec1-n21 [139.05-140.05s] Examining the vacuum cleaner\nloc1_script1_seq3_rec1-n22 [140.05-142.05s] Untangling the vacuum cleaner wire\nloc1_script1_seq3_rec1-n23 [142.05-143.05s] Holding the vacuum cleaner wire\nloc1_script1_seq3_rec1-n24 [143.05-144.05s] Pulling the vacuum cleaner wire\nloc1_script1_seq3_rec1-n25 [144.05-145.05s] Untangling the vacuum cleaner wire\nloc1_script1_seq3_rec1-n26 [145.05-146.05s] Showing vacuum cleaner wire close-up\nloc1_script1_seq3_rec1-n27 [146.05-149.05s] Untangling the vacuum cleaner wire\nloc1_script1_seq3_rec1-n28 [149.05-150.05s] Holding the vacuum cleaner wire\nloc1_script1_seq3_rec1-n29 [150.05-151.05s] Holding vacuum cleaner\nloc1_script1_seq3_rec1-n30 [151.05-154.05s] Adjusting vacuum cleaner\nloc1_script1_seq3_rec1-n31 [154.05-155.05s] Preparing to vacuum\nloc1_script1_seq3_rec1-n32 [155.05-156.05s] Turning on vacuum cleaner\nloc1_script1_seq3_rec1-n33 [156.05-161.05s] Vacuuming rug\nloc1_script1_seq3_rec1-n34 [161.05-167.05s] Moving vacuum cleaner\nloc1_script1_seq3_rec1-n35 [167.05-168.05s] Opening door\nloc1_script1_seq3_rec1-n36 [168.05-169.05s] Moving vacuum cleaner\nloc1_script1_seq3_rec1-n37 [169.05-175.05s] Placing vacuum cleaner\nloc1_script1_seq3_rec1-n38 [175.05-178.05s] Putting vacuum cleaner away\nloc1_script1_seq3_rec1-n39 [178.05-179.05s] Closing door\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".",
+ "response": {
+  "overall_goal": "Wind the vacuum cleaner cord and store the appliance away",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Wind the vacuum cleaner cord",
+    "action_ids": [
+     "loc1_script1_seq3_rec1-n22",
+     "loc1_script1_seq3_rec1-n23",
+     "loc1_script1_seq3_rec1-n24",
+     "loc1_script1_seq3_rec1-n25",
+     "loc1_script1_seq3_rec1-n26",
+     "loc1_script1_seq3_rec1-n27",
+     "loc1_script1_seq3_rec1-n28"
+    ],
+    "rationale": "The user handles, pulls, and untangles the wire in order to wind it up."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Open the door, store the vacuum cleaner, and close the door",
+    "action_ids": [
+     "loc1_script1_seq3_rec1-n34",
+     "loc1_script1_seq3_rec1-n35",
+     "loc1_script1_seq3_rec1-n36",
+     "loc1_script1_seq3_rec1-n37",
+     "loc1_script1_seq3_rec1-n38",
+     "loc1_script1_seq3_rec1-n39"
+    ],
+    "rationale": "The user moves the vacuum cleaner to a storage area, opens the door, places the vacuum inside, and closes the door."
+   }
+  ],
+  "unassigned_action_ids": [
+   "loc1_script1_seq3_rec1-n20",
+   "loc1_script1_seq3_rec1-n21",
+   "loc1_script1_seq3_rec1-n29",
+   "loc1_script1_seq3_rec1-n30",
+   "loc1_script1_seq3_rec1-n31",
+   "loc1_script1_seq3_rec1-n32",
+   "loc1_script1_seq3_rec1-n33"
+  ],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "task_id": "loc1_script4_seq4_rec1__s2",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The wearer opens the cabinet door.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd12"
+   ],
+   "matched": true,
+   "t0": 173.05,
+   "t1": 174.05,
+   "record": "caption:loc1_script4_seq4_rec1-n58",
+   "record_text": "opening cabinet",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The wearer takes a seasoning container from the cabinet.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 181.05,
+   "t1": 182.05,
+   "record": "caption:loc1_script4_seq4_rec1-n61",
+   "record_text": "grabs seasoning",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The wearer sprinkles the seasoning onto the eggs in the pan.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 185.05,
+   "t1": 186.05,
+   "record": "caption:loc1_script4_seq4_rec1-n64",
+   "record_text": "seasons eggs",
+   "score": 6.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The wearer closes the cabinet door.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd13"
+   ],
+   "matched": true,
+   "t0": 192.39,
+   "t1": 192.59,
+   "record": "sound:snd13",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s3e2",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The wearer opens the cabinet door.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd14"
+   ],
+   "matched": true,
+   "t0": 193.05,
+   "t1": 194.05,
+   "record": "caption:loc1_script4_seq4_rec1-n66",
+   "record_text": "opens cabinet",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e3",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The wearer takes the pepper container from the cabinet.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 195.05,
+   "t1": 196.05,
+   "record": "caption:loc1_script4_seq4_rec1-n67",
+   "record_text": "grabs pepper",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s4e1",
+   "sub_goal": 4,
+   "type": "action",
+   "description": "The wearer adds pepper to the eggs in the pan.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 202.05,
+   "t1": 203.05,
+   "record": "caption:loc1_script4_seq4_rec1-n71",
+   "record_text": "seasons eggs",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s5e1",
+   "sub_goal": 5,
+   "type": "action",
+   "description": "The wearer opens the cabinet door.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd18"
+   ],
+   "matched": true,
+   "t0": 210.05,
+   "t1": 211.05,
+   "record": "caption:loc1_script4_seq4_rec1-n73",
+   "record_text": "Opens cabinet",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s5e2",
+   "sub_goal": 5,
+   "type": "action",
+   "description": "The wearer pulls out the spice rack from the cabinet.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd19"
+   ],
+   "matched": true,
+   "t0": 213.05,
+   "t1": 214.05,
+   "record": "caption:loc1_script4_seq4_rec1-n75",
+   "record_text": "Grabs spice",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s5e3",
+   "sub_goal": 5,
+   "type": "action",
+   "description": "The wearer takes the chili flakes container from the spice rack.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 213.05,
+   "t1": 214.05,
+   "record": "caption:loc1_script4_seq4_rec1-n75",
+   "record_text": "Grabs spice",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s5e4",
+   "sub_goal": 5,
+   "type": "speech",
+   "description": "The wearer says they will put some chili flakes on.",
+   "skills": [],
+   "source_ids": [
+    "sp8"
+   ],
+   "matched": true,
+   "t0": 210.63,
+   "t1": 215.55,
+   "record": "speech:sp8",
+   "via": "source_ids"
+  }
+ ],
+ "n_events": 11,
+ "n_matched": 11,
+ "n_sound_speech": 1,
+ "n_sound_speech_matched": 1,
+ "n_enabling": 4
+}

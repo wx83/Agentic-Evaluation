@@ -1,0 +1,36 @@
+{
+ "overall_goal": "Turn off the stove and remove the pressure cooker from the heat",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Turn off the stove and move the pressure cooker to a cooling rack",
+   "action_ids": [
+    "P04-20240415-184003-128",
+    "P04-20240415-184003-131",
+    "P04-20240415-184003-132",
+    "P04-20240415-184003-133",
+    "P04-20240415-184003-134",
+    "P04-20240415-184003-135",
+    "P04-20240415-184003-136",
+    "P04-20240415-184003-137",
+    "P04-20240415-184003-138"
+   ],
+   "rationale": "The person turns off the heat on the hob, clears space to set up a cooling rack, and transfers the pressure cooker onto it to stop the cooking process."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P04-20240415-184003-121",
+  "P04-20240415-184003-122",
+  "P04-20240415-184003-123",
+  "P04-20240415-184003-124",
+  "P04-20240415-184003-125",
+  "P04-20240415-184003-126",
+  "P04-20240415-184003-127",
+  "P04-20240415-184003-129",
+  "P04-20240415-184003-130"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

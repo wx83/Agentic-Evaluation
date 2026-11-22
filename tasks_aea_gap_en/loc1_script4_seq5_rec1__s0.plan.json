@@ -1,0 +1,291 @@
+{
+ "task_id": "loc1_script4_seq5_rec1__s0",
+ "prompt_hash": "c3debbd69b",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-10T00:04:36",
+ "input": {
+  "task_id": "loc1_script4_seq5_rec1__s0",
+  "goal": "Serve food and sit at the table",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Open the drawer and get a fork",
+    "annotated_events": [
+     {
+      "id": "snd0",
+      "type": "sound",
+      "label": "Drawer open",
+      "object": "drawer",
+      "direction": "front (6 deg off forward)"
+     },
+     {
+      "id": "snd1",
+      "type": "sound",
+      "label": "Drawer close",
+      "object": "drawer",
+      "direction": "side (57 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Carry the plate to the table and put it down"
+   },
+   {
+    "idx": 3,
+    "text": "Sit down at the table",
+    "annotated_events": [
+     {
+      "id": "snd2",
+      "type": "sound",
+      "label": "chair movement",
+      "object": "chair"
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 3
+ },
+ "plan": {
+  "task_id": "loc1_script4_seq5_rec1__s0",
+  "goal": "Serve food and sit at the table",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The drawer is opened.",
+      "objects": [
+       "drawer"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the drawer is closed: the fork cannot be taken out",
+      "source_ids": [
+       "snd0"
+      ],
+      "enables": "s1e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "A fork is taken out of the drawer.",
+      "objects": [
+       "fork",
+       "drawer"
+      ],
+      "verbs": [
+       "take"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the fork is needed to eat the food",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e3",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The drawer is closed.",
+      "objects": [
+       "drawer"
+      ],
+      "verbs": [
+       "close"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the drawer must be closed to keep the kitchen tidy",
+      "source_ids": [
+       "snd1"
+      ]
+     }
+    ],
+    "irrelevant": "walking to the drawer is not an event"
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The plate of food is picked up.",
+      "objects": [
+       "plate"
+      ],
+      "verbs": [
+       "pick"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "the plate must be held to be carried to the table",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "placement",
+      "description": "The plate is placed on the table.",
+      "objects": [
+       "plate",
+       "table"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the food is served at the table",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "carrying the plate and walking to the table are omitted"
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The chair is pulled out from the table.",
+      "objects": [
+       "chair",
+       "table"
+      ],
+      "verbs": [
+       "pull"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding",
+       "sound_movement_binding"
+      ],
+      "relevance": "the chair is pushed in: the person cannot sit down",
+      "source_ids": [
+       "snd2"
+      ],
+      "enables": "s3e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person sits down on the chair.",
+      "objects": [
+       "chair"
+      ],
+      "verbs": [
+       "sit"
+      ],
+      "skills": [
+       "action_recognition"
+      ],
+      "relevance": "the person needs to be seated to eat",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s1e3",
+     "s2e1"
+    ],
+    "ask": "What is the state of the drawer when the plate is picked up?",
+    "answer_hint": "the drawer was closed after the fork was retrieved"
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e2",
+     "s3e1"
+    ],
+    "ask": "Why is the plate put down before the chair is moved?",
+    "answer_hint": "the plate is placed on the table to free the hands to pull out the chair"
+   },
+   {
+    "rel_id": "r3",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e2",
+     "s3e2"
+    ],
+    "ask": "Why is the plate placed on the table before sitting down?",
+    "answer_hint": "the plate must be on the table to eat from it once seated"
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "After retrieving the fork, the person must locate the plate and decide to bring it to the table."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "After placing the plate, the person must decide which chair to sit in to eat."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "The food is served and the person is seated, so they must decide to start eating."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2157,
+  "tok_out": 3488,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 5221,
+ "prompt_variant": "aea"
+}

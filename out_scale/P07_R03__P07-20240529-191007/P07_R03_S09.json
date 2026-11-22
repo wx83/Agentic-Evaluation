@@ -1,0 +1,34 @@
+{
+ "overall_goal": "Measure the required amount of risotto rice into a bowl.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve the rice jar, check the recipe, and prepare the bowl.",
+   "action_ids": [
+    "P07-20240529-191007-487",
+    "P07-20240529-191007-488",
+    "P07-20240529-191007-489",
+    "P07-20240529-191007-490"
+   ],
+   "rationale": "The person gets the rice from the cupboard, checks the recipe for the correct amount, opens the jar, and positions the bowl for measuring."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Pour rice into the bowl and remove any excess using a spoon.",
+   "action_ids": [
+    "P07-20240529-191007-494",
+    "P07-20240529-191007-495",
+    "P07-20240529-191007-496",
+    "P07-20240529-191007-497",
+    "P07-20240529-191007-498",
+    "P07-20240529-191007-499"
+   ],
+   "rationale": "The person pours rice from the jar into the bowl, then fetches a spoon to scoop out the extra rice and return it to the jar to achieve the exact measurement."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

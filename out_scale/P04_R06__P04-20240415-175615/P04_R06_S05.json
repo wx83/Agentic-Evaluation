@@ -1,0 +1,40 @@
+{
+ "overall_goal": "Retrieve and prepare garam masala powder for cooking.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve jars and ingredient packets including garam masala",
+   "action_ids": [
+    "P04-20240415-175615-43",
+    "P04-20240415-175615-44",
+    "P04-20240415-175615-45",
+    "P04-20240415-175615-52",
+    "P04-20240415-175615-53",
+    "P04-20240415-175615-54",
+    "P04-20240415-175615-55",
+    "P04-20240415-175615-56"
+   ],
+   "rationale": "The person gathers a jar, a tumbler, and packets of garam masala and other ingredients from the shelves and tabletop, placing them on the countertop."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Open the bag of garam masala powder and scoop it onto a plate",
+   "action_ids": [
+    "P04-20240415-175615-202",
+    "P04-20240415-175615-203",
+    "P04-20240415-175615-204",
+    "P04-20240415-175615-205",
+    "P04-20240415-175615-206",
+    "P04-20240415-175615-218",
+    "P04-20240415-175615-219",
+    "P04-20240415-175615-220"
+   ],
+   "rationale": "The person removes the rubber band to open the garam masala bag, then uses a tablespoon to scoop out the powder and add it to a masala plate."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

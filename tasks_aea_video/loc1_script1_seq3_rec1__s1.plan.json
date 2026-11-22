@@ -1,0 +1,303 @@
+{
+ "task_id": "loc1_script1_seq3_rec1__s1",
+ "prompt_hash": "31915dd1ec",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-11T02:44:51",
+ "input": {
+  "task_id": "loc1_script1_seq3_rec1__s1",
+  "goal": "Wind the cord and store the vacuum cleaner in the closet",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Wind the vacuum cleaner cord",
+    "annotated_events": [
+     {
+      "id": "snd9",
+      "type": "sound",
+      "label": "Vacuum cleaner power up",
+      "object": "vacuum cleaner",
+      "direction": "behind (138 deg off forward)"
+     },
+     {
+      "id": "snd10",
+      "type": "sound",
+      "label": "zipper",
+      "object": "bag",
+      "direction": "side (78 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Move the vacuum cleaner to the closet",
+    "annotated_events": [
+     {
+      "id": "snd11",
+      "type": "sound",
+      "label": "vacuum cleaner",
+      "object": "vacuum cleaner",
+      "direction": "front (15 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 3,
+    "text": "Open the closet, put the vacuum cleaner inside, and close the door",
+    "annotated_events": [
+     {
+      "id": "snd12",
+      "type": "sound",
+      "label": "vacuum cleaner",
+      "object": "vacuum cleaner",
+      "direction": "front (9 deg off forward)"
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 3
+ },
+ "plan": {
+  "task_id": "loc1_script1_seq3_rec1__s1",
+  "goal": "Wind the cord and store the vacuum cleaner in the closet",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "Unplug the vacuum cleaner cord from the wall outlet.",
+      "objects": [
+       "cord",
+       "wall outlet"
+      ],
+      "verbs": [
+       "unplug"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the cord is plugged in: it cannot be wound safely",
+      "source_ids": [],
+      "enables": "s1e2",
+      "enabling_kind": "safety"
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "Wind the cord around the hooks on the vacuum cleaner.",
+      "objects": [
+       "cord",
+       "vacuum cleaner"
+      ],
+      "verbs": [
+       "wind"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "stores the cord neatly on the device",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "The sounds of a vacuum cleaner powering up behind and a zipper to the side are unrelated background events."
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "Grab the handle of the vacuum cleaner.",
+      "objects": [
+       "vacuum cleaner"
+      ],
+      "verbs": [
+       "grab"
+      ],
+      "skills": [
+       "action_recognition"
+      ],
+      "relevance": "the vacuum cleaner is not held: it cannot be moved",
+      "source_ids": [],
+      "enables": "s2e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "Push or carry the vacuum cleaner towards the closet.",
+      "objects": [
+       "vacuum cleaner"
+      ],
+      "verbs": [
+       "push",
+       "move"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding",
+       "sound_movement_binding"
+      ],
+      "relevance": "transports the vacuum cleaner to its storage location",
+      "source_ids": [
+       "snd11"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "Open the closet door.",
+      "objects": [
+       "closet door"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the closet is closed: the vacuum cleaner cannot be put inside",
+      "source_ids": [],
+      "enables": "s3e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "Push the vacuum cleaner into the closet.",
+      "objects": [
+       "vacuum cleaner",
+       "closet"
+      ],
+      "verbs": [
+       "push",
+       "put"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "places the vacuum cleaner in its designated storage space",
+      "source_ids": [
+       "snd12"
+      ]
+     },
+     {
+      "event_id": "s3e3",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "Close the closet door.",
+      "objects": [
+       "closet door"
+      ],
+      "verbs": [
+       "close"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "secures the closet after storing the vacuum cleaner",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e2"
+    ],
+    "ask": "What prevents the cord from dragging on the floor while the vacuum cleaner is moved?",
+    "answer_hint": "The cord was wound up around the vacuum cleaner in the previous step."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e2",
+     "s3e1"
+    ],
+    "ask": "Why is the closet door being opened now?",
+    "answer_hint": "The vacuum cleaner was just brought to the closet for storage."
+   },
+   {
+    "rel_id": "r3",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e2",
+     "s3e2"
+    ],
+    "ask": "How did the vacuum cleaner reach the closet to be put inside?",
+    "answer_hint": "The vacuum cleaner was moved to the closet in the previous step."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "After winding the cord, the person must decide where to store the vacuum cleaner."
+   },
+   {
+    "idx": 3,
+    "real": false,
+    "why": "Opening the closet and putting the vacuum inside is the immediate logical continuation of moving it to the closet."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "After closing the closet door, the task is complete and the person must decide what entirely new task to do next."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2231,
+  "tok_out": 3781,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 5575,
+ "prompt_variant": "aea"
+}

@@ -1,0 +1,71 @@
+{
+ "video_id": "loc2_script1_seq6_rec1",
+ "seg_id": "loc2_script1_seq6_rec1__s1",
+ "method": "E_aea+audio_gap+enabling",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "clip": {
+  "goal": "Fetch drinks from the fridge and place them on the table",
+  "steps": [
+   "Open the refrigerator",
+   "Take out cans of drinks",
+   "Close the refrigerator",
+   "Walk to the living room",
+   "Place the drinks on the table"
+  ],
+  "clip_start_sec": 115.0,
+  "clip_end_sec": 145.0,
+  "clip_start_device_sec": 1604.306,
+  "clip_end_device_sec": 1634.306,
+  "spatial_audio_score": 0.119
+ },
+ "device_offset_s": 1489.306,
+ "audio_gaps": [],
+ "cues_shown": [],
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Walk to the refrigerator, open it, and take out the drinks",
+   "action_ids": [
+    "loc2_script1_seq6_rec1-n33",
+    "loc2_script1_seq6_rec1-n34",
+    "loc2_script1_seq6_rec1-n35",
+    "loc2_script1_seq6_rec1-n36",
+    "loc2_script1_seq6_rec1-n37"
+   ],
+   "segment": "loc2_script1_seq6_rec1__s1",
+   "segment_summary": "Fetch drinks from the fridge and place them on the table",
+   "segment_overall_goal": "Retrieve drinks from the refrigerator and put them on the table",
+   "model_goal_id": "e1",
+   "start_s": 116.05,
+   "end_s": 128.05,
+   "n_actions": 5,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Walk to the table and place the drinks down",
+   "action_ids": [
+    "loc2_script1_seq6_rec1-n38",
+    "loc2_script1_seq6_rec1-n39",
+    "loc2_script1_seq6_rec1-n40",
+    "loc2_script1_seq6_rec1-n41"
+   ],
+   "segment": "loc2_script1_seq6_rec1__s1",
+   "segment_summary": "Fetch drinks from the fridge and place them on the table",
+   "segment_overall_goal": "Retrieve drinks from the refrigerator and put them on the table",
+   "model_goal_id": "e2",
+   "start_s": 135.05,
+   "end_s": 144.05,
+   "n_actions": 4,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [],
+ "window_validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "verification_status": "candidate (provisional, not verified)"
+}

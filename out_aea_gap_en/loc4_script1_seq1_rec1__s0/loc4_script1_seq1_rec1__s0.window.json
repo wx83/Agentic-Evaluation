@@ -1,0 +1,36 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc4_script1_seq1_rec1\nClip loc4_script1_seq1_rec1__s0\nSummary: Task clip: do push-ups using handles\n\nNarrations in this clip (8):\nloc4_script1_seq1_rec1-n1 [2.05-3.05s] placing weights on floor\nloc4_script1_seq1_rec1-n2 [6.05-7.05s] placing weights on floor\nloc4_script1_seq1_rec1-n3 [9.05-10.05s] push up position\nloc4_script1_seq1_rec1-n4 [10.05-11.05s] doing push ups\nloc4_script1_seq1_rec1-n5 [12.05-13.05s] doing push ups\nloc4_script1_seq1_rec1-n6 [14.05-15.05s] doing push ups\nloc4_script1_seq1_rec1-n7 [16.05-17.05s] doing push ups\nloc4_script1_seq1_rec1-n8 [18.05-19.05s] finished push ups\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".",
+ "response": {
+  "overall_goal": "Perform a set of push-ups using floor handles",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Place the handles on the floor and assume the push-up position",
+    "action_ids": [
+     "loc4_script1_seq1_rec1-n1",
+     "loc4_script1_seq1_rec1-n2",
+     "loc4_script1_seq1_rec1-n3"
+    ],
+    "rationale": "The person prepares for the exercise by setting the weights on the floor and getting into the starting posture."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Perform push-ups and complete the set",
+    "action_ids": [
+     "loc4_script1_seq1_rec1-n4",
+     "loc4_script1_seq1_rec1-n5",
+     "loc4_script1_seq1_rec1-n6",
+     "loc4_script1_seq1_rec1-n7",
+     "loc4_script1_seq1_rec1-n8"
+    ],
+    "rationale": "The person executes multiple repetitions of the exercise and finishes the activity."
+   }
+  ],
+  "unassigned_action_ids": [],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ }
+}

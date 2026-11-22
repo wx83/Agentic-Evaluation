@@ -1,0 +1,206 @@
+{
+ "task_id": "loc1_script1_seq6_rec1__s1",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "placement",
+   "description": "The bag of pretzels is placed on the kitchen counter.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd14"
+   ],
+   "matched": true,
+   "t0": 104.05,
+   "t1": 105.05,
+   "record": "caption:loc1_script1_seq6_rec1-n21",
+   "record_text": "placing pretzels on the counter",
+   "score": 6.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The cabinet door is opened.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd15",
+    "snd17"
+   ],
+   "matched": true,
+   "t0": 108.05,
+   "t1": 109.05,
+   "record": "caption:loc1_script1_seq6_rec1-n22",
+   "record_text": "opening a cabinet",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "A plate is taken from the cabinet.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 115.05,
+   "t1": 116.05,
+   "record": "caption:loc1_script1_seq6_rec1-n23",
+   "record_text": "taking out a plate",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e3",
+   "sub_goal": 2,
+   "type": "placement",
+   "description": "The plate is placed on the kitchen counter.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd21"
+   ],
+   "matched": true,
+   "t0": 119.28,
+   "t1": 119.91,
+   "record": "sound:snd21",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s2e4",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The cabinet door is closed.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd19"
+   ],
+   "matched": true,
+   "t0": 117.05,
+   "t1": 118.05,
+   "record": "caption:loc1_script1_seq6_rec1-n24",
+   "record_text": "closing a cabinet",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The bag of pretzels is opened.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd22"
+   ],
+   "matched": true,
+   "t0": 121.05,
+   "t1": 122.05,
+   "record": "caption:loc1_script1_seq6_rec1-n27",
+   "record_text": "opens pretzel bag",
+   "score": 6.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e2",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "Pretzels are poured from the bag onto the plate.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd23"
+   ],
+   "matched": true,
+   "t0": 126.05,
+   "t1": 127.05,
+   "record": "caption:loc1_script1_seq6_rec1-n29",
+   "record_text": "pours pretzels onto plate",
+   "score": 6.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s4e1",
+   "sub_goal": 4,
+   "type": "action",
+   "description": "The cabinet door is opened.",
+   "skills": [
+    "action_recognition"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 136.05,
+   "t1": 137.05,
+   "record": "caption:loc1_script1_seq6_rec1-n31",
+   "record_text": "opens cabinet",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s4e2",
+   "sub_goal": 4,
+   "type": "placement",
+   "description": "The bag of pretzels is placed inside the cabinet.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 140.05,
+   "t1": 141.05,
+   "record": "caption:loc1_script1_seq6_rec1-n34",
+   "record_text": "places pretzel bag back in cabinet",
+   "score": 9.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s4e3",
+   "sub_goal": 4,
+   "type": "action",
+   "description": "The cabinet door is closed.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd24"
+   ],
+   "matched": true,
+   "t0": 141.05,
+   "t1": 142.05,
+   "record": "caption:loc1_script1_seq6_rec1-n35",
+   "record_text": "closes cabinet",
+   "score": 4.0,
+   "via": "caption"
+  }
+ ],
+ "n_events": 10,
+ "n_matched": 10,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 3
+}

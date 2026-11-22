@@ -1,0 +1,72 @@
+{
+ "overall_goal": "Crumble stock cubes into the mushroom broth and squeeze the liquid from the mushrooms.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve stock cubes and crumble the first one into the mushroom broth.",
+   "action_ids": [
+    "P07-20240529-191007-385",
+    "P07-20240529-191007-386",
+    "P07-20240529-191007-387",
+    "P07-20240529-191007-388",
+    "P07-20240529-191007-389",
+    "P07-20240529-191007-390",
+    "P07-20240529-191007-391",
+    "P07-20240529-191007-392",
+    "P07-20240529-191007-393",
+    "P07-20240529-191007-394",
+    "P07-20240529-191007-395"
+   ],
+   "rationale": "The person finds the stock cubes, opens the packaging, crushes one cube into the broth, and removes a piece of foil that accidentally fell in."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Crumble a second stock cube into the broth and discard the packaging.",
+   "action_ids": [
+    "P07-20240529-191007-397",
+    "P07-20240529-191007-398",
+    "P07-20240529-191007-400",
+    "P07-20240529-191007-401",
+    "P07-20240529-191007-402",
+    "P07-20240529-191007-403",
+    "P07-20240529-191007-404"
+   ],
+   "rationale": "The person prepares and adds another stock cube to the broth, ensuring all the powder is emptied before scrunching up the foil for disposal."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Squeeze the liquid out of the mushrooms using a fork.",
+   "action_ids": [
+    "P07-20240529-191007-405",
+    "P07-20240529-191007-406",
+    "P07-20240529-191007-407",
+    "P07-20240529-191007-408",
+    "P07-20240529-191007-409"
+   ],
+   "rationale": "The person uses a fork to press down on the mushrooms in a jug to extract their water."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Stir the broth to mix in the stock and remove the saucepan from the hob.",
+   "action_ids": [
+    "P07-20240529-191007-410",
+    "P07-20240529-191007-411",
+    "P07-20240529-191007-413",
+    "P07-20240529-191007-414",
+    "P07-20240529-191007-415",
+    "P07-20240529-191007-416"
+   ],
+   "rationale": "The person stirs the mushroom broth with the fork to dissolve the stock cubes, then takes the saucepan off the heat."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P07-20240529-191007-396",
+  "P07-20240529-191007-399",
+  "P07-20240529-191007-412",
+  "P07-20240529-191007-417"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

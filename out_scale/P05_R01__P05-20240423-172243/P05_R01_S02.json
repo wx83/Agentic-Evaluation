@@ -1,0 +1,32 @@
+{
+ "overall_goal": "Transfer the pan from the oven to the stove and stir the curry",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Use an oven glove to safely take the pan out of the oven and place it on the cooker",
+   "action_ids": [
+    "P05-20240423-172243-4",
+    "P05-20240423-172243-5",
+    "P05-20240423-172243-6",
+    "P05-20240423-172243-7",
+    "P05-20240423-172243-8",
+    "P05-20240423-172243-9"
+   ],
+   "rationale": "The person opens the oven, removes the hot pan using an oven glove, places it on the cooker, closes the oven, and removes the glove."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Pick up a wooden spoon and stir the curry in the pan",
+   "action_ids": [
+    "P05-20240423-172243-10",
+    "P05-20240423-172243-11"
+   ],
+   "rationale": "The person grabs a wooden spoon and uses it to stir the contents of the pan on the stove."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

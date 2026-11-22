@@ -1,0 +1,628 @@
+{
+ "task_id": "loc2_script5_seq6_rec1__s0",
+ "prompt_hash": "63cb1b21e3",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-10T00:05:43",
+ "input": {
+  "task_id": "loc2_script5_seq6_rec1__s0",
+  "goal": "Fold a pile of laundry and organize the clothes",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Begin folding and buttoning a shirt",
+    "annotated_events": [
+     {
+      "id": "snd5",
+      "type": "sound",
+      "label": "Clothing handling",
+      "object": "Clothing",
+      "direction": "front (21 deg off forward)"
+     },
+     {
+      "id": "snd6",
+      "type": "sound",
+      "label": "Buttoning",
+      "object": "Shirt",
+      "direction": "front (0 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Finish folding and buttoning the shirt",
+    "annotated_events": [
+     {
+      "id": "snd7",
+      "type": "sound",
+      "label": "Clothing handling",
+      "object": "Shirt",
+      "direction": "front (6 deg off forward)"
+     },
+     {
+      "id": "snd8",
+      "type": "sound",
+      "label": "Clothing handling",
+      "object": "Clothing",
+      "direction": "front (15 deg off forward)"
+     },
+     {
+      "id": "snd9",
+      "type": "sound",
+      "label": "Clothes dryer opened or closed",
+      "object": "clothes dryer",
+      "direction": "front (9 deg off forward)"
+     },
+     {
+      "id": "snd10",
+      "type": "sound",
+      "label": "Putting clothing into dryer",
+      "object": "clothing",
+      "direction": "front (3 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 3,
+    "text": "Remove clothes from the dryer and sort them",
+    "annotated_events": [
+     {
+      "id": "snd9",
+      "type": "sound",
+      "label": "Clothes dryer opened or closed",
+      "object": "clothes dryer",
+      "direction": "front (9 deg off forward)"
+     },
+     {
+      "id": "snd10",
+      "type": "sound",
+      "label": "Putting clothing into dryer",
+      "object": "clothing",
+      "direction": "front (3 deg off forward)"
+     },
+     {
+      "id": "snd11",
+      "type": "sound",
+      "label": "Putting clothing on top of dryer",
+      "object": "clothing",
+      "direction": "front (6 deg off forward)"
+     },
+     {
+      "id": "snd12",
+      "type": "sound",
+      "label": "Putting clothing on top of dryer",
+      "object": "clothing",
+      "direction": "front (3 deg off forward)"
+     },
+     {
+      "id": "snd13",
+      "type": "sound",
+      "label": "Folding clothing",
+      "object": "clothing",
+      "direction": "front (6 deg off forward)"
+     },
+     {
+      "id": "snd14",
+      "type": "sound",
+      "label": "Putting clothing into dryer",
+      "object": "clothing",
+      "direction": "front (18 deg off forward)"
+     },
+     {
+      "id": "snd15",
+      "type": "sound",
+      "label": "Folding clothing",
+      "object": "clothing",
+      "direction": "front (0 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 4,
+    "text": "Fold and sort the remaining clothes",
+    "annotated_events": [
+     {
+      "id": "snd15",
+      "type": "sound",
+      "label": "Folding clothing",
+      "object": "clothing",
+      "direction": "front (0 deg off forward)"
+     },
+     {
+      "id": "snd16",
+      "type": "sound",
+      "label": "Putting clothing into dryer",
+      "object": "clothing",
+      "direction": "behind (177 deg off forward)"
+     },
+     {
+      "id": "snd17",
+      "type": "sound",
+      "label": "Folding clothing",
+      "object": "clothing",
+      "direction": "side (90 deg off forward)"
+     },
+     {
+      "id": "snd18",
+      "type": "sound",
+      "label": "Folding clothing",
+      "object": "clothing",
+      "direction": "front (6 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 5,
+    "text": "Gather the laundry bag and place laundry on the dryer",
+    "annotated_events": [
+     {
+      "id": "snd19",
+      "type": "sound",
+      "label": "Using a mobile phone",
+      "object": "mobile phone",
+      "direction": "side (54 deg off forward)"
+     },
+     {
+      "id": "snd20",
+      "type": "sound",
+      "label": "Clothes dryer closed",
+      "object": "clothes dryer",
+      "direction": "front (6 deg off forward)"
+     },
+     {
+      "id": "snd21",
+      "type": "sound",
+      "label": "Folding clothing",
+      "object": "clothing",
+      "direction": "front (9 deg off forward)"
+     },
+     {
+      "id": "snd22",
+      "type": "sound",
+      "label": "Using a mobile phone",
+      "object": "mobile phone",
+      "direction": "front (6 deg off forward)"
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 5
+ },
+ "plan": {
+  "task_id": "loc2_script5_seq6_rec1__s0",
+  "goal": "Fold a pile of laundry and organize the clothes",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The person buttons the shirt.",
+      "objects": [
+       "shirt"
+      ],
+      "verbs": [
+       "button"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the shirt needs to be buttoned before folding",
+      "source_ids": [
+       "snd6"
+      ]
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The person begins folding the shirt.",
+      "objects": [
+       "shirt"
+      ],
+      "verbs": [
+       "fold"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the shirt is being folded to organize the laundry",
+      "source_ids": [
+       "snd5"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person finishes folding the shirt.",
+      "objects": [
+       "shirt"
+      ],
+      "verbs": [
+       "fold",
+       "finish"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the shirt is fully folded",
+      "source_ids": [
+       "snd7",
+       "snd8"
+      ]
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person opens the clothes dryer door.",
+      "objects": [
+       "clothes dryer",
+       "door"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the dryer door is closed: the clothes cannot be put inside",
+      "source_ids": [
+       "snd9"
+      ],
+      "enables": "s2e3",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s2e3",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person puts the folded shirt into the clothes dryer.",
+      "objects": [
+       "shirt",
+       "clothes dryer"
+      ],
+      "verbs": [
+       "put"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the shirt is placed in the dryer for storage or further processing",
+      "source_ids": [
+       "snd10"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person removes clothes from the clothes dryer.",
+      "objects": [
+       "clothes",
+       "clothes dryer"
+      ],
+      "verbs": [
+       "remove"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the clothes need to be taken out to be sorted and folded",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person places the clothes on top of the clothes dryer.",
+      "objects": [
+       "clothes",
+       "clothes dryer"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the clothes are placed on a surface to be sorted",
+      "source_ids": [
+       "snd11",
+       "snd12"
+      ]
+     },
+     {
+      "event_id": "s3e3",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person folds the clothes.",
+      "objects": [
+       "clothes"
+      ],
+      "verbs": [
+       "fold"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the clothes are folded to organize them",
+      "source_ids": [
+       "snd13",
+       "snd15"
+      ]
+     },
+     {
+      "event_id": "s3e4",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person puts some clothes into the clothes dryer.",
+      "objects": [
+       "clothes",
+       "clothes dryer"
+      ],
+      "verbs": [
+       "put"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "some clothes are placed back into the dryer",
+      "source_ids": [
+       "snd14"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 4,
+    "events": [
+     {
+      "event_id": "s4e1",
+      "sub_goal": 4,
+      "type": "action",
+      "description": "The person folds the remaining clothes.",
+      "objects": [
+       "clothes"
+      ],
+      "verbs": [
+       "fold"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the remaining clothes are folded to organize them",
+      "source_ids": [
+       "snd17",
+       "snd18"
+      ]
+     },
+     {
+      "event_id": "s4e2",
+      "sub_goal": 4,
+      "type": "action",
+      "description": "The person puts some clothes into the clothes dryer.",
+      "objects": [
+       "clothes",
+       "clothes dryer"
+      ],
+      "verbs": [
+       "put"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "some clothes are placed back into the dryer",
+      "source_ids": [
+       "snd16"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 5,
+    "events": [
+     {
+      "event_id": "s5e1",
+      "sub_goal": 5,
+      "type": "action",
+      "description": "The person gathers the laundry bag.",
+      "objects": [
+       "laundry bag"
+      ],
+      "verbs": [
+       "gather"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the laundry bag is needed to transport or store the clothes",
+      "source_ids": []
+     },
+     {
+      "event_id": "s5e2",
+      "sub_goal": 5,
+      "type": "action",
+      "description": "The person places the folded laundry on the clothes dryer.",
+      "objects": [
+       "laundry",
+       "clothes dryer"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the folded laundry is placed on the dryer to organize it",
+      "source_ids": [
+       "snd21"
+      ]
+     },
+     {
+      "event_id": "s5e3",
+      "sub_goal": 5,
+      "type": "action",
+      "description": "The person closes the clothes dryer door.",
+      "objects": [
+       "clothes dryer",
+       "door"
+      ],
+      "verbs": [
+       "close"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the dryer door is left open: it might be a hazard or look untidy",
+      "source_ids": [
+       "snd20"
+      ]
+     }
+    ],
+    "irrelevant": "Using a mobile phone is not part of the goal of folding and organizing laundry."
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e1"
+    ],
+    "ask": "What action precedes the completion of folding the shirt?",
+    "answer_hint": "The person started folding the shirt in the previous step."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e2",
+     "s3e1"
+    ],
+    "ask": "What enables the person to remove clothes from the dryer?",
+    "answer_hint": "The person opened the dryer door."
+   },
+   {
+    "rel_id": "r3",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s3e1",
+     "s4e1"
+    ],
+    "ask": "What must happen before the remaining clothes can be folded?",
+    "answer_hint": "The clothes were taken out of the dryer."
+   },
+   {
+    "rel_id": "r4",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s4e2",
+     "s5e3"
+    ],
+    "ask": "What action is completed before the dryer door is closed?",
+    "answer_hint": "The person put the last of the clothes into the dryer."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": false,
+    "why": "Finishing folding the shirt is a direct continuation of the folding process started in the previous step."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The person decides to move on to the next batch of clothes by removing them from the dryer."
+   },
+   {
+    "idx": 4,
+    "real": false,
+    "why": "Folding the remaining clothes is a continuation of the sorting and folding process."
+   },
+   {
+    "idx": 5,
+    "real": true,
+    "why": "The person decides to finish the task by gathering the laundry bag and placing the folded laundry on the dryer."
+   },
+   {
+    "idx": 6,
+    "real": true,
+    "why": "The person decides the laundry is fully organized and the task is complete."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2963,
+  "tok_out": 8808,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 8424,
+ "prompt_variant": "aea"
+}

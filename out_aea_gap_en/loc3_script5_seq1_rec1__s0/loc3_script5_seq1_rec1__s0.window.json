@@ -1,0 +1,47 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc3_script5_seq1_rec1\nClip loc3_script5_seq1_rec1__s0\nSummary: Task clip: unpack items from a backpack\n\nNarrations in this clip (11):\nloc3_script5_seq1_rec1-n15 [61.05-62.05s] Phone moving away\nloc3_script5_seq1_rec1-n16 [62.05-63.05s] Reaching for items on bed\nloc3_script5_seq1_rec1-n17 [64.05-65.05s] Grabbing items from backpack\nloc3_script5_seq1_rec1-n18 [65.05-66.05s] Reaching into bag\nloc3_script5_seq1_rec1-n19 [67.05-68.05s] Retrieving clothes\nloc3_script5_seq1_rec1-n20 [68.05-69.05s] Holding clothes\nloc3_script5_seq1_rec1-n21 [69.05-70.05s] Placing clothes on bed\nloc3_script5_seq1_rec1-n22 [70.05-71.05s] Sorting clothes on bed\nloc3_script5_seq1_rec1-n23 [74.05-75.05s] Retrieving items from bed\nloc3_script5_seq1_rec1-n24 [76.05-77.05s] Adding glasses to bed\nloc3_script5_seq1_rec1-n25 [77.05-78.05s] Reaching for phone on nightstand\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".",
+ "response": {
+  "overall_goal": "Unpack items from a backpack onto the bed",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Reach into the backpack and retrieve clothes",
+    "action_ids": [
+     "loc3_script5_seq1_rec1-n17",
+     "loc3_script5_seq1_rec1-n18",
+     "loc3_script5_seq1_rec1-n19",
+     "loc3_script5_seq1_rec1-n20"
+    ],
+    "rationale": "The person reaches into the bag, grabs items, and pulls out clothes."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Place and sort the clothes on the bed",
+    "action_ids": [
+     "loc3_script5_seq1_rec1-n21",
+     "loc3_script5_seq1_rec1-n22"
+    ],
+    "rationale": "The person puts the clothes they are holding onto the bed and organizes them."
+   },
+   {
+    "goal_id": "e3",
+    "description": "Retrieve glasses and place them on the bed",
+    "action_ids": [
+     "loc3_script5_seq1_rec1-n23",
+     "loc3_script5_seq1_rec1-n24"
+    ],
+    "rationale": "The person retrieves more items and adds a pair of glasses to the bed."
+   }
+  ],
+  "unassigned_action_ids": [
+   "loc3_script5_seq1_rec1-n15",
+   "loc3_script5_seq1_rec1-n16",
+   "loc3_script5_seq1_rec1-n25"
+  ],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ }
+}

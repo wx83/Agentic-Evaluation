@@ -1,0 +1,40 @@
+{
+ "overall_goal": "Cook the pancake, transfer it to a plate, and clear the used utensils into the sink.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Cook the pancake and transfer it to a plate.",
+   "action_ids": [
+    "P06-20240510-100047-1",
+    "P06-20240510-100047-2",
+    "P06-20240510-100047-3",
+    "P06-20240510-100047-4",
+    "P06-20240510-100047-5",
+    "P06-20240510-100047-6",
+    "P06-20240510-100047-7"
+   ],
+   "rationale": "The person uses a spatula to press and cook the pancake, then lifts it and places it onto a plate."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Clear the used cooking utensils into the sink.",
+   "action_ids": [
+    "P06-20240510-100047-8",
+    "P06-20240510-100047-9",
+    "P06-20240510-100047-10",
+    "P06-20240510-100047-11"
+   ],
+   "rationale": "The person moves the frying pan, spatula, and a saucepan into the sink to clear the cooking area."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P06-20240510-100047-12",
+  "P06-20240510-100047-13",
+  "P06-20240510-100047-14",
+  "P06-20240510-100047-15"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

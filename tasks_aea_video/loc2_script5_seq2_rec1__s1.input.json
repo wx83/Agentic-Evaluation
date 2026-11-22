@@ -1,0 +1,165 @@
+{
+ "task_id": "loc2_script5_seq2_rec1__s1",
+ "goal": "Load and start the washing machine",
+ "clip_goal": "Start a load of laundry",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "loc2_script5_seq2_rec1",
+ "draft_steps": [
+  "Put clothes into the washing machine",
+  "Open the cabinet",
+  "Take out the laundry detergent",
+  "Pour detergent into the washing machine",
+  "Put the detergent back into the cabinet",
+  "Close the washing machine lid",
+  "Set the controls to start the washing machine"
+ ],
+ "clip_start_sec": 40.0,
+ "clip_end_sec": 68.0,
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Load clothes into the washing machine",
+   "t0": 41.05,
+   "t1": 42.05,
+   "action_ids": [
+    "loc2_script5_seq2_rec1-n11"
+   ],
+   "method_e_goal_id": "E_g1",
+   "annotated_events": [
+    {
+     "id": "snd8",
+     "type": "sound",
+     "label": "clothes being picked up",
+     "object": "clothing",
+     "direction": "front (6 deg off forward)"
+    }
+   ]
+  },
+  {
+   "idx": 2,
+   "text": "Retrieve detergent, add it to the washer, and put it away",
+   "t0": 46.05,
+   "t1": 60.05,
+   "action_ids": [
+    "loc2_script5_seq2_rec1-n12",
+    "loc2_script5_seq2_rec1-n13",
+    "loc2_script5_seq2_rec1-n14",
+    "loc2_script5_seq2_rec1-n15"
+   ],
+   "method_e_goal_id": "E_g2",
+   "annotated_events": [
+    {
+     "id": "snd9",
+     "type": "sound",
+     "label": "cabinet opening",
+     "object": "cabinet",
+     "direction": "front (6 deg off forward)"
+    },
+    {
+     "id": "snd10",
+     "type": "sound",
+     "label": "item being picked up",
+     "object": "object",
+     "direction": "front (3 deg off forward)"
+    },
+    {
+     "id": "snd11",
+     "type": "sound",
+     "label": "lid being opened",
+     "object": "lid",
+     "direction": "front (3 deg off forward)"
+    },
+    {
+     "id": "snd12",
+     "type": "sound",
+     "label": "item being picked up",
+     "object": "object",
+     "direction": "front (27 deg off forward)"
+    },
+    {
+     "id": "snd13",
+     "type": "sound",
+     "label": "lid being closed",
+     "object": "lid",
+     "direction": "front (21 deg off forward)"
+    },
+    {
+     "id": "snd14",
+     "type": "sound",
+     "label": "cabinet closing",
+     "object": "cabinet",
+     "direction": "front (12 deg off forward)"
+    },
+    {
+     "id": "snd15",
+     "type": "sound",
+     "label": "item being moved",
+     "object": "item",
+     "direction": "front (9 deg off forward)"
+    },
+    {
+     "id": "snd16",
+     "type": "sound",
+     "label": "washing machine door close",
+     "object": "washing machine",
+     "direction": "front (21 deg off forward)"
+    }
+   ]
+  },
+  {
+   "idx": 3,
+   "text": "Close the washing machine and set the cycle to start",
+   "t0": 60.05,
+   "t1": 67.05,
+   "action_ids": [
+    "loc2_script5_seq2_rec1-n16",
+    "loc2_script5_seq2_rec1-n17",
+    "loc2_script5_seq2_rec1-n18"
+   ],
+   "method_e_goal_id": "E_g3",
+   "annotated_events": [
+    {
+     "id": "snd15",
+     "type": "sound",
+     "label": "item being moved",
+     "object": "item",
+     "direction": "front (9 deg off forward)"
+    },
+    {
+     "id": "snd16",
+     "type": "sound",
+     "label": "washing machine door close",
+     "object": "washing machine",
+     "direction": "front (21 deg off forward)"
+    },
+    {
+     "id": "snd17",
+     "type": "sound",
+     "label": "washing machine dial turn",
+     "object": "washing machine",
+     "direction": "front (9 deg off forward)"
+    },
+    {
+     "id": "snd18",
+     "type": "sound",
+     "label": "washing machine dial turn",
+     "object": "washing machine",
+     "direction": "front (6 deg off forward)"
+    },
+    {
+     "id": "snd19",
+     "type": "sound",
+     "label": "washing machine button press",
+     "object": "washing machine",
+     "direction": "front (3 deg off forward)"
+    }
+   ]
+  }
+ ],
+ "sound_cues": [],
+ "source": {
+  "method": "E_aea+audio_gap+enabling+video",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out_aea_video/loc2_script5_seq2_rec1__s1/merged.json"
+ }
+}

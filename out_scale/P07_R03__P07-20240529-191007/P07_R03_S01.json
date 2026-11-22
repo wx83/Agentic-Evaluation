@@ -1,0 +1,45 @@
+{
+ "overall_goal": "Transfer dried mushrooms from their packet into a glass jug",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Prepare the workspace and place the jug on the worktop",
+   "action_ids": [
+    "P07-20240529-191007-7",
+    "P07-20240529-191007-8",
+    "P07-20240529-191007-9",
+    "P07-20240529-191007-13"
+   ],
+   "rationale": "The person closes drawers and cupboards and places the jug and scales on the worktop to prepare for the task."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Open the packet of mushrooms and empty them into the jug",
+   "action_ids": [
+    "P07-20240529-191007-14",
+    "P07-20240529-191007-15",
+    "P07-20240529-191007-16",
+    "P07-20240529-191007-17",
+    "P07-20240529-191007-18",
+    "P07-20240529-191007-19"
+   ],
+   "rationale": "The person reads the packet, tears it open, and pours all the mushrooms into the glass jug."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Adjust the glass jug on the countertop",
+   "action_ids": [
+    "P07-20240529-191007-39",
+    "P07-20240529-191007-40",
+    "P07-20240529-191007-41",
+    "P07-20240529-191007-42"
+   ],
+   "rationale": "The person picks up, puts down, shakes, and turns the glass jug to adjust its position."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

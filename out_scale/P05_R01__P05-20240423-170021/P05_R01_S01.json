@@ -1,0 +1,33 @@
+{
+ "overall_goal": "Prepare a pan with oil and heat it on the cooker",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve a pan and pour oil into it",
+   "action_ids": [
+    "P05-20240423-170021-3",
+    "P05-20240423-170021-4",
+    "P05-20240423-170021-9",
+    "P05-20240423-170021-10"
+   ],
+   "rationale": "The person takes a pan and adds oil to it to prepare for cooking."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Place the pan on the cooker to heat",
+   "action_ids": [
+    "P05-20240423-170021-185",
+    "P05-20240423-170021-186"
+   ],
+   "rationale": "The person lifts the cooker lid and moves the pan onto the hot side of the cooker to heat the oil."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P05-20240423-170021-391",
+  "P05-20240423-170021-392"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

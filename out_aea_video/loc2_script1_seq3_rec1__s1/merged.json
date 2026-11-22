@@ -1,0 +1,128 @@
+{
+ "video_id": "loc2_script1_seq3_rec1",
+ "seg_id": "loc2_script1_seq3_rec1__s1",
+ "method": "E_aea+audio_gap+enabling+video",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "caption_corrections": [
+  {
+   "action_id": "loc2_script1_seq3_rec1-n24",
+   "original": "done placing",
+   "corrected": "placing skateboard on floor"
+  },
+  {
+   "action_id": "loc2_script1_seq3_rec1-n29",
+   "original": "Holding pillow",
+   "corrected": "moving pillow"
+  },
+  {
+   "action_id": "loc2_script1_seq3_rec1-n31",
+   "original": "Holding mop",
+   "corrected": "holding broom"
+  },
+  {
+   "action_id": "loc2_script1_seq3_rec1-n32",
+   "original": "Walking to shelf",
+   "corrected": "walking to TV stand"
+  }
+ ],
+ "merged_duplicates": [
+  {
+   "kept": "loc2_script1_seq3_rec1-n35",
+   "merged": [
+    "loc2_script1_seq3_rec1-n36",
+    "loc2_script1_seq3_rec1-n37"
+   ],
+   "narration": "Sweeping"
+  }
+ ],
+ "clip": {
+  "goal": "sweep the living room floor",
+  "steps": [
+   "Grab the broom",
+   "Sweep the floor",
+   "Move the floor pillow onto the couch",
+   "Continue sweeping the floor to gather dirt into a pile",
+   "Retrieve the dustpan and hand brush",
+   "Sweep the gathered dirt into the dustpan",
+   "Carry the cleaning tools away"
+  ],
+  "clip_start_sec": 102.0,
+  "clip_end_sec": 180.0,
+  "clip_start_device_sec": 808.306,
+  "clip_end_device_sec": 886.306,
+  "spatial_audio_score": 0.661
+ },
+ "device_offset_s": 706.306,
+ "audio_gaps": [],
+ "cues_shown": [
+  "snd9",
+  "snd10"
+ ],
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Get the broom and walk to the living room",
+   "action_ids": [
+    "loc2_script1_seq3_rec1-n25"
+   ],
+   "segment": "loc2_script1_seq3_rec1__s1",
+   "segment_summary": "sweep the living room floor",
+   "segment_overall_goal": "Sweep the living room floor and collect the dust",
+   "model_goal_id": "e1",
+   "start_s": 103.05,
+   "end_s": 120.05,
+   "n_actions": 1,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Sweep the floor, moving pillows out of the way",
+   "action_ids": [
+    "loc2_script1_seq3_rec1-n26",
+    "loc2_script1_seq3_rec1-n27",
+    "loc2_script1_seq3_rec1-n28",
+    "loc2_script1_seq3_rec1-n29",
+    "loc2_script1_seq3_rec1-n30",
+    "loc2_script1_seq3_rec1-n31"
+   ],
+   "segment": "loc2_script1_seq3_rec1__s1",
+   "segment_summary": "sweep the living room floor",
+   "segment_overall_goal": "Sweep the living room floor and collect the dust",
+   "model_goal_id": "e2",
+   "start_s": 120.05,
+   "end_s": 153.05,
+   "n_actions": 6,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g3",
+   "description": "Get the dustpan and brush and sweep the dust into the dustpan",
+   "action_ids": [
+    "loc2_script1_seq3_rec1-n32",
+    "loc2_script1_seq3_rec1-n33",
+    "loc2_script1_seq3_rec1-n34",
+    "loc2_script1_seq3_rec1-n35"
+   ],
+   "segment": "loc2_script1_seq3_rec1__s1",
+   "segment_summary": "sweep the living room floor",
+   "segment_overall_goal": "Sweep the living room floor and collect the dust",
+   "model_goal_id": "e3",
+   "start_s": 161.05,
+   "end_s": 176.05,
+   "n_actions": 4,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [
+  "loc2_script1_seq3_rec1-n24",
+  "loc2_script1_seq3_rec1-n38"
+ ],
+ "window_validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "verification_status": "candidate (provisional, not verified)"
+}

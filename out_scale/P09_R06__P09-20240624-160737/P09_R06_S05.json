@@ -1,0 +1,31 @@
+{
+ "overall_goal": "Drizzle oil over the skewers",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve oil and salt from the cupboard",
+   "action_ids": [
+    "P09-20240624-160737-128",
+    "P09-20240624-160737-129",
+    "P09-20240624-160737-130",
+    "P09-20240624-160737-131",
+    "P09-20240624-160737-132"
+   ],
+   "rationale": "The person retrieves the bottles of oil and salt from the cupboard and places the oil on the counter."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Uncap the oil and drizzle it over the skewers",
+   "action_ids": [
+    "P09-20240624-160737-265",
+    "P09-20240624-160737-266"
+   ],
+   "rationale": "The person opens the bottle of oil and drizzles it over the skewers."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

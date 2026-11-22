@@ -1,0 +1,47 @@
+{
+ "overall_goal": "Add parsley to the risotto, stir it, and taste it",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Add parsley to the risotto",
+   "action_ids": [
+    "P07-20240529-194518-535",
+    "P07-20240529-194518-536",
+    "P07-20240529-194518-537",
+    "P07-20240529-194518-538"
+   ],
+   "rationale": "The person picks up handfuls of parsley and sprinkles them over the ingredients in the frying pan."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Stir the risotto",
+   "action_ids": [
+    "P07-20240529-194518-539",
+    "P07-20240529-194518-540",
+    "P07-20240529-194518-541",
+    "P07-20240529-194518-542"
+   ],
+   "rationale": "The person uses a wooden spatula to stir the ingredients in the frying pan and then sets the spatula down."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Taste the risotto and put the spoon in the dishwasher",
+   "action_ids": [
+    "P07-20240529-194518-543",
+    "P07-20240529-194518-544",
+    "P07-20240529-194518-545",
+    "P07-20240529-194518-546",
+    "P07-20240529-194518-547",
+    "P07-20240529-194518-548"
+   ],
+   "rationale": "The person retrieves a teaspoon, tastes the risotto, and places the used spoon into the dishwasher."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P07-20240529-194518-534"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

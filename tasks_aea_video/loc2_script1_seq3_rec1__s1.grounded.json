@@ -1,0 +1,98 @@
+{
+ "task_id": "loc2_script1_seq3_rec1__s1",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person picks up the broom.",
+   "skills": [
+    "action_recognition",
+    "object_recognition"
+   ],
+   "source_ids": [],
+   "matched": false,
+   "miss_kind": "unmatched_wording"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person moves the pillows off the floor.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 134.05,
+   "t1": 137.05,
+   "record": "caption:loc2_script1_seq3_rec1-n27",
+   "record_text": "Moving pillow",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person sweeps the floor with the broom.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 120.05,
+   "t1": 134.05,
+   "record": "caption:loc2_script1_seq3_rec1-n26",
+   "record_text": "Sweeping floor",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person picks up the dustpan and brush.",
+   "skills": [
+    "action_recognition",
+    "object_recognition"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 162.05,
+   "t1": 163.05,
+   "record": "caption:loc2_script1_seq3_rec1-n33",
+   "record_text": "Grabbing dustpan",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e2",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person sweeps the dust into the dustpan using the brush.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd11"
+   ],
+   "matched": true,
+   "t0": 167.05,
+   "t1": 176.05,
+   "record": "caption:loc2_script1_seq3_rec1-n35",
+   "record_text": "Sweeping",
+   "score": 1.0,
+   "via": "caption"
+  }
+ ],
+ "n_events": 5,
+ "n_matched": 4,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 1
+}

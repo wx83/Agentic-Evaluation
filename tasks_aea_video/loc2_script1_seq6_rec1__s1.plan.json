@@ -1,0 +1,301 @@
+{
+ "task_id": "loc2_script1_seq6_rec1__s1",
+ "prompt_hash": "df89dc55d1",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-11T02:48:12",
+ "input": {
+  "task_id": "loc2_script1_seq6_rec1__s1",
+  "goal": "Fetch drinks from the fridge and place them on the table",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Walk to the fridge, open it, and take out three drinks",
+    "annotated_events": [
+     {
+      "id": "snd30",
+      "type": "sound",
+      "label": "opening refrigerator",
+      "object": "refrigerator",
+      "direction": "front (15 deg off forward)"
+     },
+     {
+      "id": "snd31",
+      "type": "sound",
+      "label": "Refrigerator door opens",
+      "object": "refrigerator",
+      "direction": "front (3 deg off forward)"
+     },
+     {
+      "id": "snd32",
+      "type": "sound",
+      "label": "Soda can being removed from refrigerator",
+      "object": "soda can",
+      "direction": "front (6 deg off forward)"
+     },
+     {
+      "id": "snd33",
+      "type": "sound",
+      "label": "Soda can being removed from refrigerator",
+      "object": "soda can",
+      "direction": "front (9 deg off forward)"
+     },
+     {
+      "id": "snd34",
+      "type": "sound",
+      "label": "Refrigerator door shuts",
+      "object": "refrigerator door",
+      "direction": "front (3 deg off forward)"
+     },
+     {
+      "id": "sp8",
+      "type": "speech",
+      "text": "To do."
+     },
+     {
+      "id": "sp9",
+      "type": "speech",
+      "text": "Set some of these."
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Walk to the living room and place the drinks on the table",
+    "annotated_events": [
+     {
+      "id": "snd35",
+      "type": "sound",
+      "label": "can dropping onto table",
+      "object": "can",
+      "direction": "front (3 deg off forward)"
+     },
+     {
+      "id": "snd36",
+      "type": "sound",
+      "label": "can dropping onto table",
+      "object": "can",
+      "direction": "front (6 deg off forward)"
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 2
+ },
+ "plan": {
+  "task_id": "loc2_script1_seq6_rec1__s1",
+  "goal": "Fetch drinks from the fridge and place them on the table",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The refrigerator door is opened.",
+      "objects": [
+       "refrigerator door"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the refrigerator is closed: the drinks cannot be taken out",
+      "source_ids": [
+       "snd30",
+       "snd31"
+      ],
+      "enables": "s1e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "Soda cans are taken out of the refrigerator.",
+      "objects": [
+       "soda can",
+       "refrigerator"
+      ],
+      "verbs": [
+       "take"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the drinks are retrieved from the fridge",
+      "source_ids": [
+       "snd32",
+       "snd33"
+      ]
+     },
+     {
+      "event_id": "s1e3",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The refrigerator door is shut.",
+      "objects": [
+       "refrigerator door"
+      ],
+      "verbs": [
+       "shut"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the refrigerator is closed after use",
+      "source_ids": [
+       "snd34"
+      ]
+     }
+    ],
+    "irrelevant": "walking to the fridge is not an event; the speech is a remark to oneself"
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "placement",
+      "description": "A soda can is placed on the table.",
+      "objects": [
+       "soda can",
+       "table"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding",
+       "sound_anchored_spatial_near"
+      ],
+      "relevance": "a drink is placed at its destination",
+      "source_ids": [
+       "snd35"
+      ]
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "placement",
+      "description": "Another soda can is placed on the table.",
+      "objects": [
+       "soda can",
+       "table"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding",
+       "sound_anchored_spatial_near"
+      ],
+      "relevance": "another drink is placed at its destination",
+      "source_ids": [
+       "snd36"
+      ]
+     }
+    ],
+    "irrelevant": "walking to the living room is not an event"
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e1"
+    ],
+    "ask": "where the first soda can placed on the table came from",
+    "answer_hint": "the soda cans were taken out of the refrigerator"
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e2"
+    ],
+    "ask": "where the second soda can placed on the table came from",
+    "answer_hint": "the soda cans were taken out of the refrigerator"
+   },
+   {
+    "rel_id": "r3",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s1e3",
+     "s2e1"
+    ],
+    "ask": "what the state of the refrigerator door is when the first soda can is placed on the table",
+    "answer_hint": "the refrigerator door was shut after taking the cans out"
+   },
+   {
+    "rel_id": "r4",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s1e3",
+     "s2e2"
+    ],
+    "ask": "what the state of the refrigerator door is when the second soda can is placed on the table",
+    "answer_hint": "the refrigerator door was shut after taking the cans out"
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "the drinks have been retrieved, so the person must decide where to place them"
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "the drinks have been placed on the table, completing the task"
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2388,
+  "tok_out": 5448,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 4816,
+ "prompt_variant": "aea"
+}

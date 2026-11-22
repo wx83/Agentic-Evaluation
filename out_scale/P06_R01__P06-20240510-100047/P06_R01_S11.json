@@ -1,0 +1,29 @@
+{
+ "overall_goal": "Cook the pancake evenly and transfer it to a plate",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Press the pancake in the pan to cook it evenly",
+   "action_ids": [
+    "P06-20240510-100047-2",
+    "P06-20240510-100047-3"
+   ],
+   "rationale": "The person prepares the spatula and presses the pancake to ensure it cooks evenly."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Transfer the cooked pancake from the pan to a plate",
+   "action_ids": [
+    "P06-20240510-100047-4",
+    "P06-20240510-100047-5",
+    "P06-20240510-100047-6"
+   ],
+   "rationale": "The person picks up the pancake with the spatula and places it onto a plate."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

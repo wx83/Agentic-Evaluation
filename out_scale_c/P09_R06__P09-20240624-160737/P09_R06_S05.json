@@ -1,0 +1,57 @@
+{
+ "overall_goal": "Season the meat and drizzle the skewers with oil",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve oil and salt from the cupboard",
+   "action_ids": [
+    "P09-20240624-160737-126",
+    "P09-20240624-160737-127",
+    "P09-20240624-160737-128",
+    "P09-20240624-160737-129",
+    "P09-20240624-160737-130",
+    "P09-20240624-160737-131",
+    "P09-20240624-160737-132"
+   ],
+   "rationale": "The person walks to the cupboard, opens it, and takes out bottles of oil and salt, placing the oil on the counter."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Season the meat with salt",
+   "action_ids": [
+    "P09-20240624-160737-133",
+    "P09-20240624-160737-134"
+   ],
+   "rationale": "The person uncaps the salt bottle and sprinkles salt over the meat."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Drizzle oil over the skewers",
+   "action_ids": [
+    "P09-20240624-160737-264",
+    "P09-20240624-160737-265",
+    "P09-20240624-160737-266",
+    "P09-20240624-160737-267",
+    "P09-20240624-160737-268"
+   ],
+   "rationale": "The person picks up the oil bottle, uncaps it, drizzles oil over the skewers, and then recaps and sets the bottle down."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Adjust the skewers and parchment paper on the baking tray",
+   "action_ids": [
+    "P09-20240624-160737-269",
+    "P09-20240624-160737-270"
+   ],
+   "rationale": "The person adjusts the placement of the skewers on the tray and tears off excess parchment paper."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P09-20240624-160737-124",
+  "P09-20240624-160737-125"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

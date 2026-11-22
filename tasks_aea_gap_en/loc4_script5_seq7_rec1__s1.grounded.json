@@ -1,0 +1,132 @@
+{
+ "task_id": "loc4_script5_seq7_rec1__s1",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person writes on the paper with a pen.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd14"
+   ],
+   "matched": true,
+   "t0": 60.05,
+   "t1": 61.05,
+   "record": "caption:loc4_script5_seq7_rec1-n14",
+   "record_text": "writing",
+   "score": 1.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person opens the refrigerator door.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd15"
+   ],
+   "matched": true,
+   "t0": 63.05,
+   "t1": 64.05,
+   "record": "caption:loc4_script5_seq7_rec1-n16",
+   "record_text": "opening refrigerator",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person opens the refrigerator drawer.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd16"
+   ],
+   "matched": true,
+   "t0": 63.05,
+   "t1": 64.05,
+   "record": "caption:loc4_script5_seq7_rec1-n16",
+   "record_text": "opening refrigerator",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e3",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person closes the refrigerator drawer.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd17"
+   ],
+   "matched": true,
+   "t0": 68.05,
+   "t1": 69.05,
+   "record": "caption:loc4_script5_seq7_rec1-n18",
+   "record_text": "closing refrigerator",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e4",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person closes the refrigerator door.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd18"
+   ],
+   "matched": true,
+   "t0": 68.05,
+   "t1": 69.05,
+   "record": "caption:loc4_script5_seq7_rec1-n18",
+   "record_text": "closing refrigerator",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person writes on the paper with a pen to add items.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd19"
+   ],
+   "matched": true,
+   "t0": 90.05,
+   "t1": 93.05,
+   "record": "caption:loc4_script5_seq7_rec1-n21",
+   "record_text": "Writing on paper",
+   "score": 4.0,
+   "via": "caption"
+  }
+ ],
+ "n_events": 6,
+ "n_matched": 6,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 1
+}

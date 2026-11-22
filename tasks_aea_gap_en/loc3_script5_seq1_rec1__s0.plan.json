@@ -1,0 +1,252 @@
+{
+ "task_id": "loc3_script5_seq1_rec1__s0",
+ "prompt_hash": "921ca3351c",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-10T00:06:54",
+ "input": {
+  "task_id": "loc3_script5_seq1_rec1__s0",
+  "goal": "Unpack items from a backpack onto the bed",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Reach into the backpack and retrieve clothes",
+    "annotated_events": [
+     {
+      "id": "snd7",
+      "type": "sound",
+      "label": "Rustling",
+      "object": "Clothing"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Place and sort the clothes on the bed"
+   },
+   {
+    "idx": 3,
+    "text": "Retrieve glasses and place them on the bed"
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 3
+ },
+ "plan": {
+  "task_id": "loc3_script5_seq1_rec1__s0",
+  "goal": "Unpack items from a backpack onto the bed",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer unzips and opens the backpack.",
+      "objects": [
+       "backpack"
+      ],
+      "verbs": [
+       "unzip",
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the backpack is closed: the clothes cannot be taken out",
+      "source_ids": [],
+      "enables": "s1e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer pulls clothes out of the backpack, making a rustling sound.",
+      "objects": [
+       "clothes",
+       "backpack"
+      ],
+      "verbs": [
+       "pull",
+       "retrieve"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "moves the clothes from the backpack to the wearer's hands",
+      "source_ids": [
+       "snd7"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "placement",
+      "description": "The wearer puts the clothes down onto the bed.",
+      "objects": [
+       "clothes",
+       "bed"
+      ],
+      "verbs": [
+       "put",
+       "place"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "spatial_near"
+      ],
+      "relevance": "transfers the clothes to their destination",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The wearer sorts and arranges the clothes on the bed.",
+      "objects": [
+       "clothes",
+       "bed"
+      ],
+      "verbs": [
+       "sort",
+       "arrange"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "organizes the unpacked clothes to make space",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The wearer takes a pair of glasses out of the backpack.",
+      "objects": [
+       "glasses",
+       "backpack"
+      ],
+      "verbs": [
+       "take",
+       "retrieve"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "moves the glasses from the backpack to the wearer's hands",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "placement",
+      "description": "The wearer places the glasses onto the bed.",
+      "objects": [
+       "glasses",
+       "bed"
+      ],
+      "verbs": [
+       "place",
+       "put"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "spatial_near"
+      ],
+      "relevance": "transfers the glasses to their destination",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e1"
+    ],
+    "ask": "How did the wearer get the clothes that are being placed on the bed?",
+    "answer_hint": "The wearer retrieved them from the backpack in the previous step."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e2",
+     "s3e2"
+    ],
+    "ask": "Why is there organized space on the bed to place the glasses?",
+    "answer_hint": "The wearer sorted and arranged the clothes on the bed previously."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": false,
+    "why": "Placing the clothes on the bed is the immediate and necessary continuation of retrieving them from the backpack."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The wearer must decide which specific item to unpack next from the backpack after finishing with the clothes."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "The wearer must decide whether to continue unpacking more items or if the unpacking task is complete."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2077,
+  "tok_out": 4039,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 4799,
+ "prompt_variant": "aea"
+}

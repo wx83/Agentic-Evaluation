@@ -1,0 +1,256 @@
+{
+ "overall_goal": "Prepare the ingredients by slicing the onion, slitting the green chillies, and peeling and chopping the ginger and garlic",
+ "goals": [
+  {
+   "goal_id": "g1",
+   "description": "Retrieve a chopping board and a knife",
+   "action_ids": [
+    "P04-20240415-175615-11",
+    "P04-20240415-175615-12",
+    "P04-20240415-175615-13",
+    "P04-20240415-175615-14",
+    "P04-20240415-175615-15",
+    "P04-20240415-175615-16",
+    "P04-20240415-175615-17",
+    "P04-20240415-175615-18"
+   ],
+   "rationale": "The person opens the drawers and cabinets to get a plastic chopping board and a knife for preparing the ingredients."
+  },
+  {
+   "goal_id": "g2",
+   "description": "Gather garlic, ginger, and an onion from the produce rack",
+   "action_ids": [
+    "P04-20240415-175615-61",
+    "P04-20240415-175615-62",
+    "P04-20240415-175615-63",
+    "P04-20240415-175615-64",
+    "P04-20240415-175615-65",
+    "P04-20240415-175615-66",
+    "P04-20240415-175615-67",
+    "P04-20240415-175615-68"
+   ],
+   "rationale": "The person collects a head of garlic, a piece of ginger, and a brown onion from the produce rack and places them on the chopping board."
+  },
+  {
+   "goal_id": "g3",
+   "description": "Gather green peas and chillies from the refrigerator",
+   "action_ids": [
+    "P04-20240415-175615-69",
+    "P04-20240415-175615-70",
+    "P04-20240415-175615-71",
+    "P04-20240415-175615-72",
+    "P04-20240415-175615-73",
+    "P04-20240415-175615-74",
+    "P04-20240415-175615-75",
+    "P04-20240415-175615-76",
+    "P04-20240415-175615-77",
+    "P04-20240415-175615-78",
+    "P04-20240415-175615-79",
+    "P04-20240415-175615-80",
+    "P04-20240415-175615-81"
+   ],
+   "rationale": "The person opens the refrigerator to take out a container of green peas and some chillies, placing them on the chopping board."
+  },
+  {
+   "goal_id": "g4",
+   "description": "Peel the skin off the ginger",
+   "action_ids": [
+    "P04-20240415-175615-283",
+    "P04-20240415-175615-284",
+    "P04-20240415-175615-285",
+    "P04-20240415-175615-286",
+    "P04-20240415-175615-287",
+    "P04-20240415-175615-288",
+    "P04-20240415-175615-289",
+    "P04-20240415-175615-290",
+    "P04-20240415-175615-291",
+    "P04-20240415-175615-292",
+    "P04-20240415-175615-293"
+   ],
+   "rationale": "The person uses the knife to carefully slice and peel away the skin from the piece of ginger."
+  },
+  {
+   "goal_id": "g5",
+   "description": "Make longitudinal cuts along the ginger",
+   "action_ids": [
+    "P04-20240415-175615-294",
+    "P04-20240415-175615-295",
+    "P04-20240415-175615-296",
+    "P04-20240415-175615-297",
+    "P04-20240415-175615-298",
+    "P04-20240415-175615-299",
+    "P04-20240415-175615-300",
+    "P04-20240415-175615-301",
+    "P04-20240415-175615-302",
+    "P04-20240415-175615-303",
+    "P04-20240415-175615-304",
+    "P04-20240415-175615-305",
+    "P04-20240415-175615-306",
+    "P04-20240415-175615-307",
+    "P04-20240415-175615-308",
+    "P04-20240415-175615-309",
+    "P04-20240415-175615-310",
+    "P04-20240415-175615-311",
+    "P04-20240415-175615-312",
+    "P04-20240415-175615-313",
+    "P04-20240415-175615-314"
+   ],
+   "rationale": "The person slices the ginger lengthwise multiple times to prepare it for finer chopping, scraping the board as needed."
+  },
+  {
+   "goal_id": "g6",
+   "description": "Slice the ginger into smaller pieces",
+   "action_ids": [
+    "P04-20240415-175615-315",
+    "P04-20240415-175615-316",
+    "P04-20240415-175615-317",
+    "P04-20240415-175615-318",
+    "P04-20240415-175615-319",
+    "P04-20240415-175615-320",
+    "P04-20240415-175615-321",
+    "P04-20240415-175615-322",
+    "P04-20240415-175615-323",
+    "P04-20240415-175615-324",
+    "P04-20240415-175615-325",
+    "P04-20240415-175615-326",
+    "P04-20240415-175615-327",
+    "P04-20240415-175615-328",
+    "P04-20240415-175615-329",
+    "P04-20240415-175615-330",
+    "P04-20240415-175615-331",
+    "P04-20240415-175615-332"
+   ],
+   "rationale": "The person cuts across the longitudinal slices to finely chop the ginger, then transfers the pieces to the wooden board."
+  },
+  {
+   "goal_id": "g7",
+   "description": "Dispose of the peeled ginger skin",
+   "action_ids": [
+    "P04-20240415-175615-333",
+    "P04-20240415-175615-334",
+    "P04-20240415-175615-335",
+    "P04-20240415-175615-336",
+    "P04-20240415-175615-337"
+   ],
+   "rationale": "The person picks up the plastic chopping board and tips the ginger skin into the rubbish bin."
+  },
+  {
+   "goal_id": "g8",
+   "description": "Cut the ends off the onion and slice it in half",
+   "action_ids": [
+    "P04-20240415-175615-338",
+    "P04-20240415-175615-339",
+    "P04-20240415-175615-340",
+    "P04-20240415-175615-341",
+    "P04-20240415-175615-342",
+    "P04-20240415-175615-343",
+    "P04-20240415-175615-344",
+    "P04-20240415-175615-345",
+    "P04-20240415-175615-346",
+    "P04-20240415-175615-347"
+   ],
+   "rationale": "The person trims both ends of the brown onion and then cuts it down the middle into two halves."
+  },
+  {
+   "goal_id": "g9",
+   "description": "Peel the outer skin off the onion halves",
+   "action_ids": [
+    "P04-20240415-175615-348",
+    "P04-20240415-175615-349",
+    "P04-20240415-175615-350",
+    "P04-20240415-175615-351",
+    "P04-20240415-175615-352",
+    "P04-20240415-175615-353",
+    "P04-20240415-175615-354",
+    "P04-20240415-175615-355"
+   ],
+   "rationale": "The person uses their fingers to peel away and discard the dry outer layers of skin from both onion halves."
+  },
+  {
+   "goal_id": "g10",
+   "description": "Slice the onion halves",
+   "action_ids": [
+    "P04-20240415-175615-356",
+    "P04-20240415-175615-357",
+    "P04-20240415-175615-358",
+    "P04-20240415-175615-359",
+    "P04-20240415-175615-360",
+    "P04-20240415-175615-361"
+   ],
+   "rationale": "The person thinly slices each half of the onion from one end to the other."
+  },
+  {
+   "goal_id": "g11",
+   "description": "Trim and slit the green chillies",
+   "action_ids": [
+    "P04-20240415-175615-362",
+    "P04-20240415-175615-363",
+    "P04-20240415-175615-364",
+    "P04-20240415-175615-365",
+    "P04-20240415-175615-366",
+    "P04-20240415-175615-367",
+    "P04-20240415-175615-368",
+    "P04-20240415-175615-369",
+    "P04-20240415-175615-370",
+    "P04-20240415-175615-371",
+    "P04-20240415-175615-372"
+   ],
+   "rationale": "The person cuts off the stems of the green chillies and slices them lengthwise into strips."
+  },
+  {
+   "goal_id": "g12",
+   "description": "Separate and peel the garlic cloves",
+   "action_ids": [
+    "P04-20240415-175615-373",
+    "P04-20240415-175615-374",
+    "P04-20240415-175615-375",
+    "P04-20240415-175615-376",
+    "P04-20240415-175615-377",
+    "P04-20240415-175615-378",
+    "P04-20240415-175615-379",
+    "P04-20240415-175615-380",
+    "P04-20240415-175615-381",
+    "P04-20240415-175615-382",
+    "P04-20240415-175615-383",
+    "P04-20240415-175615-384",
+    "P04-20240415-175615-385",
+    "P04-20240415-175615-386",
+    "P04-20240415-175615-387"
+   ],
+   "rationale": "The person pulls individual cloves from the head of garlic and peels off their skins."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P04-20240415-175615-7",
+  "P04-20240415-175615-8",
+  "P04-20240415-175615-9",
+  "P04-20240415-175615-10",
+  "P04-20240415-175615-267",
+  "P04-20240415-175615-268",
+  "P04-20240415-175615-269",
+  "P04-20240415-175615-270",
+  "P04-20240415-175615-271",
+  "P04-20240415-175615-272",
+  "P04-20240415-175615-273",
+  "P04-20240415-175615-274",
+  "P04-20240415-175615-275",
+  "P04-20240415-175615-276",
+  "P04-20240415-175615-277",
+  "P04-20240415-175615-278",
+  "P04-20240415-175615-279",
+  "P04-20240415-175615-280",
+  "P04-20240415-175615-281",
+  "P04-20240415-175615-282",
+  "P04-20240415-175615-388",
+  "P04-20240415-175615-389",
+  "P04-20240415-175615-390",
+  "P04-20240415-175615-391",
+  "P04-20240415-175615-392",
+  "P04-20240415-175615-393",
+  "P04-20240415-175615-394"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

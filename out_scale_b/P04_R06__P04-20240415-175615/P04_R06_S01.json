@@ -1,0 +1,22 @@
+{
+ "overall_goal": "Fetch basmati rice and set it aside on the countertop",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve the bag of basmati rice from the cabinet and place it on the countertop",
+   "action_ids": [
+    "P04-20240415-175615-57",
+    "P04-20240415-175615-58",
+    "P04-20240415-175615-59"
+   ],
+   "rationale": "The person takes the rice from the cabinet, inspects it, and sets it on the counter."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P04-20240415-175615-60"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

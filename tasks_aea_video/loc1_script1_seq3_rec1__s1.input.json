@@ -1,0 +1,104 @@
+{
+ "task_id": "loc1_script1_seq3_rec1__s1",
+ "goal": "Wind the cord and store the vacuum cleaner in the closet",
+ "clip_goal": "Wind the cord and put away the vacuum cleaner",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "loc1_script1_seq3_rec1",
+ "draft_steps": [
+  "Untangle the vacuum cord",
+  "Wind the cord around the vacuum hooks",
+  "Wheel the vacuum to the closet",
+  "Open the closet door",
+  "Place the vacuum inside the closet"
+ ],
+ "clip_start_sec": 138.0,
+ "clip_end_sec": 179.0,
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Wind the vacuum cleaner cord",
+   "t0": 139.05,
+   "t1": 154.05,
+   "action_ids": [
+    "loc1_script1_seq3_rec1-n21",
+    "loc1_script1_seq3_rec1-n22",
+    "loc1_script1_seq3_rec1-n23",
+    "loc1_script1_seq3_rec1-n24",
+    "loc1_script1_seq3_rec1-n25",
+    "loc1_script1_seq3_rec1-n26",
+    "loc1_script1_seq3_rec1-n27",
+    "loc1_script1_seq3_rec1-n28",
+    "loc1_script1_seq3_rec1-n29",
+    "loc1_script1_seq3_rec1-n30"
+   ],
+   "method_e_goal_id": "E_g1",
+   "annotated_events": [
+    {
+     "id": "snd9",
+     "type": "sound",
+     "label": "Vacuum cleaner power up",
+     "object": "vacuum cleaner",
+     "direction": "behind (138 deg off forward)"
+    },
+    {
+     "id": "snd10",
+     "type": "sound",
+     "label": "zipper",
+     "object": "bag",
+     "direction": "side (78 deg off forward)"
+    }
+   ]
+  },
+  {
+   "idx": 2,
+   "text": "Move the vacuum cleaner to the closet",
+   "t0": 154.05,
+   "t1": 167.05,
+   "action_ids": [
+    "loc1_script1_seq3_rec1-n31",
+    "loc1_script1_seq3_rec1-n32",
+    "loc1_script1_seq3_rec1-n33",
+    "loc1_script1_seq3_rec1-n34"
+   ],
+   "method_e_goal_id": "E_g2",
+   "annotated_events": [
+    {
+     "id": "snd11",
+     "type": "sound",
+     "label": "vacuum cleaner",
+     "object": "vacuum cleaner",
+     "direction": "front (15 deg off forward)"
+    }
+   ]
+  },
+  {
+   "idx": 3,
+   "text": "Open the closet, put the vacuum cleaner inside, and close the door",
+   "t0": 167.05,
+   "t1": 179.05,
+   "action_ids": [
+    "loc1_script1_seq3_rec1-n35",
+    "loc1_script1_seq3_rec1-n36",
+    "loc1_script1_seq3_rec1-n37",
+    "loc1_script1_seq3_rec1-n38",
+    "loc1_script1_seq3_rec1-n39"
+   ],
+   "method_e_goal_id": "E_g3",
+   "annotated_events": [
+    {
+     "id": "snd12",
+     "type": "sound",
+     "label": "vacuum cleaner",
+     "object": "vacuum cleaner",
+     "direction": "front (9 deg off forward)"
+    }
+   ]
+  }
+ ],
+ "sound_cues": [],
+ "source": {
+  "method": "E_aea+audio_gap+enabling+video",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out_aea_video/loc1_script1_seq3_rec1__s1/merged.json"
+ }
+}

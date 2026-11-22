@@ -1,0 +1,55 @@
+{
+ "overall_goal": "Add yoghurt, garlic and ginger paste to the saucepan and stir",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Get a fresh spoon and open the yoghurt container",
+   "action_ids": [
+    "P09-20240623-120359-203-3",
+    "P09-20240623-120359-203-4",
+    "P09-20240623-120359-203-5",
+    "P09-20240623-120359-203-6",
+    "P09-20240623-120359-203-7",
+    "P09-20240623-120359-203-8",
+    "P09-20240623-120359-203-9",
+    "P09-20240623-120359-203-10",
+    "P09-20240623-120359-203-11",
+    "P09-20240623-120359-203-12",
+    "P09-20240623-120359-204"
+   ],
+   "rationale": "The person finishes stirring, puts away the used spoon, gets a fresh spoon from the drawer, and opens the yoghurt container."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Add yoghurt to the saucepan",
+   "action_ids": [
+    "P09-20240623-120359-246",
+    "P09-20240623-120359-247",
+    "P09-20240623-120359-248",
+    "P09-20240623-120359-249"
+   ],
+   "rationale": "The person picks up the yoghurt container and spoon, walks to the hob, and adds yoghurt to the saucepan."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Add garlic and ginger paste to the saucepan and stir",
+   "action_ids": [
+    "P09-20240623-120359-273-3",
+    "P09-20240623-120359-277",
+    "P09-20240623-120359-276-3",
+    "P09-20240623-120359-277-1",
+    "P09-20240623-120359-277-2",
+    "P09-20240623-120359-277-3",
+    "P09-20240623-120359-277-7",
+    "P09-20240623-120359-277-8",
+    "P09-20240623-120359-277-9"
+   ],
+   "rationale": "The person scoops garlic and ginger paste from a jar, adds it to the saucepan, and stirs the contents."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

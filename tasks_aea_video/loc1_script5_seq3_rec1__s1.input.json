@@ -1,0 +1,65 @@
+{
+ "task_id": "loc1_script5_seq3_rec1__s1",
+ "goal": "Store a charger in a nightstand drawer",
+ "clip_goal": "Put away a charger",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "loc1_script5_seq3_rec1",
+ "draft_steps": [
+  "Unplug the charger and gather the cable.",
+  "Open the nightstand drawer.",
+  "Place the charger in the drawer.",
+  "Close the drawer."
+ ],
+ "clip_start_sec": 90.0,
+ "clip_end_sec": 104.0,
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Unplug the charger from the wall outlet.",
+   "t0": 91.05,
+   "t1": 94.05,
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n29"
+   ],
+   "method_e_goal_id": "E_g1",
+   "annotated_events": [
+    {
+     "id": "snd13",
+     "type": "sound",
+     "label": "Unplugging power cord",
+     "object": "Power cord",
+     "direction": "front (15 deg off forward)"
+    }
+   ]
+  },
+  {
+   "idx": 2,
+   "text": "Walk to the nightstand, open the drawer, place the charger inside, and close it.",
+   "t0": 97.05,
+   "t1": 103.05,
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n31",
+    "loc1_script5_seq3_rec1-n32",
+    "loc1_script5_seq3_rec1-n33",
+    "loc1_script5_seq3_rec1-n34",
+    "loc1_script5_seq3_rec1-n35"
+   ],
+   "method_e_goal_id": "E_g2",
+   "annotated_events": [
+    {
+     "id": "snd14",
+     "type": "sound",
+     "label": "Opening drawer",
+     "object": "Drawer",
+     "direction": "side (51 deg off forward)"
+    }
+   ]
+  }
+ ],
+ "sound_cues": [],
+ "source": {
+  "method": "E_aea+audio_gap+enabling+video",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out_aea_video/loc1_script5_seq3_rec1__s1/merged.json"
+ }
+}

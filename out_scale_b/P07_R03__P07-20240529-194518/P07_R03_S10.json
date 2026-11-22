@@ -1,0 +1,47 @@
+{
+ "overall_goal": "Stir the mushrooms in the frying pan",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Approach the stove and begin stirring the mushrooms",
+   "action_ids": [
+    "P07-20240529-194518-1",
+    "P07-20240529-194518-2",
+    "P07-20240529-194518-3"
+   ],
+   "rationale": "The person walks to the stove, picks up a spatula, and starts stirring and shaking the mushrooms in the pan."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Return a fallen mushroom piece to the pan and continue stirring",
+   "action_ids": [
+    "P07-20240529-194518-4",
+    "P07-20240529-194518-5",
+    "P07-20240529-194518-6",
+    "P07-20240529-194518-7",
+    "P07-20240529-194518-8",
+    "P07-20240529-194518-9",
+    "P07-20240529-194518-10",
+    "P07-20240529-194518-11"
+   ],
+   "rationale": "The person picks up a piece of mushroom that fell onto the hob, places it back into the pan, and resumes stirring and shaking the pan to prevent burning."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Check the hob setting and finish stirring",
+   "action_ids": [
+    "P07-20240529-194518-12",
+    "P07-20240529-194518-13",
+    "P07-20240529-194518-14"
+   ],
+   "rationale": "The person lifts the pan to check the heat setting underneath, gives the mushrooms a final shake, and puts the spatula down."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P07-20240529-194518-15"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

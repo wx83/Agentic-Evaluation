@@ -1,0 +1,59 @@
+{
+ "overall_goal": "Take the pan out of the oven, stir the curry, and return it to the oven to cook further",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Put on an oven glove and take the hot pan out of the oven",
+   "action_ids": [
+    "P05-20240423-175745-2",
+    "P05-20240423-175745-3",
+    "P05-20240423-175745-4",
+    "P05-20240423-175745-5",
+    "P05-20240423-175745-6",
+    "P05-20240423-175745-7",
+    "P05-20240423-175745-8"
+   ],
+   "rationale": "The person puts on an oven glove to safely remove the hot pan from the bottom oven and places it on the cooker."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Remove the lid, stir and taste the curry",
+   "action_ids": [
+    "P05-20240423-175745-9",
+    "P05-20240423-175745-10",
+    "P05-20240423-175745-11",
+    "P05-20240423-175745-12",
+    "P05-20240423-175745-13",
+    "P05-20240423-175745-14",
+    "P05-20240423-175745-15",
+    "P05-20240423-175745-16",
+    "P05-20240423-175745-17",
+    "P05-20240423-175745-18",
+    "P05-20240423-175745-19",
+    "P05-20240423-175745-20",
+    "P05-20240423-175745-21"
+   ],
+   "rationale": "The person removes the lid, stirs the curry to mix in caramelized bits and break up tomatoes, and tastes it."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Put the lid back on and place the pan into the top oven",
+   "action_ids": [
+    "P05-20240423-175745-22",
+    "P05-20240423-175745-23",
+    "P05-20240423-175745-24",
+    "P05-20240423-175745-25",
+    "P05-20240423-175745-26",
+    "P05-20240423-175745-27"
+   ],
+   "rationale": "The person replaces the lid and safely transfers the hot pan into the top oven to continue cooking."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P05-20240423-175745-1"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

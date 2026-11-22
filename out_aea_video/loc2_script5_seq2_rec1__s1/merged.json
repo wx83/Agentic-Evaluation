@@ -1,0 +1,89 @@
+{
+ "video_id": "loc2_script5_seq2_rec1",
+ "seg_id": "loc2_script5_seq2_rec1__s1",
+ "method": "E_aea+audio_gap+enabling+video",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "caption_corrections": [],
+ "merged_duplicates": [],
+ "clip": {
+  "goal": "Start a load of laundry",
+  "steps": [
+   "Put clothes into the washing machine",
+   "Open the cabinet",
+   "Take out the laundry detergent",
+   "Pour detergent into the washing machine",
+   "Put the detergent back into the cabinet",
+   "Close the washing machine lid",
+   "Set the controls to start the washing machine"
+  ],
+  "clip_start_sec": 40.0,
+  "clip_end_sec": 68.0,
+  "clip_start_device_sec": 956.304,
+  "clip_end_device_sec": 984.304,
+  "spatial_audio_score": 0.119
+ },
+ "device_offset_s": 916.304,
+ "audio_gaps": [],
+ "cues_shown": [],
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Load clothes into the washing machine",
+   "action_ids": [
+    "loc2_script5_seq2_rec1-n11"
+   ],
+   "segment": "loc2_script5_seq2_rec1__s1",
+   "segment_summary": "Start a load of laundry",
+   "segment_overall_goal": "Load and start the washing machine",
+   "model_goal_id": "e1",
+   "start_s": 41.05,
+   "end_s": 42.05,
+   "n_actions": 1,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Retrieve detergent, add it to the washer, and put it away",
+   "action_ids": [
+    "loc2_script5_seq2_rec1-n12",
+    "loc2_script5_seq2_rec1-n13",
+    "loc2_script5_seq2_rec1-n14",
+    "loc2_script5_seq2_rec1-n15"
+   ],
+   "segment": "loc2_script5_seq2_rec1__s1",
+   "segment_summary": "Start a load of laundry",
+   "segment_overall_goal": "Load and start the washing machine",
+   "model_goal_id": "e2",
+   "start_s": 46.05,
+   "end_s": 60.05,
+   "n_actions": 4,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g3",
+   "description": "Close the washing machine and set the cycle to start",
+   "action_ids": [
+    "loc2_script5_seq2_rec1-n16",
+    "loc2_script5_seq2_rec1-n17",
+    "loc2_script5_seq2_rec1-n18"
+   ],
+   "segment": "loc2_script5_seq2_rec1__s1",
+   "segment_summary": "Start a load of laundry",
+   "segment_overall_goal": "Load and start the washing machine",
+   "model_goal_id": "e3",
+   "start_s": 60.05,
+   "end_s": 67.05,
+   "n_actions": 3,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [],
+ "window_validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "verification_status": "candidate (provisional, not verified)"
+}

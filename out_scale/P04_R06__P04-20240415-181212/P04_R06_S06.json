@@ -1,0 +1,107 @@
+{
+ "overall_goal": "Add water, lemon juice, and basmati rice to the pressure cooker and mix well",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve the measuring jug and empty the tumbler of rice grains",
+   "action_ids": [
+    "P04-20240415-181212-157",
+    "P04-20240415-181212-158",
+    "P04-20240415-181212-159",
+    "P04-20240415-181212-160",
+    "P04-20240415-181212-161",
+    "P04-20240415-181212-162",
+    "P04-20240415-181212-163"
+   ],
+   "rationale": "The person gets the measuring jug from the cabinet and shakes out leftover rice grains from the tumbler to prepare for measuring water."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Fill the measuring jug with water from the water cooler using the tumbler",
+   "action_ids": [
+    "P04-20240415-181212-164",
+    "P04-20240415-181212-165",
+    "P04-20240415-181212-166",
+    "P04-20240415-181212-169",
+    "P04-20240415-181212-170",
+    "P04-20240415-181212-171",
+    "P04-20240415-181212-172",
+    "P04-20240415-181212-173",
+    "P04-20240415-181212-174",
+    "P04-20240415-181212-175",
+    "P04-20240415-181212-176",
+    "P04-20240415-181212-177",
+    "P04-20240415-181212-178",
+    "P04-20240415-181212-179",
+    "P04-20240415-181212-180",
+    "P04-20240415-181212-181",
+    "P04-20240415-181212-182",
+    "P04-20240415-181212-183",
+    "P04-20240415-181212-184",
+    "P04-20240415-181212-185"
+   ],
+   "rationale": "The person repeatedly fills the tumbler from the water cooler and pours it into the measuring jug until the desired amount of water is reached."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Pour the measured water into the pressure cooker and stir",
+   "action_ids": [
+    "P04-20240415-181212-430",
+    "P04-20240415-181212-431",
+    "P04-20240415-181212-432",
+    "P04-20240415-181212-433",
+    "P04-20240415-181212-436",
+    "P04-20240415-181212-437"
+   ],
+   "rationale": "The person transfers the measured water into the pressure cooker and stirs the contents with a wooden spatula."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Remove seeds from the lemon and squeeze its juice into the pressure cooker",
+   "action_ids": [
+    "P04-20240415-181212-439",
+    "P04-20240415-181212-440",
+    "P04-20240415-181212-441",
+    "P04-20240415-181212-442",
+    "P04-20240415-181212-443",
+    "P04-20240415-181212-444",
+    "P04-20240415-181212-445",
+    "P04-20240415-181212-446",
+    "P04-20240415-181212-447"
+   ],
+   "rationale": "The person removes a seed from the lemon slice and squeezes the juice into a spoon before adding it to the pressure cooker."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Stir the contents of the pressure cooker and adjust the heat",
+   "action_ids": [
+    "P04-20240415-181212-462",
+    "P04-20240415-181212-463",
+    "P04-20240415-181212-464",
+    "P04-20240415-181212-465",
+    "P04-20240415-181212-466"
+   ],
+   "rationale": "The person stirs the mixture in the pressure cooker and uses the electric hob's interface to adjust the cooking temperature."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Add the basmati rice to the pressure cooker and mix it with the masala",
+   "action_ids": [
+    "P04-20240415-181212-469",
+    "P04-20240415-181212-474",
+    "P04-20240415-181212-476",
+    "P04-20240415-181212-477",
+    "P04-20240415-181212-480",
+    "P04-20240415-181212-481",
+    "P04-20240415-181212-482",
+    "P04-20240415-181212-483"
+   ],
+   "rationale": "The person adds the drained basmati rice to the pressure cooker, adjusts the heat, and gently stirs to coat the rice evenly with the masala."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

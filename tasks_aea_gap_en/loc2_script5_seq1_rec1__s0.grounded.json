@@ -1,0 +1,109 @@
+{
+ "task_id": "loc2_script5_seq1_rec1__s0",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The front door is opened.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd0"
+   ],
+   "matched": true,
+   "t0": 5.05,
+   "t1": 6.05,
+   "record": "caption:loc2_script5_seq1_rec1-n1",
+   "record_text": "Opening door",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The luggage is rolled into the house.",
+   "skills": [
+    "action_recognition",
+    "sound_movement_binding"
+   ],
+   "source_ids": [
+    "snd1",
+    "snd2"
+   ],
+   "matched": true,
+   "t0": 13.05,
+   "t1": 14.05,
+   "record": "caption:loc2_script5_seq1_rec1-n3",
+   "record_text": "Pulling luggage",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "placement",
+   "description": "The luggage is set down in the bedroom.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 27.05,
+   "t1": 28.05,
+   "record": "caption:loc2_script5_seq1_rec1-n6",
+   "record_text": "Setting down luggage",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The suitcase is opened.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd3"
+   ],
+   "matched": true,
+   "t0": 34.05,
+   "t1": 35.05,
+   "record": "caption:loc2_script5_seq1_rec1-n8",
+   "record_text": "opening suitcase",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e2",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "Fabric items are grabbed and taken out of the suitcase.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding",
+    "event_object_role"
+   ],
+   "source_ids": [
+    "snd4",
+    "snd5"
+   ],
+   "matched": true,
+   "t0": 35.24,
+   "t1": 36.01,
+   "record": "sound:snd4",
+   "via": "sound_via_source"
+  }
+ ],
+ "n_events": 5,
+ "n_matched": 5,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 2
+}

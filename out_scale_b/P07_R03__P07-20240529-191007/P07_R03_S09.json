@@ -1,0 +1,49 @@
+{
+ "overall_goal": "Weigh the correct amount of risotto rice.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve the jar of rice and check the recipe.",
+   "action_ids": [
+    "P07-20240529-191007-485",
+    "P07-20240529-191007-486",
+    "P07-20240529-191007-487",
+    "P07-20240529-191007-488",
+    "P07-20240529-191007-489",
+    "P07-20240529-191007-490"
+   ],
+   "rationale": "The person prepares an empty bowl, gets the rice from the cupboard, checks the recipe, and opens the jar."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Set up the digital scales and pour rice into the bowl.",
+   "action_ids": [
+    "P07-20240529-191007-491",
+    "P07-20240529-191007-492",
+    "P07-20240529-191007-493",
+    "P07-20240529-191007-494",
+    "P07-20240529-191007-495"
+   ],
+   "rationale": "The person turns on the scales, tares the bowl, and pours rice from the jar into the bowl."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Remove excess rice to reach the correct weight and close the jar.",
+   "action_ids": [
+    "P07-20240529-191007-496",
+    "P07-20240529-191007-497",
+    "P07-20240529-191007-498",
+    "P07-20240529-191007-499",
+    "P07-20240529-191007-500"
+   ],
+   "rationale": "The person gets a spoon to scoop excess rice back into the jar until the measurement is correct, then closes the jar."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P07-20240529-191007-484"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

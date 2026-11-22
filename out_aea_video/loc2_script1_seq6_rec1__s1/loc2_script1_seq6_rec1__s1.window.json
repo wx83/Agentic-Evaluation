@@ -1,0 +1,53 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc2_script1_seq6_rec1\nClip loc2_script1_seq6_rec1__s1\nSummary: Task clip: Fetch drinks from the fridge and place them on the table\n\nNarrations in this clip (9):\nloc2_script1_seq6_rec1-n33 [3.05-4.05s] walks to the refrigerator\nloc2_script1_seq6_rec1-n34 [3.05-4.05s] opens refrigerator\nloc2_script1_seq6_rec1-n35 [7.05-8.05s] opening fridge\nloc2_script1_seq6_rec1-n36 [9.05-10.05s] opening fridge\nloc2_script1_seq6_rec1-n37 [13.05-15.05s] taking drinks\nloc2_script1_seq6_rec1-n38 [22.05-23.05s] walking\nloc2_script1_seq6_rec1-n39 [24.05-25.05s] walking\nloc2_script1_seq6_rec1-n40 [26.05-27.05s] walking\nloc2_script1_seq6_rec1-n41 [30.05-31.05s] placing drinks\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".\n\nThe video of this clip is attached; narration times are seconds from the start of the attached video. The narrations are automatic captions and can be wrong (wrong object or place, or the wrong direction, e.g. \"takes out\" when the person puts in). Treat the video as the ground truth:\n- write every subgoal description from what the video shows, not from a narration the video contradicts;\n- for every narration the video contradicts, add {{\"action_id\": \"...\", \"corrected\": \"<what actually happens, in the same short caption style>\"}} to \"caption_corrections\" (an empty list if none);\n- still put every action_id exactly once in a goal or in unrelated_action_ids.",
+ "response": {
+  "overall_goal": "Fetch drinks from the fridge and place them on the table",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Walk to the fridge, open it, and take out three drinks",
+    "action_ids": [
+     "loc2_script1_seq6_rec1-n33",
+     "loc2_script1_seq6_rec1-n34",
+     "loc2_script1_seq6_rec1-n35",
+     "loc2_script1_seq6_rec1-n36",
+     "loc2_script1_seq6_rec1-n37"
+    ],
+    "rationale": "The person walks to the fridge, opens the door, and retrieves three cans."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Walk to the living room and place the drinks on the table",
+    "action_ids": [
+     "loc2_script1_seq6_rec1-n38",
+     "loc2_script1_seq6_rec1-n39",
+     "loc2_script1_seq6_rec1-n40",
+     "loc2_script1_seq6_rec1-n41"
+    ],
+    "rationale": "The person carries the drinks to the living room and sets them down on the coffee table."
+   }
+  ],
+  "caption_corrections": [
+   {
+    "action_id": "loc2_script1_seq6_rec1-n35",
+    "corrected": "taking a drink"
+   },
+   {
+    "action_id": "loc2_script1_seq6_rec1-n36",
+    "corrected": "taking a drink"
+   },
+   {
+    "action_id": "loc2_script1_seq6_rec1-n40",
+    "corrected": "placing a drink"
+   }
+  ],
+  "unassigned_action_ids": [],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ },
+ "video": "loc2_script1_seq6_rec1__s1.video.mp4",
+ "video_start_s": 113.0
+}

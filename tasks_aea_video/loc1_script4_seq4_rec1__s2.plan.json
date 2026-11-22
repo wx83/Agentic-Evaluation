@@ -1,0 +1,431 @@
+{
+ "task_id": "loc1_script4_seq4_rec1__s2",
+ "prompt_hash": "cb7e52421d",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-11T02:47:12",
+ "input": {
+  "task_id": "loc1_script4_seq4_rec1__s2",
+  "goal": "Season the eggs with various spices from the cabinet",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Open the cabinet, take out the salt, and season the eggs.",
+    "annotated_events": [
+     {
+      "id": "snd12",
+      "type": "sound",
+      "label": "Cabinet opening",
+      "object": "Cabinet",
+      "direction": "front (9 deg off forward)"
+     },
+     {
+      "id": "sp7",
+      "type": "speech",
+      "text": "Okay, we also"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Return the salt, take out the pepper, open it, and season the eggs.",
+    "annotated_events": [
+     {
+      "id": "snd13",
+      "type": "sound",
+      "label": "Cabinet closing",
+      "object": "Cabinet",
+      "direction": "side (117 deg off forward)"
+     },
+     {
+      "id": "snd14",
+      "type": "sound",
+      "label": "Cabinet opening",
+      "object": "Cabinet",
+      "direction": "front (27 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 3,
+    "text": "Return the pepper, take out chili flakes, and close the cabinet.",
+    "annotated_events": [
+     {
+      "id": "snd15",
+      "type": "sound",
+      "label": "Cabinet closing",
+      "object": "Cabinet",
+      "direction": "behind (159 deg off forward)"
+     },
+     {
+      "id": "snd16",
+      "type": "sound",
+      "label": "Cabinet opening",
+      "object": "Cabinet",
+      "direction": "front (39 deg off forward)"
+     },
+     {
+      "id": "snd17",
+      "type": "sound",
+      "label": "Cabinet closing",
+      "object": "Cabinet",
+      "direction": "front (21 deg off forward)"
+     },
+     {
+      "id": "snd18",
+      "type": "sound",
+      "label": "cabinet opening",
+      "object": "cabinet",
+      "direction": "front (3 deg off forward)"
+     },
+     {
+      "id": "snd19",
+      "type": "sound",
+      "label": "pulling out spices",
+      "object": "spice rack",
+      "direction": "front (9 deg off forward)"
+     },
+     {
+      "id": "snd20",
+      "type": "sound",
+      "label": "cabinet closing",
+      "object": "cabinet",
+      "direction": "front (12 deg off forward)"
+     },
+     {
+      "id": "sp8",
+      "type": "speech",
+      "text": "put some chili flakes on."
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 3
+ },
+ "plan": {
+  "task_id": "loc1_script4_seq4_rec1__s2",
+  "goal": "Season the eggs with various spices from the cabinet",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer opens the cabinet door.",
+      "objects": [
+       "cabinet door"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the cabinet is closed: the salt cannot be taken out",
+      "source_ids": [
+       "snd12"
+      ],
+      "enables": "s1e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer takes the salt from the cabinet.",
+      "objects": [
+       "salt",
+       "cabinet"
+      ],
+      "verbs": [
+       "take"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the salt is needed to season the eggs",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e3",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer seasons the eggs with the salt.",
+      "objects": [
+       "salt",
+       "eggs"
+      ],
+      "verbs": [
+       "season"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the eggs must be seasoned with salt",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "placement",
+      "description": "The wearer places the salt back into the cabinet.",
+      "objects": [
+       "salt",
+       "cabinet"
+      ],
+      "verbs": [
+       "place",
+       "return"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the salt must be put away after use",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The wearer takes the pepper from the cabinet.",
+      "objects": [
+       "pepper",
+       "cabinet"
+      ],
+      "verbs": [
+       "take"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the pepper is needed to season the eggs",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e3",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The wearer opens the pepper container.",
+      "objects": [
+       "pepper container"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the pepper container is closed: the pepper cannot be sprinkled",
+      "source_ids": [],
+      "enables": "s2e4",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s2e4",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The wearer seasons the eggs with the pepper.",
+      "objects": [
+       "pepper",
+       "eggs"
+      ],
+      "verbs": [
+       "season"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the eggs must be seasoned with pepper",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "placement",
+      "description": "The wearer places the pepper back into the cabinet.",
+      "objects": [
+       "pepper",
+       "cabinet"
+      ],
+      "verbs": [
+       "place",
+       "return"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the pepper must be put away after use",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The wearer pulls the chili flakes from the spice rack in the cabinet.",
+      "objects": [
+       "chili flakes",
+       "spice rack",
+       "cabinet"
+      ],
+      "verbs": [
+       "take",
+       "pull"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the chili flakes are needed to season the eggs",
+      "source_ids": [
+       "snd19"
+      ]
+     },
+     {
+      "event_id": "s3e3",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The wearer closes the cabinet door.",
+      "objects": [
+       "cabinet door"
+      ],
+      "verbs": [
+       "close"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the cabinet must be closed after getting the spices",
+      "source_ids": [
+       "snd20"
+      ]
+     },
+     {
+      "event_id": "s3e4",
+      "sub_goal": 3,
+      "type": "speech",
+      "description": "The wearer says they will put some chili flakes on.",
+      "objects": [
+       "chili flakes"
+      ],
+      "verbs": [
+       "say"
+      ],
+      "skills": [],
+      "relevance": "the wearer announces the next seasoning step",
+      "source_ids": [
+       "sp8"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e1"
+    ],
+    "ask": "Why is the wearer able to place the salt in the cabinet?",
+    "answer_hint": "The wearer took the salt out of the cabinet earlier."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e2",
+     "s3e1"
+    ],
+    "ask": "Why is the wearer able to place the pepper in the cabinet?",
+    "answer_hint": "The wearer took the pepper out of the cabinet earlier."
+   },
+   {
+    "rel_id": "r3",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s2e3",
+     "s3e1"
+    ],
+    "ask": "Is the pepper container open or closed when the wearer returns it to the cabinet?",
+    "answer_hint": "The wearer opened the pepper container to season the eggs and did not close it."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The wearer must decide which spice to use next after the salt."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The wearer must decide which spice to use next after the pepper."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "The wearer must decide that the eggs are fully seasoned and the task is complete."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2490,
+  "tok_out": 5110,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 7417,
+ "prompt_variant": "aea"
+}

@@ -1,0 +1,225 @@
+{
+ "task_id": "loc2_script1_seq6_rec1__s0",
+ "prompt_hash": "7dcdd5f80f",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-11T02:48:55",
+ "input": {
+  "task_id": "loc2_script1_seq6_rec1__s0",
+  "goal": "Portion pretzels into bowls",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Pour pretzels into the bowls",
+    "annotated_events": [
+     {
+      "id": "snd22",
+      "type": "sound",
+      "label": "pouring",
+      "object": "pretzels",
+      "direction": "front (12 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Pick up the filled bowls"
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 2
+ },
+ "plan": {
+  "task_id": "loc2_script1_seq6_rec1__s0",
+  "goal": "Portion pretzels into bowls",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer positions a bag of pretzels over the empty bowls.",
+      "objects": [
+       "bag",
+       "pretzels",
+       "bowl"
+      ],
+      "verbs": [
+       "position",
+       "hold"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "prepares to pour the pretzels into the bowls",
+      "source_ids": [],
+      "enables": "s1e2",
+      "enabling_kind": "setup"
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer pours pretzels from the bag into the bowls.",
+      "objects": [
+       "pretzels",
+       "bag",
+       "bowl"
+      ],
+      "verbs": [
+       "pour"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the pretzels are transferred into the bowls",
+      "source_ids": [
+       "snd22"
+      ]
+     },
+     {
+      "event_id": "s1e3",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer stops pouring and lifts the bag away from the bowls.",
+      "objects": [
+       "bag",
+       "bowl"
+      ],
+      "verbs": [
+       "stop",
+       "lift"
+      ],
+      "skills": [
+       "action_recognition"
+      ],
+      "relevance": "ends the pouring action",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The wearer reaches for the bowls filled with pretzels.",
+      "objects": [
+       "bowl",
+       "pretzels"
+      ],
+      "verbs": [
+       "reach"
+      ],
+      "skills": [
+       "action_recognition"
+      ],
+      "relevance": "prepares to pick up the bowls",
+      "source_ids": [],
+      "enables": "s2e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The wearer picks up the filled bowls.",
+      "objects": [
+       "bowl",
+       "pretzels"
+      ],
+      "verbs": [
+       "pick"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the bowls are collected after being filled",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e2"
+    ],
+    "ask": "What is inside the bowls when they are picked up?",
+    "answer_hint": "Pretzels were poured into the bowls in the previous step."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e3",
+     "s2e1"
+    ],
+    "ask": "Why does the wearer reach for the bowls at this moment?",
+    "answer_hint": "The pouring was completed and the bag was moved away."
+   },
+   {
+    "rel_id": "r3",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e1"
+    ],
+    "ask": "Why are the bowls ready to be reached for?",
+    "answer_hint": "The pretzels have been poured into them."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The wearer finishes pouring the pretzels and decides to pick up the bowls to move them."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The bowls are picked up, completing the portioning task."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2063,
+  "tok_out": 2809,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 3979,
+ "prompt_variant": "aea"
+}

@@ -1,0 +1,88 @@
+{
+ "video_id": "loc4_script5_seq7_rec1",
+ "seg_id": "loc4_script5_seq7_rec1__s1",
+ "method": "E_aea+audio_gap+enabling",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "clip": {
+  "goal": "Update a grocery list",
+  "steps": [
+   "Move to the counter and start writing the list",
+   "Walk to and open the refrigerator",
+   "Inspect the contents of the refrigerator",
+   "Close the refrigerator",
+   "Return to the counter and continue writing the list"
+  ],
+  "clip_start_sec": 51.0,
+  "clip_end_sec": 107.0,
+  "clip_start_device_sec": 1708.326,
+  "clip_end_device_sec": 1764.326,
+  "spatial_audio_score": 0.198
+ },
+ "device_offset_s": 1657.326,
+ "audio_gaps": [],
+ "cues_shown": [],
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Move to the counter and start writing the grocery list",
+   "action_ids": [
+    "loc4_script5_seq7_rec1-n12",
+    "loc4_script5_seq7_rec1-n13",
+    "loc4_script5_seq7_rec1-n14"
+   ],
+   "segment": "loc4_script5_seq7_rec1__s1",
+   "segment_summary": "Update a grocery list",
+   "segment_overall_goal": "Update a grocery list by checking the refrigerator",
+   "model_goal_id": "e1",
+   "start_s": 52.05,
+   "end_s": 61.05,
+   "n_actions": 3,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Walk to the refrigerator and check its contents",
+   "action_ids": [
+    "loc4_script5_seq7_rec1-n15",
+    "loc4_script5_seq7_rec1-n16",
+    "loc4_script5_seq7_rec1-n17",
+    "loc4_script5_seq7_rec1-n18"
+   ],
+   "segment": "loc4_script5_seq7_rec1__s1",
+   "segment_summary": "Update a grocery list",
+   "segment_overall_goal": "Update a grocery list by checking the refrigerator",
+   "model_goal_id": "e2",
+   "start_s": 62.05,
+   "end_s": 69.05,
+   "n_actions": 4,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g3",
+   "description": "Walk back and continue writing the grocery list",
+   "action_ids": [
+    "loc4_script5_seq7_rec1-n19",
+    "loc4_script5_seq7_rec1-n20",
+    "loc4_script5_seq7_rec1-n21",
+    "loc4_script5_seq7_rec1-n22"
+   ],
+   "segment": "loc4_script5_seq7_rec1__s1",
+   "segment_summary": "Update a grocery list",
+   "segment_overall_goal": "Update a grocery list by checking the refrigerator",
+   "model_goal_id": "e3",
+   "start_s": 70.05,
+   "end_s": 106.05,
+   "n_actions": 4,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [],
+ "window_validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "verification_status": "candidate (provisional, not verified)"
+}

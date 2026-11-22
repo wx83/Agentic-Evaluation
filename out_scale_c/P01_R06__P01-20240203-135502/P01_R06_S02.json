@@ -1,0 +1,275 @@
+{
+ "overall_goal": "Puree the hot carrot soup in batches until smooth, then stir in the spice mix and freshly chopped coriander.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Turn off the hob, lift the lid off the hot soup, and clear the workspace.",
+   "action_ids": [
+    "P01-20240203-135502-679",
+    "P01-20240203-135502-680",
+    "P01-20240203-135502-681",
+    "P01-20240203-135502-682",
+    "P01-20240203-135502-683"
+   ],
+   "rationale": "The hob is turned off and the lid is removed to prepare the hot soup for blending, while items on the counter are moved to create space."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Unbox, assemble, and plug in the hand blender.",
+   "action_ids": [
+    "P01-20240203-135502-684",
+    "P01-20240203-135502-685",
+    "P01-20240203-135502-686",
+    "P01-20240203-135502-687",
+    "P01-20240203-135502-688",
+    "P01-20240203-135502-689",
+    "P01-20240203-135502-690",
+    "P01-20240203-135502-691",
+    "P01-20240203-135502-692",
+    "P01-20240203-135502-693"
+   ],
+   "rationale": "The hand blender is taken out of its box, its parts are connected, and it is plugged into the socket to prepare for pureeing."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Carefully move the hot pot of soup to a closer burner and start pureeing it with the hand blender.",
+   "action_ids": [
+    "P01-20240203-135502-694",
+    "P01-20240203-135502-695",
+    "P01-20240203-135502-696",
+    "P01-20240203-135502-697",
+    "P01-20240203-135502-698",
+    "P01-20240203-135502-699",
+    "P01-20240203-135502-700",
+    "P01-20240203-135502-701",
+    "P01-20240203-135502-702",
+    "P01-20240203-135502-703",
+    "P01-20240203-135502-704",
+    "P01-20240203-135502-705",
+    "P01-20240203-135502-706",
+    "P01-20240203-135502-707",
+    "P01-20240203-135502-708",
+    "P01-20240203-135502-709"
+   ],
+   "rationale": "The hot pot is moved closer to the blender while keeping it on the hob for safety, and the blender is repeatedly dipped and turned on to begin pureeing the carrots."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Continue pureeing the soup in batches until it becomes a smooth mixture.",
+   "action_ids": [
+    "P01-20240203-135502-710",
+    "P01-20240203-135502-711",
+    "P01-20240203-135502-712",
+    "P01-20240203-135502-713",
+    "P01-20240203-135502-714",
+    "P01-20240203-135502-715",
+    "P01-20240203-135502-716",
+    "P01-20240203-135502-717",
+    "P01-20240203-135502-718",
+    "P01-20240203-135502-719",
+    "P01-20240203-135502-720",
+    "P01-20240203-135502-721",
+    "P01-20240203-135502-722",
+    "P01-20240203-135502-723",
+    "P01-20240203-135502-724",
+    "P01-20240203-135502-725",
+    "P01-20240203-135502-726",
+    "P01-20240203-135502-727"
+   ],
+   "rationale": "The blender is moved around the pot in circular motions, turning it on and off to ensure all carrot pieces are fully blended."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Measure and add spice mix to the soup.",
+   "action_ids": [
+    "P01-20240203-135502-728",
+    "P01-20240203-135502-729",
+    "P01-20240203-135502-730",
+    "P01-20240203-135502-731",
+    "P01-20240203-135502-732",
+    "P01-20240203-135502-733",
+    "P01-20240203-135502-734",
+    "P01-20240203-135502-735",
+    "P01-20240203-135502-736"
+   ],
+   "rationale": "A jar of spice is retrieved, measured into its lid to avoid adding too much, and poured into the soup to season it."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Stir and blend the spice mix into the soup.",
+   "action_ids": [
+    "P01-20240203-135502-737",
+    "P01-20240203-135502-738",
+    "P01-20240203-135502-739",
+    "P01-20240203-135502-740",
+    "P01-20240203-135502-741",
+    "P01-20240203-135502-742",
+    "P01-20240203-135502-743",
+    "P01-20240203-135502-744",
+    "P01-20240203-135502-745",
+    "P01-20240203-135502-746"
+   ],
+   "rationale": "The blender is used first as a spoon to stir the spice, and then turned on to fully mix the seasoning into the soup."
+  },
+  {
+   "goal_id": "e7",
+   "description": "Get a teaspoon, blow on the hot soup to cool it, and taste it to check the seasoning.",
+   "action_ids": [
+    "P01-20240203-135502-747",
+    "P01-20240203-135502-748",
+    "P01-20240203-135502-749",
+    "P01-20240203-135502-751",
+    "P01-20240203-135502-750",
+    "P01-20240203-135502-752",
+    "P01-20240203-135502-753",
+    "P01-20240203-135502-754",
+    "P01-20240203-135502-755",
+    "P01-20240203-135502-756"
+   ],
+   "rationale": "A teaspoon is retrieved to scoop a sample of the soup, which is cooled down before tasting to safely check the flavor."
+  },
+  {
+   "goal_id": "e8",
+   "description": "Blend the soup again to ensure a completely smooth mixture.",
+   "action_ids": [
+    "P01-20240203-135502-757",
+    "P01-20240203-135502-758",
+    "P01-20240203-135502-759",
+    "P01-20240203-135502-760"
+   ],
+   "rationale": "The blender is turned on and moved in circular motions to finish pureeing the soup after tasting."
+  },
+  {
+   "goal_id": "e9",
+   "description": "Retrieve the fresh coriander and a chopping board.",
+   "action_ids": [
+    "P01-20240203-135502-761",
+    "P01-20240203-135502-762",
+    "P01-20240203-135502-763",
+    "P01-20240203-135502-765",
+    "P01-20240203-135502-767",
+    "P01-20240203-135502-768",
+    "P01-20240203-135502-769",
+    "P01-20240203-135502-770",
+    "P01-20240203-135502-771",
+    "P01-20240203-135502-772",
+    "P01-20240203-135502-773"
+   ],
+   "rationale": "A bag of coriander is taken from the counter and checked, and a chopping board is prepared for cutting the herbs."
+  },
+  {
+   "goal_id": "e10",
+   "description": "Get a strainer and place the fresh coriander in it.",
+   "action_ids": [
+    "P01-20240203-135502-774",
+    "P01-20240203-135502-775",
+    "P01-20240203-135502-776",
+    "P01-20240203-135502-777",
+    "P01-20240203-135502-778",
+    "P01-20240203-135502-781",
+    "P01-20240203-135502-779",
+    "P01-20240203-135502-782",
+    "P01-20240203-135502-780",
+    "P01-20240203-135502-783"
+   ],
+   "rationale": "A strainer is retrieved from the lower cupboard and handfuls of coriander are placed inside it for washing."
+  },
+  {
+   "goal_id": "e11",
+   "description": "Wash the coriander and separate the leaves from the stems.",
+   "action_ids": [
+    "P01-20240203-135502-784",
+    "P01-20240203-135502-785",
+    "P01-20240203-135502-786",
+    "P01-20240203-135502-787",
+    "P01-20240203-135502-788",
+    "P01-20240203-135502-789",
+    "P01-20240203-135502-790",
+    "P01-20240203-135502-791",
+    "P01-20240203-135502-792",
+    "P01-20240203-135502-793",
+    "P01-20240203-135502-794",
+    "P01-20240203-135502-795",
+    "P01-20240203-135502-796",
+    "P01-20240203-135502-797"
+   ],
+   "rationale": "The coriander is rinsed under the tap, shaken to remove excess water, and the leaves are picked off the stems onto the chopping board."
+  },
+  {
+   "goal_id": "e12",
+   "description": "Dry hands and coarsely chop the fresh coriander leaves.",
+   "action_ids": [
+    "P01-20240203-135502-798",
+    "P01-20240203-135502-799",
+    "P01-20240203-135502-800",
+    "P01-20240203-135502-801",
+    "P01-20240203-135502-802",
+    "P01-20240203-135502-803",
+    "P01-20240203-135502-804",
+    "P01-20240203-135502-805",
+    "P01-20240203-135502-806",
+    "P01-20240203-135502-807"
+   ],
+   "rationale": "After drying wet hands, a knife is retrieved to chop the coriander leaves into smaller pieces on the board."
+  },
+  {
+   "goal_id": "e13",
+   "description": "Blend the soup briefly, unplug the blender, and disassemble it.",
+   "action_ids": [
+    "P01-20240203-135502-808",
+    "P01-20240203-135502-809",
+    "P01-20240203-135502-810",
+    "P01-20240203-135502-811",
+    "P01-20240203-135502-812",
+    "P01-20240203-135502-813",
+    "P01-20240203-135502-814",
+    "P01-20240203-135502-815",
+    "P01-20240203-135502-816",
+    "P01-20240203-135502-817",
+    "P01-20240203-135502-818",
+    "P01-20240203-135502-819"
+   ],
+   "rationale": "The blender is used one last time before being unplugged, separated into pieces, and the dirty part is placed in the sink."
+  },
+  {
+   "goal_id": "e14",
+   "description": "Add the chopped coriander to the soup and stir it in.",
+   "action_ids": [
+    "P01-20240203-135502-821",
+    "P01-20240203-135502-820",
+    "P01-20240203-135502-822",
+    "P01-20240203-135502-823",
+    "P01-20240203-135502-824",
+    "P01-20240203-135502-825",
+    "P01-20240203-135502-826",
+    "P01-20240203-135502-827",
+    "P01-20240203-135502-828",
+    "P01-20240203-135502-829"
+   ],
+   "rationale": "The freshly chopped coriander is slid from the chopping board into the pot and mixed into the soup using a spatula."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P01-20240203-135502-675",
+  "P01-20240203-135502-676",
+  "P01-20240203-135502-677",
+  "P01-20240203-135502-678",
+  "P01-20240203-135502-764",
+  "P01-20240203-135502-766",
+  "P01-20240203-135502-830",
+  "P01-20240203-135502-831",
+  "P01-20240203-135502-832",
+  "P01-20240203-135502-833",
+  "P01-20240203-135502-834",
+  "P01-20240203-135502-835",
+  "P01-20240203-135502-836",
+  "P01-20240203-135502-837",
+  "P01-20240203-135502-838",
+  "P01-20240203-135502-839",
+  "P01-20240203-135502-840"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

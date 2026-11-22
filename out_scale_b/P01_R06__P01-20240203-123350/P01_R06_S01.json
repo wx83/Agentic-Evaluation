@@ -1,0 +1,179 @@
+{
+ "overall_goal": "Peel carrots and add chicken stock to the pan to simmer",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Check the pan and cover it to continue cooking",
+   "action_ids": [
+    "P01-20240203-123350-368",
+    "P01-20240203-123350-369",
+    "P01-20240203-123350-370",
+    "P01-20240203-123350-371"
+   ],
+   "rationale": "The person manages the cooking pans by handling the spoon and covering the pan with a lid."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Clear the workspace to prepare for peeling carrots",
+   "action_ids": [
+    "P01-20240203-123350-372",
+    "P01-20240203-123350-373",
+    "P01-20240203-123350-374",
+    "P01-20240203-123350-375",
+    "P01-20240203-123350-376"
+   ],
+   "rationale": "The person moves unrelated items like garlic peel, salt, and oranges away from the active working area."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Gather a carrot and a tupperware container for the peels",
+   "action_ids": [
+    "P01-20240203-123350-377",
+    "P01-20240203-123350-378",
+    "P01-20240203-123350-379",
+    "P01-20240203-123350-380",
+    "P01-20240203-123350-381",
+    "P01-20240203-123350-382",
+    "P01-20240203-123350-383",
+    "P01-20240203-123350-384",
+    "P01-20240203-123350-385",
+    "P01-20240203-123350-386"
+   ],
+   "rationale": "The person retrieves a carrot from the bag and searches the cupboards to find a tupperware to collect the peels."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Remove the protective plastic cover from the peeler and discard it",
+   "action_ids": [
+    "P01-20240203-123350-387",
+    "P01-20240203-123350-388",
+    "P01-20240203-123350-389",
+    "P01-20240203-123350-390",
+    "P01-20240203-123350-391",
+    "P01-20240203-123350-392",
+    "P01-20240203-123350-393",
+    "P01-20240203-123350-394",
+    "P01-20240203-123350-395",
+    "P01-20240203-123350-396",
+    "P01-20240203-123350-397",
+    "P01-20240203-123350-398",
+    "P01-20240203-123350-399",
+    "P01-20240203-123350-400",
+    "P01-20240203-123350-401"
+   ],
+   "rationale": "The person struggles to use the new peeler before realizing it has a plastic cover, which they then remove and throw away."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Peel the first four carrots into the tupperware",
+   "action_ids": [
+    "P01-20240203-123350-402",
+    "P01-20240203-123350-403",
+    "P01-20240203-123350-404",
+    "P01-20240203-123350-405",
+    "P01-20240203-123350-406",
+    "P01-20240203-123350-407",
+    "P01-20240203-123350-408",
+    "P01-20240203-123350-409",
+    "P01-20240203-123350-410",
+    "P01-20240203-123350-411",
+    "P01-20240203-123350-412",
+    "P01-20240203-123350-413"
+   ],
+   "rationale": "The person sequentially picks up and peels four carrots, letting the peels fall into the tupperware."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Peel the fifth, sixth, and seventh carrots",
+   "action_ids": [
+    "P01-20240203-123350-414",
+    "P01-20240203-123350-415",
+    "P01-20240203-123350-416",
+    "P01-20240203-123350-417",
+    "P01-20240203-123350-418",
+    "P01-20240203-123350-419",
+    "P01-20240203-123350-421",
+    "P01-20240203-123350-420",
+    "P01-20240203-123350-422",
+    "P01-20240203-123350-423",
+    "P01-20240203-123350-424",
+    "P01-20240203-123350-425",
+    "P01-20240203-123350-426",
+    "P01-20240203-123350-427",
+    "P01-20240203-123350-428"
+   ],
+   "rationale": "The person continues peeling more carrots, occasionally shaking the peeler to remove stuck peels and adjusting their grip for oddly shaped carrots."
+  },
+  {
+   "goal_id": "e7",
+   "description": "Hear sizzling, add chicken stock to the pan, stir, and cover it",
+   "action_ids": [
+    "P01-20240203-123350-429",
+    "P01-20240203-123350-430",
+    "P01-20240203-123350-431",
+    "P01-20240203-123350-432",
+    "P01-20240203-123350-433",
+    "P01-20240203-123350-434",
+    "P01-20240203-123350-435",
+    "P01-20240203-123350-436",
+    "P01-20240203-123350-437",
+    "P01-20240203-123350-438",
+    "P01-20240203-123350-439",
+    "P01-20240203-123350-440",
+    "P01-20240203-123350-441",
+    "P01-20240203-123350-442",
+    "P01-20240203-123350-443"
+   ],
+   "rationale": "Prompted by a sizzling sound, the person interrupts peeling to check the meat, pour in chicken stock, stir the contents, and cover the pan to simmer."
+  },
+  {
+   "goal_id": "e8",
+   "description": "Peel the remaining carrots",
+   "action_ids": [
+    "P01-20240203-123350-445",
+    "P01-20240203-123350-446",
+    "P01-20240203-123350-447",
+    "P01-20240203-123350-448",
+    "P01-20240203-123350-449",
+    "P01-20240203-123350-450",
+    "P01-20240203-123350-451",
+    "P01-20240203-123350-452",
+    "P01-20240203-123350-453",
+    "P01-20240203-123350-454",
+    "P01-20240203-123350-455",
+    "P01-20240203-123350-456",
+    "P01-20240203-123350-457",
+    "P01-20240203-123350-458",
+    "P01-20240203-123350-459",
+    "P01-20240203-123350-460"
+   ],
+   "rationale": "The person finishes peeling the last few carrots from the bag, including a very small piece."
+  },
+  {
+   "goal_id": "e9",
+   "description": "Dispose of the carrot peels into the food waste bin",
+   "action_ids": [
+    "P01-20240203-123350-461",
+    "P01-20240203-123350-462",
+    "P01-20240203-123350-463",
+    "P01-20240203-123350-464",
+    "P01-20240203-123350-465",
+    "P01-20240203-123350-466",
+    "P01-20240203-123350-467",
+    "P01-20240203-123350-468",
+    "P01-20240203-123350-469",
+    "P01-20240203-123350-470",
+    "P01-20240203-123350-471"
+   ],
+   "rationale": "The person cleans the peeler and their hands, then empties the collected carrot peels from the tupperware into the food waste bin."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P01-20240203-123350-444",
+  "P01-20240203-123350-472"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

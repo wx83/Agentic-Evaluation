@@ -1,0 +1,87 @@
+{
+ "overall_goal": "Add coconut milk and lemon juice to the curry",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve coconut milk from the fridge",
+   "action_ids": [
+    "P05-20240423-180529-210",
+    "P05-20240423-180529-211",
+    "P05-20240423-180529-212",
+    "P05-20240423-180529-213",
+    "P05-20240423-180529-214"
+   ],
+   "rationale": "The person opens the fridge, locates the coconut milk, and takes it out."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Retrieve a spoon and kitchen scales",
+   "action_ids": [
+    "P05-20240423-180529-215",
+    "P05-20240423-180529-216",
+    "P05-20240423-180529-217",
+    "P05-20240423-180529-218",
+    "P05-20240423-180529-219",
+    "P05-20240423-180529-220"
+   ],
+   "rationale": "The person opens drawers to get a spoon and scales, placing the scales on the counter and turning them on."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Measure and stir coconut milk into the curry",
+   "action_ids": [
+    "P05-20240423-180529-221",
+    "P05-20240423-180529-222",
+    "P05-20240423-180529-223",
+    "P05-20240423-180529-224",
+    "P05-20240423-180529-225",
+    "P05-20240423-180529-226",
+    "P05-20240423-180529-227",
+    "P05-20240423-180529-228",
+    "P05-20240423-180529-229",
+    "P05-20240423-180529-230"
+   ],
+   "rationale": "The person weighs the coconut milk, spoons it into the curry, weighs the remainder, and stirs the curry."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Return the coconut milk to the fridge",
+   "action_ids": [
+    "P05-20240423-180529-231",
+    "P05-20240423-180529-232",
+    "P05-20240423-180529-233"
+   ],
+   "rationale": "The person opens the fridge, puts the coconut milk back, and closes the door."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Taste the curry and add freshly squeezed lemon juice",
+   "action_ids": [
+    "P05-20240423-180529-235",
+    "P05-20240423-180529-236",
+    "P05-20240423-180529-237",
+    "P05-20240423-180529-238",
+    "P05-20240423-180529-239",
+    "P05-20240423-180529-240",
+    "P05-20240423-180529-241",
+    "P05-20240423-180529-242",
+    "P05-20240423-180529-243",
+    "P05-20240423-180529-244",
+    "P05-20240423-180529-245",
+    "P05-20240423-180529-246",
+    "P05-20240423-180529-247",
+    "P05-20240423-180529-248",
+    "P05-20240423-180529-249"
+   ],
+   "rationale": "The person tastes the curry, decides it needs acid, cuts a segment of lemon, and squeezes the juice into the pan."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P05-20240423-180529-208",
+  "P05-20240423-180529-209"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

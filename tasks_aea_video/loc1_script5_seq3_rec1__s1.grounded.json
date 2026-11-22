@@ -1,0 +1,86 @@
+{
+ "task_id": "loc1_script5_seq3_rec1__s1",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The charger is unplugged from the wall outlet.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd13"
+   ],
+   "matched": true,
+   "t0": 91.05,
+   "t1": 94.05,
+   "record": "caption:loc1_script5_seq3_rec1-n29",
+   "record_text": "unplugging charger",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The nightstand drawer is opened.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd14"
+   ],
+   "matched": true,
+   "t0": 100.05,
+   "t1": 101.05,
+   "record": "caption:loc1_script5_seq3_rec1-n33",
+   "record_text": "opening drawer",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "placement",
+   "description": "The charger is placed inside the nightstand drawer.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 101.05,
+   "t1": 102.05,
+   "record": "caption:loc1_script5_seq3_rec1-n34",
+   "record_text": "placing charger in drawer",
+   "score": 6.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e3",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The nightstand drawer is closed.",
+   "skills": [
+    "action_recognition"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 101.05,
+   "t1": 103.05,
+   "record": "caption:loc1_script5_seq3_rec1-n35",
+   "record_text": "closing drawer",
+   "score": 4.0,
+   "via": "caption"
+  }
+ ],
+ "n_events": 4,
+ "n_matched": 4,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 1
+}

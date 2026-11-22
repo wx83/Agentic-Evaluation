@@ -1,0 +1,36 @@
+{
+ "overall_goal": "Add mushroom stock to the rice and simmer while stirring",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Adjust the hob heat, stir the mushroom stock, and pour it into the frying pan",
+   "action_ids": [
+    "P07-20240529-194518-135",
+    "P07-20240529-194518-137",
+    "P07-20240529-194518-138",
+    "P07-20240529-194518-139",
+    "P07-20240529-194518-140",
+    "P07-20240529-194518-141"
+   ],
+   "rationale": "The person turns down the heat, prepares the stock by stirring it, and then pours a portion of it into the pan with the rice."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Stir the simmering rice and mushroom mixture to prevent burning",
+   "action_ids": [
+    "P07-20240529-194518-147",
+    "P07-20240529-194518-148",
+    "P07-20240529-194518-149",
+    "P07-20240529-194518-191",
+    "P07-20240529-194518-192",
+    "P07-20240529-194518-193"
+   ],
+   "rationale": "The person repeatedly stirs the rice and mushrooms with a spatula and shakes the pan to ensure the mixture absorbs the liquid evenly without sticking."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

@@ -1,0 +1,315 @@
+{
+ "task_id": "loc2_script1_seq4_rec1__s0",
+ "prompt_hash": "9ac82b9524",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-10T00:07:06",
+ "input": {
+  "task_id": "loc2_script1_seq4_rec1__s0",
+  "goal": "Inflate and tie a balloon",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Pick up and get the balloon"
+   },
+   {
+    "idx": 2,
+    "text": "Inflate the balloon",
+    "annotated_events": [
+     {
+      "id": "snd0",
+      "type": "sound",
+      "label": "Air pump",
+      "object": "air pump",
+      "direction": "front (6 deg off forward)"
+     },
+     {
+      "id": "snd1",
+      "type": "sound",
+      "label": "Air pump",
+      "object": "air pump",
+      "direction": "front (15 deg off forward)"
+     },
+     {
+      "id": "snd2",
+      "type": "sound",
+      "label": "Balloon inflation sound",
+      "object": "Balloon",
+      "direction": "front (12 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 3,
+    "text": "Tie the balloon",
+    "annotated_events": [
+     {
+      "id": "snd3",
+      "type": "sound",
+      "label": "Balloon tying sound",
+      "object": "Balloon",
+      "direction": "front (6 deg off forward)"
+     },
+     {
+      "id": "snd4",
+      "type": "sound",
+      "label": "Balloon squeak",
+      "object": "balloon",
+      "direction": "front (9 deg off forward)"
+     },
+     {
+      "id": "snd5",
+      "type": "sound",
+      "label": "Balloon squeak",
+      "object": "balloon",
+      "direction": "front (3 deg off forward)"
+     },
+     {
+      "id": "snd6",
+      "type": "sound",
+      "label": "Balloon squeak",
+      "object": "balloon",
+      "direction": "behind (153 deg off forward)"
+     },
+     {
+      "id": "snd7",
+      "type": "sound",
+      "label": "Balloon squeak",
+      "object": "balloon",
+      "direction": "front (15 deg off forward)"
+     },
+     {
+      "id": "sp4",
+      "type": "speech",
+      "text": "Alright. I hope that by the time you come to that."
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 3
+ },
+ "plan": {
+  "task_id": "loc2_script1_seq4_rec1__s0",
+  "goal": "Inflate and tie a balloon",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer picks up an uninflated balloon.",
+      "objects": [
+       "balloon"
+      ],
+      "verbs": [
+       "pick"
+      ],
+      "skills": [
+       "action_recognition",
+       "object_recognition"
+      ],
+      "relevance": "the balloon is needed to inflate it",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer picks up an air pump.",
+      "objects": [
+       "air pump"
+      ],
+      "verbs": [
+       "pick"
+      ],
+      "skills": [
+       "action_recognition",
+       "object_recognition"
+      ],
+      "relevance": "the air pump is needed to inflate the balloon",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The wearer attaches the balloon to the nozzle of the air pump.",
+      "objects": [
+       "balloon",
+       "air pump"
+      ],
+      "verbs": [
+       "attach"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the balloon must be attached to the pump to be inflated",
+      "source_ids": [],
+      "enables": "s2e2",
+      "enabling_kind": "setup"
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The wearer pumps air into the balloon using the air pump.",
+      "objects": [
+       "balloon",
+       "air pump"
+      ],
+      "verbs": [
+       "pump"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "inflates the balloon",
+      "source_ids": [
+       "snd0",
+       "snd1",
+       "snd2"
+      ]
+     },
+     {
+      "event_id": "s2e3",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The wearer removes the inflated balloon from the air pump.",
+      "objects": [
+       "balloon",
+       "air pump"
+      ],
+      "verbs": [
+       "remove"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the balloon must be removed to be tied",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The wearer ties a knot at the neck of the balloon.",
+      "objects": [
+       "balloon"
+      ],
+      "verbs": [
+       "tie"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "seals the balloon so the air does not escape",
+      "source_ids": [
+       "snd3",
+       "snd4",
+       "snd5",
+       "snd6",
+       "snd7"
+      ]
+     }
+    ],
+    "irrelevant": "The speech sp4 is a remark to someone else and not a physical step of the goal."
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e1",
+     "s2e1"
+    ],
+    "ask": "What object had to be picked up before it could be attached to the pump?",
+    "answer_hint": "The wearer picked up the uninflated balloon."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e2"
+    ],
+    "ask": "What tool was picked up to enable inflating the balloon?",
+    "answer_hint": "The wearer picked up the air pump."
+   },
+   {
+    "rel_id": "r3",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e3",
+     "s3e1"
+    ],
+    "ask": "What had to be done with the balloon before it could be tied?",
+    "answer_hint": "The balloon was removed from the air pump."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The wearer must decide to transition from gathering materials to actively inflating the balloon."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The wearer must decide when the balloon is sufficiently inflated to stop pumping and tie it."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "The wearer must decide that the balloon is securely tied and the task is complete."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2391,
+  "tok_out": 3765,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 4816,
+ "prompt_variant": "aea"
+}

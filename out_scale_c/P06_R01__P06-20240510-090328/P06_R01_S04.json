@@ -1,0 +1,53 @@
+{
+ "overall_goal": "Pour and spread the pancake batter into the hot frying pan.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Pour and spread the batter evenly into the hot frying pan, hearing it sizzle.",
+   "action_ids": [
+    "P06-20240510-090328-381",
+    "P06-20240510-090328-382",
+    "P06-20240510-090328-383",
+    "P06-20240510-090328-384",
+    "P06-20240510-090328-385",
+    "P06-20240510-090328-386",
+    "P06-20240510-090328-387"
+   ],
+   "rationale": "The person picks up the bowl and repeatedly pours and spreads the batter into the pan."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Put down the bowl and scrape the remaining batter off its outer surface.",
+   "action_ids": [
+    "P06-20240510-090328-388",
+    "P06-20240510-090328-389",
+    "P06-20240510-090328-390",
+    "P06-20240510-090328-391"
+   ],
+   "rationale": "The person places the spoon and bowl down, then picks the spoon back up to scrape batter off the bowl."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Pour the last of the batter into the pan, then place the empty bowl in the sink and wash hands.",
+   "action_ids": [
+    "P06-20240510-090328-552",
+    "P06-20240510-090328-553",
+    "P06-20240510-090328-554",
+    "P06-20240510-090328-555",
+    "P06-20240510-090328-556",
+    "P06-20240510-090328-557",
+    "P06-20240510-090328-558",
+    "P06-20240510-090328-559"
+   ],
+   "rationale": "The person pours the remaining batter from the bowl into the pan, puts the empty bowl in the sink, and washes their hands."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P06-20240510-090328-379",
+  "P06-20240510-090328-380"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

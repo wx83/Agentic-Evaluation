@@ -1,0 +1,33 @@
+{
+ "overall_goal": "Boil water, remove the lid, and stir the curry.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Fill and turn on the kettle.",
+   "action_ids": [
+    "P05-20240423-180529-123",
+    "P05-20240423-180529-124",
+    "P05-20240423-180529-125",
+    "P05-20240423-180529-126"
+   ],
+   "rationale": "The person fills the kettle with tap water, places it on the base, and turns it on to boil."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Remove the lid, stir the curry, and take out the cinnamon stick.",
+   "action_ids": [
+    "P05-20240423-180529-307",
+    "P05-20240423-180529-308",
+    "P05-20240423-180529-309",
+    "P05-20240423-180529-310",
+    "P05-20240423-180529-311"
+   ],
+   "rationale": "The person takes the lid off the pan, removes their oven glove, stirs the curry, and extracts a cinnamon stick."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

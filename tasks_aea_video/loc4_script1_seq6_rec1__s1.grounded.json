@@ -1,0 +1,136 @@
+{
+ "task_id": "loc4_script1_seq6_rec1__s1",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The wearer opens the refrigerator door.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd8"
+   ],
+   "matched": true,
+   "t0": 91.05,
+   "t1": 92.05,
+   "record": "caption:loc4_script1_seq6_rec1-n27",
+   "record_text": "Opens refrigerator",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The wearer grabs a can from inside the refrigerator.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd9"
+   ],
+   "matched": true,
+   "t0": 99.05,
+   "t1": 100.05,
+   "record": "caption:loc4_script1_seq6_rec1-n28",
+   "record_text": "Takes a can",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e3",
+   "sub_goal": 1,
+   "type": "placement",
+   "description": "The wearer places the can on the table.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd10"
+   ],
+   "matched": true,
+   "t0": 106.05,
+   "t1": 107.05,
+   "record": "caption:loc4_script1_seq6_rec1-n31",
+   "record_text": "Puts a can on the table",
+   "score": 6.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The wearer opens the refrigerator door again.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd11"
+   ],
+   "matched": true,
+   "t0": 110.05,
+   "t1": 111.05,
+   "record": "caption:loc4_script1_seq6_rec1-n32",
+   "record_text": "Opens refrigerator",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The wearer grabs a second can from the refrigerator.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd12"
+   ],
+   "matched": true,
+   "t0": 111.05,
+   "t1": 112.05,
+   "record": "caption:loc4_script1_seq6_rec1-n33",
+   "record_text": "Takes a can",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e3",
+   "sub_goal": 2,
+   "type": "placement",
+   "description": "The wearer places the second can on the table next to the first one.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd13"
+   ],
+   "matched": true,
+   "t0": 119.05,
+   "t1": 120.05,
+   "record": "caption:loc4_script1_seq6_rec1-n36",
+   "record_text": "Puts a can on the table",
+   "score": 6.0,
+   "via": "caption"
+  }
+ ],
+ "n_events": 6,
+ "n_matched": 6,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 2
+}

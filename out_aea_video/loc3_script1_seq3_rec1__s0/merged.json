@@ -1,0 +1,156 @@
+{
+ "video_id": "loc3_script1_seq3_rec1",
+ "seg_id": "loc3_script1_seq3_rec1__s0",
+ "method": "E_aea+audio_gap+enabling+video",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "caption_corrections": [
+  {
+   "action_id": "loc3_script1_seq3_rec1-n3",
+   "original": "Placing phone on furniture",
+   "corrected": "tapping on the phone"
+  },
+  {
+   "action_id": "loc3_script1_seq3_rec1-n4",
+   "original": "Hands on phone",
+   "corrected": "tapping and placing the phone on the furniture"
+  },
+  {
+   "action_id": "loc3_script1_seq3_rec1-n7",
+   "original": "holding blanket",
+   "corrected": "picking up a blue blanket"
+  },
+  {
+   "action_id": "loc3_script1_seq3_rec1-n8",
+   "original": "walking",
+   "corrected": "walking and dropping the blue blanket on the floor"
+  },
+  {
+   "action_id": "loc3_script1_seq3_rec1-n9",
+   "original": "throwing pillow",
+   "corrected": "picking up a pillow from the floor and throwing it onto the couch"
+  },
+  {
+   "action_id": "loc3_script1_seq3_rec1-n10",
+   "original": "holding blanket",
+   "corrected": "folding a red and white blanket"
+  },
+  {
+   "action_id": "loc3_script1_seq3_rec1-n14",
+   "original": "adjusting pillow",
+   "corrected": "placing a pillow on the couch"
+  },
+  {
+   "action_id": "loc3_script1_seq3_rec1-n16",
+   "original": "walking with toy",
+   "corrected": "placing a toy on the couch"
+  }
+ ],
+ "merged_duplicates": [],
+ "clip": {
+  "goal": "Tidy the couch",
+  "steps": [
+   "Pick up the first pillow from the floor and place it on the couch",
+   "Pick up the second pillow from the floor and place it on the couch",
+   "Pick up the blanket, fold it, and place it on the couch",
+   "Pick up the third pillow from the floor and place it on the couch",
+   "Pick up the toy from the floor and place it on the couch"
+  ],
+  "clip_start_sec": 29.0,
+  "clip_end_sec": 69.0,
+  "clip_start_device_sec": 4121.48,
+  "clip_end_device_sec": 4161.48,
+  "spatial_audio_score": 0.8
+ },
+ "device_offset_s": 4092.48,
+ "audio_gaps": [
+  {
+   "id": "snd0",
+   "t0": 15.62,
+   "t1": 20.91,
+   "label": "Music",
+   "object": "Speaker",
+   "az_deg": null,
+   "direction": null,
+   "window": [
+    10.62,
+    29.0
+   ],
+   "added_ids": [
+    "loc3_script1_seq3_rec1-n3",
+    "loc3_script1_seq3_rec1-n4"
+   ]
+  }
+ ],
+ "cues_shown": [
+  "snd0",
+  "snd1"
+ ],
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Adjust the pillows and remove the blue blanket from the couch.",
+   "action_ids": [
+    "loc3_script1_seq3_rec1-n5",
+    "loc3_script1_seq3_rec1-n6",
+    "loc3_script1_seq3_rec1-n7",
+    "loc3_script1_seq3_rec1-n8"
+   ],
+   "segment": "loc3_script1_seq3_rec1__s0",
+   "segment_summary": "Tidy the couch",
+   "segment_overall_goal": "Tidy the living room couch",
+   "model_goal_id": "e1",
+   "start_s": 30.05,
+   "end_s": 41.05,
+   "n_actions": 4,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Pick up a pillow and fold a blanket from the floor to place on the couch.",
+   "action_ids": [
+    "loc3_script1_seq3_rec1-n9",
+    "loc3_script1_seq3_rec1-n10",
+    "loc3_script1_seq3_rec1-n11"
+   ],
+   "segment": "loc3_script1_seq3_rec1__s0",
+   "segment_summary": "Tidy the couch",
+   "segment_overall_goal": "Tidy the living room couch",
+   "model_goal_id": "e2",
+   "start_s": 43.05,
+   "end_s": 56.05,
+   "n_actions": 3,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g3",
+   "description": "Pick up another pillow and a toy from the floor to place on the couch.",
+   "action_ids": [
+    "loc3_script1_seq3_rec1-n13",
+    "loc3_script1_seq3_rec1-n14",
+    "loc3_script1_seq3_rec1-n15",
+    "loc3_script1_seq3_rec1-n16"
+   ],
+   "segment": "loc3_script1_seq3_rec1__s0",
+   "segment_summary": "Tidy the couch",
+   "segment_overall_goal": "Tidy the living room couch",
+   "model_goal_id": "e3",
+   "start_s": 62.05,
+   "end_s": 68.05,
+   "n_actions": 4,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [
+  "loc3_script1_seq3_rec1-n3",
+  "loc3_script1_seq3_rec1-n4",
+  "loc3_script1_seq3_rec1-n12"
+ ],
+ "window_validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "verification_status": "candidate (provisional, not verified)"
+}

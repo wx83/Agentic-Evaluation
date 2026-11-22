@@ -1,0 +1,286 @@
+{
+ "task_id": "loc3_script1_seq3_rec1__s0",
+ "prompt_hash": "25074df741",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-10T00:03:59",
+ "input": {
+  "task_id": "loc3_script1_seq3_rec1__s0",
+  "goal": "Organize the couch by arranging pillows, placing the blanket, and removing toys",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Move a pillow and pick up the blanket",
+    "annotated_events": [
+     {
+      "id": "snd2",
+      "type": "sound",
+      "label": "Throwing",
+      "direction": "side (114 deg off forward)"
+     },
+     {
+      "id": "snd3",
+      "type": "sound",
+      "label": "Throwing",
+      "direction": "side (114 deg off forward)"
+     },
+     {
+      "id": "snd4",
+      "type": "sound",
+      "label": "Throwing",
+      "direction": "side (108 deg off forward)"
+     },
+     {
+      "id": "snd5",
+      "type": "sound",
+      "label": "Thump",
+      "object": "Object",
+      "direction": "front (3 deg off forward)"
+     },
+     {
+      "id": "snd6",
+      "type": "sound",
+      "label": "Throwing",
+      "direction": "side (96 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Place the blanket on the couch",
+    "annotated_events": [
+     {
+      "id": "snd9",
+      "type": "sound",
+      "label": "Thump",
+      "object": "Object",
+      "direction": "front (15 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 3,
+    "text": "Adjust a pillow on the couch"
+   },
+   {
+    "idx": 4,
+    "text": "Remove a toy from the couch"
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 4
+ },
+ "plan": {
+  "task_id": "loc3_script1_seq3_rec1__s0",
+  "goal": "Organize the couch by arranging pillows, placing the blanket, and removing toys",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The person moves a pillow on the couch.",
+      "objects": [
+       "pillow",
+       "couch"
+      ],
+      "verbs": [
+       "move"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "Moving the pillow is part of arranging the couch.",
+      "source_ids": [
+       "snd5"
+      ]
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The person picks up the blanket.",
+      "objects": [
+       "blanket"
+      ],
+      "verbs": [
+       "pick"
+      ],
+      "skills": [
+       "action_recognition",
+       "object_recognition"
+      ],
+      "relevance": "The blanket must be picked up to be placed properly.",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "placement",
+      "description": "The person places the blanket on the couch.",
+      "objects": [
+       "blanket",
+       "couch"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "Placing the blanket organizes that part of the couch.",
+      "source_ids": [
+       "snd9"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person adjusts a pillow on the couch.",
+      "objects": [
+       "pillow",
+       "couch"
+      ],
+      "verbs": [
+       "adjust"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "Adjusting the pillow makes the couch look neat.",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 4,
+    "events": [
+     {
+      "event_id": "s4e1",
+      "sub_goal": 4,
+      "type": "action",
+      "description": "The person picks up a toy from the couch.",
+      "objects": [
+       "toy",
+       "couch"
+      ],
+      "verbs": [
+       "pick",
+       "remove"
+      ],
+      "skills": [
+       "action_recognition",
+       "object_recognition",
+       "event_object_role"
+      ],
+      "relevance": "Removing the toy clears clutter from the couch.",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e1"
+    ],
+    "ask": "Why is the person able to place the blanket on the couch?",
+    "answer_hint": "The person picked up the blanket in the previous step."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e1",
+     "s3e1"
+    ],
+    "ask": "What provides the arranged surface on which the pillow is adjusted?",
+    "answer_hint": "The blanket was placed on the couch."
+   },
+   {
+    "rel_id": "r3",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s3e1",
+     "s4e1"
+    ],
+    "ask": "What action cleared the area or revealed the toy to be removed?",
+    "answer_hint": "A pillow was adjusted on the couch."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The person must decide exactly where and how to place the blanket on the couch."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The person must evaluate the couch's appearance and decide which pillow needs adjusting."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "The person spots a toy and decides it does not belong on the organized couch."
+   },
+   {
+    "idx": 5,
+    "real": true,
+    "why": "The person decides that the couch is fully organized and the task is complete."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2288,
+  "tok_out": 4477,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 4417,
+ "prompt_variant": "aea"
+}

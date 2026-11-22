@@ -1,0 +1,50 @@
+{
+ "overall_goal": "Marinate the beef with garlic and ginger paste",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve the garlic and ginger paste from the fridge",
+   "action_ids": [
+    "P09-20240624-160737-44",
+    "P09-20240624-160737-45",
+    "P09-20240624-160737-46",
+    "P09-20240624-160737-47",
+    "P09-20240624-160737-48"
+   ],
+   "rationale": "The person opens the fridge, takes out the garlic and ginger paste, and brings it to the counter."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Add garlic and ginger paste to the meat using a fork",
+   "action_ids": [
+    "P09-20240624-160737-113",
+    "P09-20240624-160737-114",
+    "P09-20240624-160737-115",
+    "P09-20240624-160737-116",
+    "P09-20240624-160737-117",
+    "P09-20240624-160737-118",
+    "P09-20240624-160737-119",
+    "P09-20240624-160737-120"
+   ],
+   "rationale": "The person gets a fork from the drawer, opens the paste bottle, and scoops the paste onto the meat."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Put away the seasoning bottles and mix the meat and marinade",
+   "action_ids": [
+    "P09-20240624-160737-121",
+    "P09-20240624-160737-122",
+    "P09-20240624-160737-123",
+    "P09-20240624-160737-135",
+    "P09-20240624-160737-136",
+    "P09-20240624-160737-137"
+   ],
+   "rationale": "The person seals the paste bottle, opens the fridge to return it, closes the salt bottle, and mixes the meat and marinade together."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

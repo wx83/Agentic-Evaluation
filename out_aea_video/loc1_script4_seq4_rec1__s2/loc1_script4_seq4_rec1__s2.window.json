@@ -1,0 +1,82 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc1_script4_seq4_rec1\nClip loc1_script4_seq4_rec1__s2\nSummary: Task clip: Season the eggs\n\nNarrations in this clip (19):\nloc1_script4_seq4_rec1-n58 [3.05-4.05s] opening cabinet\nloc1_script4_seq4_rec1-n59 [8.05-9.05s] reaching into cabinet\nloc1_script4_seq4_rec1-n60 [10.05-11.05s] opens cabinet\nloc1_script4_seq4_rec1-n61 [11.05-12.05s] grabs seasoning\nloc1_script4_seq4_rec1-n62 [12.05-13.05s] closes cabinet\nloc1_script4_seq4_rec1-n63 [14.05-15.05s] goes to stovetop\nloc1_script4_seq4_rec1-n64 [15.05-16.05s] seasons eggs\nloc1_script4_seq4_rec1-n65 [21.05-22.05s] goes to cabinet\nloc1_script4_seq4_rec1-n66 [23.05-24.05s] opens cabinet\nloc1_script4_seq4_rec1-n67 [25.05-26.05s] grabs pepper\nloc1_script4_seq4_rec1-n68 [27.05-28.05s] opens pepper container\nloc1_script4_seq4_rec1-n69 [28.05-29.05s] closes pepper container\nloc1_script4_seq4_rec1-n70 [30.05-31.05s] goes to stovetop\nloc1_script4_seq4_rec1-n71 [32.05-33.05s] seasons eggs\nloc1_script4_seq4_rec1-n72 [38.05-39.05s] closes cabinet\nloc1_script4_seq4_rec1-n73 [40.05-41.05s] Opens cabinet\nloc1_script4_seq4_rec1-n74 [41.05-42.05s] Reaching into cabinet\nloc1_script4_seq4_rec1-n75 [43.05-44.05s] Grabs spice\nloc1_script4_seq4_rec1-n76 [44.05-45.05s] Closes cabinet\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".\n\nThe video of this clip is attached; narration times are seconds from the start of the attached video. The narrations are automatic captions and can be wrong (wrong object or place, or the wrong direction, e.g. \"takes out\" when the person puts in). Treat the video as the ground truth:\n- write every subgoal description from what the video shows, not from a narration the video contradicts;\n- for every narration the video contradicts, add {{\"action_id\": \"...\", \"corrected\": \"<what actually happens, in the same short caption style>\"}} to \"caption_corrections\" (an empty list if none);\n- still put every action_id exactly once in a goal or in unrelated_action_ids.",
+ "response": {
+  "overall_goal": "Season the eggs with various spices from the cabinet",
+  "caption_corrections": [
+   {
+    "action_id": "loc1_script4_seq4_rec1-n60",
+    "corrected": "grabs salt"
+   },
+   {
+    "action_id": "loc1_script4_seq4_rec1-n62",
+    "corrected": "turns to stovetop"
+   },
+   {
+    "action_id": "loc1_script4_seq4_rec1-n66",
+    "corrected": "puts salt back"
+   },
+   {
+    "action_id": "loc1_script4_seq4_rec1-n69",
+    "corrected": "holds pepper container open"
+   },
+   {
+    "action_id": "loc1_script4_seq4_rec1-n72",
+    "corrected": "puts pepper back"
+   },
+   {
+    "action_id": "loc1_script4_seq4_rec1-n73",
+    "corrected": "reaches for chili flakes"
+   }
+  ],
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Open the cabinet, take out the salt, and season the eggs.",
+    "action_ids": [
+     "loc1_script4_seq4_rec1-n58",
+     "loc1_script4_seq4_rec1-n59",
+     "loc1_script4_seq4_rec1-n60",
+     "loc1_script4_seq4_rec1-n61",
+     "loc1_script4_seq4_rec1-n62",
+     "loc1_script4_seq4_rec1-n63",
+     "loc1_script4_seq4_rec1-n64"
+    ],
+    "rationale": "The person opens the cabinet, retrieves the salt, and sprinkles it over the eggs in the pan."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Return the salt, take out the pepper, open it, and season the eggs.",
+    "action_ids": [
+     "loc1_script4_seq4_rec1-n65",
+     "loc1_script4_seq4_rec1-n66",
+     "loc1_script4_seq4_rec1-n67",
+     "loc1_script4_seq4_rec1-n68",
+     "loc1_script4_seq4_rec1-n69",
+     "loc1_script4_seq4_rec1-n70",
+     "loc1_script4_seq4_rec1-n71"
+    ],
+    "rationale": "The person puts the salt back into the cabinet, grabs the pepper, opens its flap, and seasons the eggs."
+   },
+   {
+    "goal_id": "e3",
+    "description": "Return the pepper, take out chili flakes, and close the cabinet.",
+    "action_ids": [
+     "loc1_script4_seq4_rec1-n72",
+     "loc1_script4_seq4_rec1-n73",
+     "loc1_script4_seq4_rec1-n74",
+     "loc1_script4_seq4_rec1-n75",
+     "loc1_script4_seq4_rec1-n76"
+    ],
+    "rationale": "The person puts the pepper back, grabs a container of chili flakes, and finally closes the cabinet door."
+   }
+  ],
+  "unassigned_action_ids": [],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ },
+ "video": "loc1_script4_seq4_rec1__s2.video.mp4",
+ "video_start_s": 170.0
+}

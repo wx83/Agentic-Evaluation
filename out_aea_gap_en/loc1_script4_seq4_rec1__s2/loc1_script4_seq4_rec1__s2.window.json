@@ -1,0 +1,68 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc1_script4_seq4_rec1\nClip loc1_script4_seq4_rec1__s2\nSummary: Task clip: Season the eggs\n\nNarrations in this clip (19):\nloc1_script4_seq4_rec1-n58 [173.05-174.05s] opening cabinet\nloc1_script4_seq4_rec1-n59 [178.05-179.05s] reaching into cabinet\nloc1_script4_seq4_rec1-n60 [180.05-181.05s] opens cabinet\nloc1_script4_seq4_rec1-n61 [181.05-182.05s] grabs seasoning\nloc1_script4_seq4_rec1-n62 [182.05-183.05s] closes cabinet\nloc1_script4_seq4_rec1-n63 [184.05-185.05s] goes to stovetop\nloc1_script4_seq4_rec1-n64 [185.05-186.05s] seasons eggs\nloc1_script4_seq4_rec1-n65 [191.05-192.05s] goes to cabinet\nloc1_script4_seq4_rec1-n66 [193.05-194.05s] opens cabinet\nloc1_script4_seq4_rec1-n67 [195.05-196.05s] grabs pepper\nloc1_script4_seq4_rec1-n68 [197.05-198.05s] opens pepper container\nloc1_script4_seq4_rec1-n69 [198.05-199.05s] closes pepper container\nloc1_script4_seq4_rec1-n70 [200.05-201.05s] goes to stovetop\nloc1_script4_seq4_rec1-n71 [202.05-203.05s] seasons eggs\nloc1_script4_seq4_rec1-n72 [208.05-209.05s] closes cabinet\nloc1_script4_seq4_rec1-n73 [210.05-211.05s] Opens cabinet\nloc1_script4_seq4_rec1-n74 [211.05-212.05s] Reaching into cabinet\nloc1_script4_seq4_rec1-n75 [213.05-214.05s] Grabs spice\nloc1_script4_seq4_rec1-n76 [214.05-215.05s] Closes cabinet\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".",
+ "response": {
+  "overall_goal": "Add various seasonings to the eggs",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Retrieve the first seasoning from the cabinet",
+    "action_ids": [
+     "loc1_script4_seq4_rec1-n58",
+     "loc1_script4_seq4_rec1-n59",
+     "loc1_script4_seq4_rec1-n60",
+     "loc1_script4_seq4_rec1-n61",
+     "loc1_script4_seq4_rec1-n62"
+    ],
+    "rationale": "The person opens the cabinet, reaches inside to grab a seasoning, and closes the cabinet."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Move to the stovetop and season the eggs",
+    "action_ids": [
+     "loc1_script4_seq4_rec1-n63",
+     "loc1_script4_seq4_rec1-n64"
+    ],
+    "rationale": "The person walks over to the stovetop and applies the first seasoning to the eggs."
+   },
+   {
+    "goal_id": "e3",
+    "description": "Retrieve and prepare pepper from the cabinet",
+    "action_ids": [
+     "loc1_script4_seq4_rec1-n65",
+     "loc1_script4_seq4_rec1-n66",
+     "loc1_script4_seq4_rec1-n67",
+     "loc1_script4_seq4_rec1-n68",
+     "loc1_script4_seq4_rec1-n69"
+    ],
+    "rationale": "The person goes back to the cabinet, opens it to grab the pepper, and interacts with the pepper container."
+   },
+   {
+    "goal_id": "e4",
+    "description": "Move to the stovetop and season the eggs with pepper",
+    "action_ids": [
+     "loc1_script4_seq4_rec1-n70",
+     "loc1_script4_seq4_rec1-n71"
+    ],
+    "rationale": "The person returns to the stovetop and applies the pepper to the cooking eggs."
+   },
+   {
+    "goal_id": "e5",
+    "description": "Retrieve an additional spice from the cabinet",
+    "action_ids": [
+     "loc1_script4_seq4_rec1-n72",
+     "loc1_script4_seq4_rec1-n73",
+     "loc1_script4_seq4_rec1-n74",
+     "loc1_script4_seq4_rec1-n75",
+     "loc1_script4_seq4_rec1-n76"
+    ],
+    "rationale": "The person closes a cabinet, then opens it again to reach in and grab another spice before closing the cabinet."
+   }
+  ],
+  "unassigned_action_ids": [],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ }
+}

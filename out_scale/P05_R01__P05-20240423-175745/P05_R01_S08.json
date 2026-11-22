@@ -1,0 +1,34 @@
+{
+ "overall_goal": "Remove the lid from the hot pan, stir the curry, and taste it.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Remove the lid from the hot pan and set the pan down.",
+   "action_ids": [
+    "P05-20240423-175745-11",
+    "P05-20240423-175745-12",
+    "P05-20240423-175745-13"
+   ],
+   "rationale": "The person safely removes the lid from the hot pan, shakes off the condensation, and places the pan on the counter."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Stir the curry, break up the tomatoes, and taste it.",
+   "action_ids": [
+    "P05-20240423-175745-14",
+    "P05-20240423-175745-15",
+    "P05-20240423-175745-16",
+    "P05-20240423-175745-17",
+    "P05-20240423-175745-18",
+    "P05-20240423-175745-19",
+    "P05-20240423-175745-20"
+   ],
+   "rationale": "The person uses a wooden spoon to stir the curry, scrape the pan, break down the tomatoes, and finally taste the dish."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

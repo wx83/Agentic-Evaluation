@@ -1,0 +1,123 @@
+{
+ "task_id": "loc2_script1_seq4_rec1__s0",
+ "goal": "Inflate and tie a balloon",
+ "clip_goal": "inflate and tie a balloon",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "loc2_script1_seq4_rec1",
+ "draft_steps": [
+  "Pick up a deflated balloon",
+  "Blow into the balloon to inflate it",
+  "Stretch the neck of the inflated balloon",
+  "Tie a knot in the neck of the balloon"
+ ],
+ "clip_start_sec": 10.0,
+ "clip_end_sec": 88.0,
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Pick up a balloon from the bag",
+   "t0": 10.05,
+   "t1": 12.05,
+   "action_ids": [
+    "loc2_script1_seq4_rec1-n2",
+    "loc2_script1_seq4_rec1-n3"
+   ],
+   "method_e_goal_id": "E_g1"
+  },
+  {
+   "idx": 2,
+   "text": "Inflate the balloon",
+   "t0": 22.05,
+   "t1": 46.05,
+   "action_ids": [
+    "loc2_script1_seq4_rec1-n4",
+    "loc2_script1_seq4_rec1-n5",
+    "loc2_script1_seq4_rec1-n6"
+   ],
+   "method_e_goal_id": "E_g2",
+   "annotated_events": [
+    {
+     "id": "snd0",
+     "type": "sound",
+     "label": "Air pump",
+     "object": "air pump",
+     "direction": "front (6 deg off forward)"
+    },
+    {
+     "id": "snd1",
+     "type": "sound",
+     "label": "Air pump",
+     "object": "air pump",
+     "direction": "front (15 deg off forward)"
+    },
+    {
+     "id": "snd2",
+     "type": "sound",
+     "label": "Balloon inflation sound",
+     "object": "Balloon",
+     "direction": "front (12 deg off forward)"
+    }
+   ]
+  },
+  {
+   "idx": 3,
+   "text": "Tie the balloon",
+   "t0": 46.05,
+   "t1": 87.05,
+   "action_ids": [
+    "loc2_script1_seq4_rec1-n7",
+    "loc2_script1_seq4_rec1-n8",
+    "loc2_script1_seq4_rec1-n9"
+   ],
+   "method_e_goal_id": "E_g3",
+   "annotated_events": [
+    {
+     "id": "snd3",
+     "type": "sound",
+     "label": "Balloon tying sound",
+     "object": "Balloon",
+     "direction": "front (6 deg off forward)"
+    },
+    {
+     "id": "snd4",
+     "type": "sound",
+     "label": "Balloon squeak",
+     "object": "balloon",
+     "direction": "front (9 deg off forward)"
+    },
+    {
+     "id": "snd5",
+     "type": "sound",
+     "label": "Balloon squeak",
+     "object": "balloon",
+     "direction": "front (3 deg off forward)"
+    },
+    {
+     "id": "snd6",
+     "type": "sound",
+     "label": "Balloon squeak",
+     "object": "balloon",
+     "direction": "behind (153 deg off forward)"
+    },
+    {
+     "id": "snd7",
+     "type": "sound",
+     "label": "Balloon squeak",
+     "object": "balloon",
+     "direction": "front (15 deg off forward)"
+    },
+    {
+     "id": "sp4",
+     "type": "speech",
+     "text": "Alright. I hope that by the time you come to that."
+    }
+   ]
+  }
+ ],
+ "sound_cues": [],
+ "source": {
+  "method": "E_aea+audio_gap+enabling+video",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out_aea_video/loc2_script1_seq4_rec1__s0/merged.json"
+ }
+}

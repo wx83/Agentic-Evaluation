@@ -1,0 +1,86 @@
+{
+ "task_id": "loc2_script1_seq6_rec1__s0",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The wearer positions a bag of pretzels over the empty bowls.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": false,
+   "miss_kind": "inferred_no_annotation"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The wearer pours pretzels from the bag into the bowls.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd22"
+   ],
+   "matched": true,
+   "t0": 65.05,
+   "t1": 66.05,
+   "record": "caption:loc2_script1_seq6_rec1-n25",
+   "record_text": "Pouring pretzels into bowl",
+   "score": 6.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e3",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The wearer stops pouring and lifts the bag away from the bowls.",
+   "skills": [
+    "action_recognition"
+   ],
+   "source_ids": [],
+   "matched": false,
+   "miss_kind": "unmatched_wording"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The wearer reaches for the bowls filled with pretzels.",
+   "skills": [
+    "action_recognition"
+   ],
+   "source_ids": [],
+   "matched": false,
+   "miss_kind": "inferred_no_annotation"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The wearer picks up the filled bowls.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 75.05,
+   "t1": 76.05,
+   "record": "caption:loc2_script1_seq6_rec1-n26",
+   "record_text": "Picking up bowls",
+   "score": 4.0,
+   "via": "caption"
+  }
+ ],
+ "n_events": 5,
+ "n_matched": 2,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 2
+}

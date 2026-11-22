@@ -1,0 +1,71 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc2_script1_seq3_rec1\nClip loc2_script1_seq3_rec1__s1\nSummary: Task clip: sweep the living room floor\n\nNarrations in this clip (15):\nloc2_script1_seq3_rec1-n24 [2.05-3.05s] done placing\nloc2_script1_seq3_rec1-n25 [3.05-20.05s] walking with broom\nloc2_script1_seq3_rec1-n26 [20.05-34.05s] Sweeping floor\nloc2_script1_seq3_rec1-n27 [34.05-37.05s] Moving pillow\nloc2_script1_seq3_rec1-n28 [37.05-43.05s] Sweeping floor\nloc2_script1_seq3_rec1-n29 [43.05-46.05s] Holding pillow\nloc2_script1_seq3_rec1-n30 [46.05-50.05s] Sweeping floor\nloc2_script1_seq3_rec1-n31 [52.05-53.05s] Holding mop\nloc2_script1_seq3_rec1-n32 [61.05-62.05s] Walking to shelf\nloc2_script1_seq3_rec1-n33 [62.05-63.05s] Grabbing dustpan\nloc2_script1_seq3_rec1-n34 [64.05-65.05s] Grabbing brush\nloc2_script1_seq3_rec1-n35 [67.05-68.05s] Sweeping\nloc2_script1_seq3_rec1-n36 [71.05-72.05s] Sweeping\nloc2_script1_seq3_rec1-n37 [75.05-76.05s] Sweeping\nloc2_script1_seq3_rec1-n38 [78.05-79.05s] Walking\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nSound cues heard in this clip that the person's hands did not make at that moment (dataset sound annotations; direction from the 7-microphone array relative to where the wearer faces):\nMusic (audio) [20.09-52.37s], from the side (48 deg off forward)\nVacuum cleaner [48.53-50.21s], from the side (81 deg off forward)\nIf a subgoal starts because of one of these sounds (music starting, an appliance running or stopping, a beep), say so in its description, e.g. \"Hear the washing machine stop and open its door\".\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".\n\nThe video of this clip is attached; narration times are seconds from the start of the attached video. The narrations are automatic captions and can be wrong (wrong object or place, or the wrong direction, e.g. \"takes out\" when the person puts in). Treat the video as the ground truth:\n- write every subgoal description from what the video shows, not from a narration the video contradicts;\n- for every narration the video contradicts, add {{\"action_id\": \"...\", \"corrected\": \"<what actually happens, in the same short caption style>\"}} to \"caption_corrections\" (an empty list if none);\n- still put every action_id exactly once in a goal or in unrelated_action_ids.",
+ "response": {
+  "overall_goal": "Sweep the living room floor and collect the dust",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Get the broom and walk to the living room",
+    "action_ids": [
+     "loc2_script1_seq3_rec1-n25"
+    ],
+    "rationale": "The person picks up the broom and walks to the living room to start sweeping."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Sweep the floor, moving pillows out of the way",
+    "action_ids": [
+     "loc2_script1_seq3_rec1-n26",
+     "loc2_script1_seq3_rec1-n27",
+     "loc2_script1_seq3_rec1-n28",
+     "loc2_script1_seq3_rec1-n29",
+     "loc2_script1_seq3_rec1-n30",
+     "loc2_script1_seq3_rec1-n31"
+    ],
+    "rationale": "The person sweeps the floor, pausing to move pillows from the floor to the couch."
+   },
+   {
+    "goal_id": "e3",
+    "description": "Get the dustpan and brush and sweep the dust into the dustpan",
+    "action_ids": [
+     "loc2_script1_seq3_rec1-n32",
+     "loc2_script1_seq3_rec1-n33",
+     "loc2_script1_seq3_rec1-n34",
+     "loc2_script1_seq3_rec1-n35",
+     "loc2_script1_seq3_rec1-n36",
+     "loc2_script1_seq3_rec1-n37"
+    ],
+    "rationale": "The person retrieves a dustpan and brush and uses them to collect the swept dust."
+   }
+  ],
+  "caption_corrections": [
+   {
+    "action_id": "loc2_script1_seq3_rec1-n24",
+    "corrected": "placing skateboard on floor"
+   },
+   {
+    "action_id": "loc2_script1_seq3_rec1-n29",
+    "corrected": "moving pillow"
+   },
+   {
+    "action_id": "loc2_script1_seq3_rec1-n31",
+    "corrected": "holding broom"
+   },
+   {
+    "action_id": "loc2_script1_seq3_rec1-n32",
+    "corrected": "walking to TV stand"
+   }
+  ],
+  "unassigned_action_ids": [
+   "loc2_script1_seq3_rec1-n24",
+   "loc2_script1_seq3_rec1-n38"
+  ],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ },
+ "video": "loc2_script1_seq3_rec1__s1.video.mp4",
+ "video_start_s": 100.0
+}

@@ -1,0 +1,353 @@
+{
+ "overall_goal": "Wash, peel, and cut the potatoes into cubes",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve potatoes and mushrooms from the fridge",
+   "action_ids": [
+    "P03-20240218-190556-5",
+    "P03-20240218-190556-6",
+    "P03-20240218-190556-7",
+    "P03-20240218-190556-8",
+    "P03-20240218-190556-9",
+    "P03-20240218-190556-10",
+    "P03-20240218-190556-11",
+    "P03-20240218-190556-12"
+   ],
+   "rationale": "The person gets the potatoes and mushrooms from the fridge and places them on the counter."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Retrieve a bowl, scale, and chopping board from the cupboards",
+   "action_ids": [
+    "P03-20240218-190556-13",
+    "P03-20240218-190556-14",
+    "P03-20240218-190556-15",
+    "P03-20240218-190556-16",
+    "P03-20240218-190556-17",
+    "P03-20240218-190556-18",
+    "P03-20240218-190556-19",
+    "P03-20240218-190556-20",
+    "P03-20240218-190556-21",
+    "P03-20240218-190556-22",
+    "P03-20240218-190556-23",
+    "P03-20240218-190556-24",
+    "P03-20240218-190556-25",
+    "P03-20240218-190556-26",
+    "P03-20240218-190556-27",
+    "P03-20240218-190556-28",
+    "P03-20240218-190556-29"
+   ],
+   "rationale": "The person gathers the necessary tools, including a bowl, scale, and chopping board, to prepare for weighing the potatoes."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Set up the scale and prepare to weigh the potatoes",
+   "action_ids": [
+    "P03-20240218-190556-30",
+    "P03-20240218-190556-31",
+    "P03-20240218-190556-32",
+    "P03-20240218-190556-33",
+    "P03-20240218-190556-34",
+    "P03-20240218-190556-35",
+    "P03-20240218-190556-36",
+    "P03-20240218-190556-37",
+    "P03-20240218-190556-38",
+    "P03-20240218-190556-39",
+    "P03-20240218-190556-40",
+    "P03-20240218-190556-41"
+   ],
+   "rationale": "The person turns on the scale and places a bowl on it to hold the potatoes for weighing."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Weigh the potatoes and turn off the scale",
+   "action_ids": [
+    "P03-20240218-190556-42",
+    "P03-20240218-190556-43",
+    "P03-20240218-190556-44",
+    "P03-20240218-190556-45",
+    "P03-20240218-190556-46",
+    "P03-20240218-190556-47",
+    "P03-20240218-190556-48",
+    "P03-20240218-190556-49",
+    "P03-20240218-190556-51",
+    "P03-20240218-190556-50",
+    "P03-20240218-190556-52",
+    "P03-20240218-190556-53",
+    "P03-20240218-190556-54",
+    "P03-20240218-190556-55",
+    "P03-20240218-190556-56",
+    "P03-20240218-190556-57",
+    "P03-20240218-190556-58",
+    "P03-20240218-190556-59",
+    "P03-20240218-190556-61",
+    "P03-20240218-190556-60",
+    "P03-20240218-190556-62",
+    "P03-20240218-190556-63"
+   ],
+   "rationale": "The person weighs the potatoes individually in the bowl, decides to use the extra ones, and then turns off the scale."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Dispose of the empty potato bag",
+   "action_ids": [
+    "P03-20240218-190556-64",
+    "P03-20240218-190556-65",
+    "P03-20240218-190556-66",
+    "P03-20240218-190556-67"
+   ],
+   "rationale": "The person crumples the empty plastic potato bag and throws it into the recycling bin."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Retrieve a colander and clear the sink",
+   "action_ids": [
+    "P03-20240218-190556-68",
+    "P03-20240218-190556-69",
+    "P03-20240218-190556-70",
+    "P03-20240218-190556-71",
+    "P03-20240218-190556-72",
+    "P03-20240218-190556-73",
+    "P03-20240218-190556-74",
+    "P03-20240218-190556-75",
+    "P03-20240218-190556-76",
+    "P03-20240218-190556-77",
+    "P03-20240218-190556-78"
+   ],
+   "rationale": "The person gets a plastic colander from the cupboard and moves items out of the sink to make room for washing the potatoes."
+  },
+  {
+   "goal_id": "e7",
+   "description": "Transfer potatoes to the colander",
+   "action_ids": [
+    "P03-20240218-190556-86",
+    "P03-20240218-190556-87",
+    "P03-20240218-190556-88",
+    "P03-20240218-190556-89",
+    "P03-20240218-190556-91",
+    "P03-20240218-190556-90"
+   ],
+   "rationale": "The person moves the potatoes from the bowl and the sink into the plastic colander."
+  },
+  {
+   "goal_id": "e8",
+   "description": "Wash the potatoes under running water",
+   "action_ids": [
+    "P03-20240218-190556-92",
+    "P03-20240218-190556-93",
+    "P03-20240218-190556-94",
+    "P03-20240218-190556-95",
+    "P03-20240218-190556-96",
+    "P03-20240218-190556-97",
+    "P03-20240218-190556-98",
+    "P03-20240218-190556-99",
+    "P03-20240218-190556-100",
+    "P03-20240218-190556-101",
+    "P03-20240218-190556-102",
+    "P03-20240218-190556-103",
+    "P03-20240218-190556-104",
+    "P03-20240218-190556-105",
+    "P03-20240218-190556-106",
+    "P03-20240218-190556-107",
+    "P03-20240218-190556-108",
+    "P03-20240218-190556-109",
+    "P03-20240218-190556-110",
+    "P03-20240218-190556-111",
+    "P03-20240218-190556-112",
+    "P03-20240218-190556-113",
+    "P03-20240218-190556-114",
+    "P03-20240218-190556-115",
+    "P03-20240218-190556-116",
+    "P03-20240218-190556-117",
+    "P03-20240218-190556-118",
+    "P03-20240218-190556-119",
+    "P03-20240218-190556-120"
+   ],
+   "rationale": "The person turns on the tap and washes each potato individually to remove soil."
+  },
+  {
+   "goal_id": "e9",
+   "description": "Drain the washed potatoes and place them back in the colander",
+   "action_ids": [
+    "P03-20240218-190556-121",
+    "P03-20240218-190556-122",
+    "P03-20240218-190556-123",
+    "P03-20240218-190556-124",
+    "P03-20240218-190556-125",
+    "P03-20240218-190556-126",
+    "P03-20240218-190556-127",
+    "P03-20240218-190556-128"
+   ],
+   "rationale": "The person drains the water from the colander and puts the washed potatoes back into it."
+  },
+  {
+   "goal_id": "e10",
+   "description": "Rinse the bowl and dry hands",
+   "action_ids": [
+    "P03-20240218-190556-129",
+    "P03-20240218-190556-130",
+    "P03-20240218-190556-131",
+    "P03-20240218-190556-132",
+    "P03-20240218-190556-133",
+    "P03-20240218-190556-134",
+    "P03-20240218-190556-135",
+    "P03-20240218-190556-136"
+   ],
+   "rationale": "The person rinses the bowl used for weighing the potatoes, places it on the drying rack, and dries their hands."
+  },
+  {
+   "goal_id": "e11",
+   "description": "Retrieve a peeler from the cupboard",
+   "action_ids": [
+    "P03-20240218-190556-137",
+    "P03-20240218-190556-138",
+    "P03-20240218-190556-139",
+    "P03-20240218-190556-140",
+    "P03-20240218-190556-141"
+   ],
+   "rationale": "The person opens the cupboards to find and retrieve a peeler."
+  },
+  {
+   "goal_id": "e12",
+   "description": "Peel the first half of the potatoes",
+   "action_ids": [
+    "P03-20240218-190556-142",
+    "P03-20240218-190556-143",
+    "P03-20240218-190556-144",
+    "P03-20240218-190556-145",
+    "P03-20240218-190556-146",
+    "P03-20240218-190556-147",
+    "P03-20240218-190556-148",
+    "P03-20240218-190556-149",
+    "P03-20240218-190556-150",
+    "P03-20240218-190556-151",
+    "P03-20240218-190556-152",
+    "P03-20240218-190556-153",
+    "P03-20240218-190556-154",
+    "P03-20240218-190556-155",
+    "P03-20240218-190556-156"
+   ],
+   "rationale": "The person peels several potatoes and places the peeled ones on the chopping board."
+  },
+  {
+   "goal_id": "e13",
+   "description": "Peel the remaining potatoes",
+   "action_ids": [
+    "P03-20240218-190556-157",
+    "P03-20240218-190556-158",
+    "P03-20240218-190556-159",
+    "P03-20240218-190556-160",
+    "P03-20240218-190556-161",
+    "P03-20240218-190556-162",
+    "P03-20240218-190556-163",
+    "P03-20240218-190556-164",
+    "P03-20240218-190556-165",
+    "P03-20240218-190556-166",
+    "P03-20240218-190556-167",
+    "P03-20240218-190556-168",
+    "P03-20240218-190556-169",
+    "P03-20240218-190556-170",
+    "P03-20240218-190556-171",
+    "P03-20240218-190556-172",
+    "P03-20240218-190556-173",
+    "P03-20240218-190556-174"
+   ],
+   "rationale": "The person continues peeling the rest of the potatoes and places them on the chopping board."
+  },
+  {
+   "goal_id": "e14",
+   "description": "Wash and dry hands after peeling",
+   "action_ids": [
+    "P03-20240218-190556-175",
+    "P03-20240218-190556-176",
+    "P03-20240218-190556-177",
+    "P03-20240218-190556-178",
+    "P03-20240218-190556-179"
+   ],
+   "rationale": "The person washes potato starch off their hands and dries them."
+  },
+  {
+   "goal_id": "e15",
+   "description": "Retrieve a saucepan and a knife",
+   "action_ids": [
+    "P03-20240218-190556-180",
+    "P03-20240218-190556-181",
+    "P03-20240218-190556-182",
+    "P03-20240218-190556-183",
+    "P03-20240218-190556-184",
+    "P03-20240218-190556-185",
+    "P03-20240218-190556-186",
+    "P03-20240218-190556-187"
+   ],
+   "rationale": "The person gets a saucepan and a knife from the cupboards to prepare for cutting the potatoes."
+  },
+  {
+   "goal_id": "e16",
+   "description": "Cut the potatoes into chunks",
+   "action_ids": [
+    "P03-20240218-190556-188",
+    "P03-20240218-190556-189",
+    "P03-20240218-190556-190",
+    "P03-20240218-190556-191",
+    "P03-20240218-190556-192",
+    "P03-20240218-190556-193",
+    "P03-20240218-190556-194",
+    "P03-20240218-190556-195",
+    "P03-20240218-190556-196",
+    "P03-20240218-190556-197",
+    "P03-20240218-190556-198",
+    "P03-20240218-190556-199"
+   ],
+   "rationale": "The person uses the knife to chop the peeled potatoes into large chunks on the chopping board."
+  },
+  {
+   "goal_id": "e17",
+   "description": "Transfer the potato chunks into the saucepan",
+   "action_ids": [
+    "P03-20240218-190556-200",
+    "P03-20240218-190556-201",
+    "P03-20240218-190556-202",
+    "P03-20240218-190556-203",
+    "P03-20240218-190556-204",
+    "P03-20240218-190556-205",
+    "P03-20240218-190556-206",
+    "P03-20240218-190556-207",
+    "P03-20240218-190556-208"
+   ],
+   "rationale": "The person moves the cut potato chunks from the chopping board into the saucepan to make room for cutting more."
+  },
+  {
+   "goal_id": "e18",
+   "description": "Cut the remaining potatoes into chunks and transfer them to the saucepan",
+   "action_ids": [
+    "P03-20240218-190556-209",
+    "P03-20240218-190556-210",
+    "P03-20240218-190556-211",
+    "P03-20240218-190556-212",
+    "P03-20240218-190556-213",
+    "P03-20240218-190556-214",
+    "P03-20240218-190556-215",
+    "P03-20240218-190556-216",
+    "P03-20240218-190556-217",
+    "P03-20240218-190556-218",
+    "P03-20240218-190556-219",
+    "P03-20240218-190556-220"
+   ],
+   "rationale": "The person chops the rest of the potatoes into chunks and places them into the saucepan."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P03-20240218-190556-79",
+  "P03-20240218-190556-80",
+  "P03-20240218-190556-81",
+  "P03-20240218-190556-82",
+  "P03-20240218-190556-83",
+  "P03-20240218-190556-84",
+  "P03-20240218-190556-85"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

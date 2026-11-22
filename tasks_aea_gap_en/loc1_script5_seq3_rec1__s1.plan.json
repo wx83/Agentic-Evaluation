@@ -1,0 +1,213 @@
+{
+ "task_id": "loc1_script5_seq3_rec1__s1",
+ "prompt_hash": "1bbe4289c0",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-10T00:04:24",
+ "input": {
+  "task_id": "loc1_script5_seq3_rec1__s1",
+  "goal": "Store the charger in the nightstand drawer",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Unplug and retrieve the charger",
+    "annotated_events": [
+     {
+      "id": "snd13",
+      "type": "sound",
+      "label": "Unplugging power cord",
+      "object": "Power cord",
+      "direction": "front (15 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Open the drawer and put the charger away",
+    "annotated_events": [
+     {
+      "id": "snd14",
+      "type": "sound",
+      "label": "Opening drawer",
+      "object": "Drawer",
+      "direction": "side (51 deg off forward)"
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 2
+ },
+ "plan": {
+  "task_id": "loc1_script5_seq3_rec1__s1",
+  "goal": "Store the charger in the nightstand drawer",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The charger is unplugged from the wall outlet.",
+      "objects": [
+       "charger",
+       "wall outlet"
+      ],
+      "verbs": [
+       "unplug"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the charger must be disconnected from power to be moved",
+      "source_ids": [
+       "snd13"
+      ]
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The charger is picked up and held in hand.",
+      "objects": [
+       "charger"
+      ],
+      "verbs": [
+       "retrieve",
+       "pick up"
+      ],
+      "skills": [
+       "action_recognition",
+       "object_recognition"
+      ],
+      "relevance": "the charger must be held to be carried to the nightstand",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "walking to the charger or looking around"
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The nightstand drawer is opened.",
+      "objects": [
+       "nightstand drawer"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the drawer must be open to place the charger inside",
+      "source_ids": [
+       "snd14"
+      ],
+      "enables": "s2e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "placement",
+      "description": "The charger is placed inside the open nightstand drawer.",
+      "objects": [
+       "charger",
+       "nightstand drawer"
+      ],
+      "verbs": [
+       "put",
+       "place"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the charger is stored in its designated location",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "walking to the nightstand"
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e2"
+    ],
+    "ask": "what object is placed in the drawer",
+    "answer_hint": "the charger was retrieved in the previous step"
+   },
+   {
+    "rel_id": "r2",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s1e1",
+     "s2e2"
+    ],
+    "ask": "is the charger connected to power when it is placed in the drawer",
+    "answer_hint": "the charger was unplugged from the outlet in the previous step"
+   },
+   {
+    "rel_id": "r3",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e1",
+     "s2e2"
+    ],
+    "ask": "why can the charger be moved to the drawer",
+    "answer_hint": "the charger was unplugged from the wall outlet in the previous step"
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "after retrieving the charger, the person must decide where to store it"
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "after putting the charger away, the task is complete and the person must decide what to do next"
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2119,
+  "tok_out": 2245,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 3681,
+ "prompt_variant": "aea"
+}

@@ -1,0 +1,52 @@
+{
+ "overall_goal": "Add the sliced mushrooms to the frying pan and cook them while stirring.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Add the sliced mushrooms to the frying pan.",
+   "action_ids": [
+    "P03-20240218-190556-786",
+    "P03-20240218-190556-787",
+    "P03-20240218-190556-788",
+    "P03-20240218-190556-789"
+   ],
+   "rationale": "The person picks up the bowl of mushrooms, pours them into the pan, and sets the empty bowl aside."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Stir the mushrooms to mix them with the other ingredients.",
+   "action_ids": [
+    "P03-20240218-190556-790",
+    "P03-20240218-190556-791",
+    "P03-20240218-190556-792",
+    "P03-20240218-190556-793"
+   ],
+   "rationale": "The person picks up a spatula, stirs the mushrooms in the pan, and then rests the spatula on the edge of the pan."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Stir the mushrooms again to ensure they cook evenly.",
+   "action_ids": [
+    "P03-20240218-190556-801",
+    "P03-20240218-190556-799",
+    "P03-20240218-190556-800",
+    "P03-20240218-190556-804",
+    "P03-20240218-190556-805",
+    "P03-20240218-190556-806"
+   ],
+   "rationale": "The person resumes stirring the mushrooms, adjusts the pan, continues stirring, and then puts the spatula down."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P03-20240218-190556-783",
+  "P03-20240218-190556-784",
+  "P03-20240218-190556-785",
+  "P03-20240218-190556-802",
+  "P03-20240218-190556-803",
+  "P03-20240218-190556-807"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

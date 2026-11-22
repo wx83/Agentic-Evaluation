@@ -1,0 +1,295 @@
+{
+ "overall_goal": "Weigh, rinse, and add the meat to the saucepan, then stir it evenly",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Set up the weighing scale and open the meat packaging",
+   "action_ids": [
+    "P09-20240623-120359-43-6",
+    "P09-20240623-120359-43-7",
+    "P09-20240623-120359-43-8",
+    "P09-20240623-120359-43-9",
+    "P09-20240623-120359-43-10",
+    "P09-20240623-120359-43-11",
+    "P09-20240623-120359-44",
+    "P09-20240623-120359-45",
+    "P09-20240623-120359-46",
+    "P09-20240623-120359-47",
+    "P09-20240623-120359-48",
+    "P09-20240623-120359-51",
+    "P09-20240623-120359-49",
+    "P09-20240623-120359-50",
+    "P09-20240623-120359-52"
+   ],
+   "rationale": "The person clears space, places a bowl on the scale, and opens the bags of beef to prepare for weighing."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Portion the meat into the bowl on the scale",
+   "action_ids": [
+    "P09-20240623-120359-53",
+    "P09-20240623-120359-54",
+    "P09-20240623-120359-55",
+    "P09-20240623-120359-56",
+    "P09-20240623-120359-57",
+    "P09-20240623-120359-58",
+    "P09-20240623-120359-59",
+    "P09-20240623-120359-60",
+    "P09-20240623-120359-61",
+    "P09-20240623-120359-62",
+    "P09-20240623-120359-63",
+    "P09-20240623-120359-64",
+    "P09-20240623-120359-65"
+   ],
+   "rationale": "The person breaks chunks of beef and places them into the bowl on the scale to measure the correct amount."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Rinse the portioned meat in the sink",
+   "action_ids": [
+    "P09-20240623-120359-66",
+    "P09-20240623-120359-67",
+    "P09-20240623-120359-68",
+    "P09-20240623-120359-69",
+    "P09-20240623-120359-70",
+    "P09-20240623-120359-71",
+    "P09-20240623-120359-72"
+   ],
+   "rationale": "The person takes the bowl of weighed beef to the sink and rinses it under running water."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Dry hands and retrieve a freezer bag",
+   "action_ids": [
+    "P09-20240623-120359-73",
+    "P09-20240623-120359-74",
+    "P09-20240623-120359-75",
+    "P09-20240623-120359-76",
+    "P09-20240623-120359-77",
+    "P09-20240623-120359-78",
+    "P09-20240623-120359-79",
+    "P09-20240623-120359-80",
+    "P09-20240623-120359-81",
+    "P09-20240623-120359-82",
+    "P09-20240623-120359-84",
+    "P09-20240623-120359-83"
+   ],
+   "rationale": "The person dries their hands and gets a freezer bag from a drawer to store the leftover meat."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Pack the excess meat into the freezer bag and store it in the freezer",
+   "action_ids": [
+    "P09-20240623-120359-85",
+    "P09-20240623-120359-87",
+    "P09-20240623-120359-88",
+    "P09-20240623-120359-89",
+    "P09-20240623-120359-90",
+    "P09-20240623-120359-91",
+    "P09-20240623-120359-92",
+    "P09-20240623-120359-93",
+    "P09-20240623-120359-94",
+    "P09-20240623-120359-95",
+    "P09-20240623-120359-96"
+   ],
+   "rationale": "The person places the remaining chunks of beef into the freezer bag, ties it, and puts it in the freezer."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Rinse out the discarded meat packaging",
+   "action_ids": [
+    "P09-20240623-120359-97",
+    "P09-20240623-120359-98",
+    "P09-20240623-120359-99",
+    "P09-20240623-120359-100",
+    "P09-20240623-120359-101",
+    "P09-20240623-120359-102",
+    "P09-20240623-120359-103",
+    "P09-20240623-120359-104",
+    "P09-20240623-120359-105",
+    "P09-20240623-120359-106",
+    "P09-20240623-120359-107"
+   ],
+   "rationale": "The person rinses the empty meat bags under the tap and squeezes out excess water before discarding them."
+  },
+  {
+   "goal_id": "e7",
+   "description": "Clear the sink and wash hands after handling raw meat",
+   "action_ids": [
+    "P09-20240623-120359-108",
+    "P09-20240623-120359-109",
+    "P09-20240623-120359-111",
+    "P09-20240623-120359-110",
+    "P09-20240623-120359-112",
+    "P09-20240623-120359-113",
+    "P09-20240623-120359-114",
+    "P09-20240623-120359-115",
+    "P09-20240623-120359-116",
+    "P09-20240623-120359-117",
+    "P09-20240623-120359-118",
+    "P09-20240623-120359-118-1",
+    "P09-20240623-120359-118-2",
+    "P09-20240623-120359-118-3",
+    "P09-20240623-120359-118-4"
+   ],
+   "rationale": "The person moves the bowls and saucepan out of the sink, then washes their hands with soap to maintain hygiene."
+  },
+  {
+   "goal_id": "e8",
+   "description": "Rinse the meat again",
+   "action_ids": [
+    "P09-20240623-120359-169",
+    "P09-20240623-120359-170",
+    "P09-20240623-120359-171",
+    "P09-20240623-120359-172",
+    "P09-20240623-120359-173",
+    "P09-20240623-120359-174",
+    "P09-20240623-120359-175",
+    "P09-20240623-120359-176",
+    "P09-20240623-120359-177",
+    "P09-20240623-120359-178",
+    "P09-20240623-120359-179",
+    "P09-20240623-120359-180"
+   ],
+   "rationale": "The person returns to the sink to rinse the beef in the bowl a second time."
+  },
+  {
+   "goal_id": "e9",
+   "description": "Rinse the meat a third time",
+   "action_ids": [
+    "P09-20240623-120359-209",
+    "P09-20240623-120359-210",
+    "P09-20240623-120359-211",
+    "P09-20240623-120359-212",
+    "P09-20240623-120359-213",
+    "P09-20240623-120359-216",
+    "P09-20240623-120359-215",
+    "P09-20240623-120359-217",
+    "P09-20240623-120359-219",
+    "P09-20240623-120359-221",
+    "P09-20240623-120359-222"
+   ],
+   "rationale": "The person rinses the beef in the bowl once more under the running tap."
+  },
+  {
+   "goal_id": "e10",
+   "description": "Add the rinsed meat to the saucepan on the hob",
+   "action_ids": [
+    "P09-20240623-120359-223",
+    "P09-20240623-120359-224",
+    "P09-20240623-120359-225",
+    "P09-20240623-120359-226",
+    "P09-20240623-120359-227",
+    "P09-20240623-120359-228",
+    "P09-20240623-120359-229",
+    "P09-20240623-120359-230",
+    "P09-20240623-120359-231",
+    "P09-20240623-120359-232",
+    "P09-20240623-120359-233",
+    "P09-20240623-120359-234",
+    "P09-20240623-120359-236"
+   ],
+   "rationale": "The person takes the bowl of rinsed beef to the hob and adds the meat pieces into the saucepan."
+  },
+  {
+   "goal_id": "e11",
+   "description": "Discard the meat rinsing water and dry hands",
+   "action_ids": [
+    "P09-20240623-120359-237",
+    "P09-20240623-120359-238",
+    "P09-20240623-120359-240",
+    "P09-20240623-120359-242"
+   ],
+   "rationale": "The person pours out the remaining water from the meat bowl into the sink and dries their hands."
+  },
+  {
+   "goal_id": "e12",
+   "description": "Stir the meat in the saucepan and cover with the lid",
+   "action_ids": [
+    "P09-20240623-120359-255",
+    "P09-20240623-120359-254",
+    "P09-20240623-120359-256",
+    "P09-20240623-120359-257",
+    "P09-20240623-120359-258",
+    "P09-20240623-120359-259",
+    "P09-20240623-120359-260",
+    "P09-20240623-120359-261",
+    "P09-20240623-120359-262",
+    "P09-20240623-120359-263"
+   ],
+   "rationale": "The person stirs the meat in the saucepan with a tablespoon, adjusts the heat, and places the lid on."
+  },
+  {
+   "goal_id": "e13",
+   "description": "Lift the lid to stir the meat again",
+   "action_ids": [
+    "P09-20240623-120359-325",
+    "P09-20240623-120359-326",
+    "P09-20240623-120359-327",
+    "P09-20240623-120359-328"
+   ],
+   "rationale": "The person removes the saucepan lid to stir the meat and then replaces the lid."
+  },
+  {
+   "goal_id": "e14",
+   "description": "Lift the lid to stir the meat once more",
+   "action_ids": [
+    "P09-20240623-120359-368",
+    "P09-20240623-120359-369",
+    "P09-20240623-120359-369-1",
+    "P09-20240623-120359-369-2",
+    "P09-20240623-120359-369-3",
+    "P09-20240623-120359-369-4"
+   ],
+   "rationale": "The person picks up the lid and stirs the contents of the saucepan again."
+  },
+  {
+   "goal_id": "e15",
+   "description": "Hear sizzling, lift the lid, and stir the meat",
+   "action_ids": [
+    "P09-20240623-120359-492",
+    "P09-20240623-120359-493",
+    "P09-20240623-120359-494",
+    "P09-20240623-120359-495",
+    "P09-20240623-120359-496",
+    "P09-20240623-120359-497"
+   ],
+   "rationale": "Hearing a sizzling sound, the person lifts the saucepan lid and stirs the meat to prevent burning."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P09-20240623-120359-0-1",
+  "P09-20240623-120359-0-2",
+  "P09-20240623-120359-0-3",
+  "P09-20240623-120359-0-4",
+  "P09-20240623-120359-0-5",
+  "P09-20240623-120359-0-6",
+  "P09-20240623-120359-0-7",
+  "P09-20240623-120359-0-8",
+  "P09-20240623-120359-0-9",
+  "P09-20240623-120359-0-10",
+  "P09-20240623-120359-0-11",
+  "P09-20240623-120359-0-12",
+  "P09-20240623-120359-1",
+  "P09-20240623-120359-2",
+  "P09-20240623-120359-3",
+  "P09-20240623-120359-4",
+  "P09-20240623-120359-5",
+  "P09-20240623-120359-181",
+  "P09-20240623-120359-486",
+  "P09-20240623-120359-487",
+  "P09-20240623-120359-488",
+  "P09-20240623-120359-489",
+  "P09-20240623-120359-490",
+  "P09-20240623-120359-491",
+  "P09-20240623-120359-498",
+  "P09-20240623-120359-499",
+  "P09-20240623-120359-500",
+  "P09-20240623-120359-501",
+  "P09-20240623-120359-502"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

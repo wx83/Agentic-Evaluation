@@ -1,0 +1,116 @@
+{
+ "task_id": "loc2_script5_seq1_rec1__s0",
+ "goal": "Bring the luggage into the bedroom and open it",
+ "clip_goal": "Bring luggage into the bedroom and open it",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "loc2_script5_seq1_rec1",
+ "draft_steps": [
+  "Unlock and open the front door",
+  "Enter the house",
+  "Pull the luggage to the bedroom",
+  "Set the luggage down on the floor",
+  "Unzip and open the suitcase",
+  "Retrieve a shirt from the suitcase"
+ ],
+ "clip_start_sec": 4.0,
+ "clip_end_sec": 40.0,
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Open the front door and enter the house pulling the luggage",
+   "t0": 5.05,
+   "t1": 14.05,
+   "action_ids": [
+    "loc2_script5_seq1_rec1-n1",
+    "loc2_script5_seq1_rec1-n2",
+    "loc2_script5_seq1_rec1-n3"
+   ],
+   "method_e_goal_id": "E_g1",
+   "annotated_events": [
+    {
+     "id": "snd0",
+     "type": "sound",
+     "label": "Door opens",
+     "object": "door",
+     "direction": "front (18 deg off forward)"
+    },
+    {
+     "id": "snd1",
+     "type": "sound",
+     "label": "Rolling",
+     "object": "luggage",
+     "direction": "front (45 deg off forward)"
+    },
+    {
+     "id": "snd2",
+     "type": "sound",
+     "label": "Rolling",
+     "object": "luggage",
+     "direction": "side (60 deg off forward)"
+    },
+    {
+     "id": "sp0",
+     "type": "speech",
+     "text": "I'm recording."
+    },
+    {
+     "id": "sp1",
+     "type": "speech",
+     "text": "Coming down the hallway."
+    }
+   ]
+  },
+  {
+   "idx": 2,
+   "text": "Walk into the bedroom and set down the luggage",
+   "t0": 22.05,
+   "t1": 28.05,
+   "action_ids": [
+    "loc2_script5_seq1_rec1-n4",
+    "loc2_script5_seq1_rec1-n5",
+    "loc2_script5_seq1_rec1-n6"
+   ],
+   "method_e_goal_id": "E_g2"
+  },
+  {
+   "idx": 3,
+   "text": "Open and unpack the suitcase",
+   "t0": 30.05,
+   "t1": 39.05,
+   "action_ids": [
+    "loc2_script5_seq1_rec1-n7",
+    "loc2_script5_seq1_rec1-n8",
+    "loc2_script5_seq1_rec1-n9",
+    "loc2_script5_seq1_rec1-n10"
+   ],
+   "method_e_goal_id": "E_g3",
+   "annotated_events": [
+    {
+     "id": "snd3",
+     "type": "sound",
+     "label": "Suitcase opening",
+     "object": "Suitcase",
+     "direction": "front (24 deg off forward)"
+    },
+    {
+     "id": "snd4",
+     "type": "sound",
+     "label": "Fabric grabbing",
+     "object": "Fabric"
+    },
+    {
+     "id": "snd5",
+     "type": "sound",
+     "label": "Fabric grabbing",
+     "object": "Fabric"
+    }
+   ]
+  }
+ ],
+ "sound_cues": [],
+ "source": {
+  "method": "E_aea+audio_gap+enabling",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out_aea_gap_en/loc2_script5_seq1_rec1__s0/merged.json"
+ }
+}

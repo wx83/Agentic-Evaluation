@@ -1,0 +1,81 @@
+{
+ "task_id": "loc1_script4_seq5_rec1__s0",
+ "goal": "Bring food to the table and sit down",
+ "clip_goal": "serve food and sit at the table",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "loc1_script4_seq5_rec1",
+ "draft_steps": [
+  "Open the drawer and take out a fork.",
+  "Pick up the plate of food from the counter.",
+  "Carry the plate to the dining table.",
+  "Place the plate on the table.",
+  "Pull out a chair and sit down."
+ ],
+ "clip_start_sec": 3.0,
+ "clip_end_sec": 26.0,
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Open the drawer and take out a fork",
+   "t0": 4.05,
+   "t1": 7.05,
+   "action_ids": [
+    "loc1_script4_seq5_rec1-n0",
+    "loc1_script4_seq5_rec1-n1"
+   ],
+   "method_e_goal_id": "E_g1",
+   "annotated_events": [
+    {
+     "id": "snd0",
+     "type": "sound",
+     "label": "Drawer open",
+     "object": "drawer",
+     "direction": "front (6 deg off forward)"
+    },
+    {
+     "id": "snd1",
+     "type": "sound",
+     "label": "Drawer close",
+     "object": "drawer",
+     "direction": "side (57 deg off forward)"
+    }
+   ]
+  },
+  {
+   "idx": 2,
+   "text": "Carry the plate of food to the dining table and put it down",
+   "t0": 10.05,
+   "t1": 20.05,
+   "action_ids": [
+    "loc1_script4_seq5_rec1-n2",
+    "loc1_script4_seq5_rec1-n3",
+    "loc1_script4_seq5_rec1-n4"
+   ],
+   "method_e_goal_id": "E_g2"
+  },
+  {
+   "idx": 3,
+   "text": "Pull out a chair and sit down at the table",
+   "t0": 24.05,
+   "t1": 25.05,
+   "action_ids": [
+    "loc1_script4_seq5_rec1-n5"
+   ],
+   "method_e_goal_id": "E_g3",
+   "annotated_events": [
+    {
+     "id": "snd2",
+     "type": "sound",
+     "label": "chair movement",
+     "object": "chair"
+    }
+   ]
+  }
+ ],
+ "sound_cues": [],
+ "source": {
+  "method": "E_aea+audio_gap+enabling+video",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out_aea_video/loc1_script4_seq5_rec1__s0/merged.json"
+ }
+}

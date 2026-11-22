@@ -1,0 +1,97 @@
+{
+ "overall_goal": "Measure spices, prepare a saucepan with oil, and add the spices to the pan.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Measure black peppercorn into a bowl.",
+   "action_ids": [
+    "P09-20240623-120359-30",
+    "P09-20240623-120359-29-15",
+    "P09-20240623-120359-29-16",
+    "P09-20240623-120359-29-17",
+    "P09-20240623-120359-29-18",
+    "P09-20240623-120359-31",
+    "P09-20240623-120359-31-1"
+   ],
+   "rationale": "The person opens a jar, scoops out black peppercorn, adds it to a bowl on a weighing scale, and closes the jar."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Measure cardamom pods into the bowl.",
+   "action_ids": [
+    "P09-20240623-120359-32",
+    "P09-20240623-120359-33",
+    "P09-20240623-120359-34",
+    "P09-20240623-120359-34-1",
+    "P09-20240623-120359-34-2",
+    "P09-20240623-120359-34-3",
+    "P09-20240623-120359-34-4"
+   ],
+   "rationale": "The person opens a bottle of spices, scoops cardamom pods into the bowl, returns the excess, and closes the jar."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Measure cinnamon sticks and another spice into the bowl.",
+   "action_ids": [
+    "P09-20240623-120359-34-5",
+    "P09-20240623-120359-34-6",
+    "P09-20240623-120359-34-7",
+    "P09-20240623-120359-34-8",
+    "P09-20240623-120359-40-4",
+    "P09-20240623-120359-40-5",
+    "P09-20240623-120359-40-6",
+    "P09-20240623-120359-40-7",
+    "P09-20240623-120359-40-8",
+    "P09-20240623-120359-40-9"
+   ],
+   "rationale": "The person opens two more condiment jars, scooping cinnamon sticks and another spice into the bowl."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Retrieve a saucepan and place it on the burner.",
+   "action_ids": [
+    "P09-20240623-120359-41-10",
+    "P09-20240623-120359-41-11",
+    "P09-20240623-120359-41-12",
+    "P09-20240623-120359-41-13",
+    "P09-20240623-120359-41-14",
+    "P09-20240623-120359-41-15",
+    "P09-20240623-120359-41-16",
+    "P09-20240623-120359-41-17"
+   ],
+   "rationale": "The person pulls a red saucepan from the cabinet, manages the lids, and places the pan on the stove."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Pour oil into the saucepan.",
+   "action_ids": [
+    "P09-20240623-120359-144",
+    "P09-20240623-120359-145",
+    "P09-20240623-120359-146",
+    "P09-20240623-120359-167"
+   ],
+   "rationale": "The person opens an oil bottle, retrieves a beaker, and pours oil into the saucepan."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Add the measured spices to the saucepan.",
+   "action_ids": [
+    "P09-20240623-120359-186",
+    "P09-20240623-120359-200",
+    "P09-20240623-120359-201",
+    "P09-20240623-120359-202",
+    "P09-20240623-120359-203",
+    "P09-20240623-120359-204-6"
+   ],
+   "rationale": "The person stirs the bowl of spices and transfers them into the saucepan."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P09-20240623-120359-189",
+  "P09-20240623-120359-199"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

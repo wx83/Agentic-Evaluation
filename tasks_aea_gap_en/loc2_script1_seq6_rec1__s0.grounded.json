@@ -1,0 +1,72 @@
+{
+ "task_id": "loc2_script1_seq6_rec1__s0",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person grabs the bag of pretzels.",
+   "skills": [
+    "action_recognition",
+    "object_recognition"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 62.05,
+   "t1": 63.05,
+   "record": "caption:loc2_script1_seq6_rec1-n24",
+   "record_text": "Grabbing pretzels",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person pours pretzels into the first bowl, making a pouring sound.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding",
+    "sound_movement_binding"
+   ],
+   "source_ids": [
+    "snd22"
+   ],
+   "matched": true,
+   "t0": 65.05,
+   "t1": 66.05,
+   "record": "caption:loc2_script1_seq6_rec1-n25",
+   "record_text": "Pouring pretzels into bowl",
+   "score": 6.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e3",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person pours pretzels into the second bowl, making a pouring sound.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding",
+    "sound_movement_binding"
+   ],
+   "source_ids": [
+    "snd23"
+   ],
+   "matched": true,
+   "t0": 65.05,
+   "t1": 66.05,
+   "record": "caption:loc2_script1_seq6_rec1-n25",
+   "record_text": "Pouring pretzels into bowl",
+   "score": 6.5,
+   "via": "caption"
+  }
+ ],
+ "n_events": 3,
+ "n_matched": 3,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 1
+}

@@ -1,0 +1,53 @@
+{
+ "overall_goal": "Cook the uttapam pancake until it is fully done",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Adjust the flame and press the pancake to cook it evenly",
+   "action_ids": [
+    "P06-20240510-094438-5",
+    "P06-20240510-094438-6",
+    "P06-20240510-094438-7",
+    "P06-20240510-094438-11",
+    "P06-20240510-094438-8",
+    "P06-20240510-094438-9",
+    "P06-20240510-094438-10",
+    "P06-20240510-094438-12",
+    "P06-20240510-094438-13",
+    "P06-20240510-094438-14",
+    "P06-20240510-094438-15"
+   ],
+   "rationale": "The person picks up a spatula, adjusts the stove's flame, and repeatedly presses the pancake to ensure it cooks evenly."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Turn on the chimney and continue pressing the pancake to cook it evenly",
+   "action_ids": [
+    "P06-20240510-094438-34",
+    "P06-20240510-094438-35",
+    "P06-20240510-094438-41",
+    "P06-20240510-094438-42",
+    "P06-20240510-094438-43",
+    "P06-20240510-094438-44",
+    "P06-20240510-094438-45"
+   ],
+   "rationale": "The person turns on the chimney to clear the air and continues to press and check the pancake with the spatula."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Flip the pancake and press it to cook the other side",
+   "action_ids": [
+    "P06-20240510-094438-46",
+    "P06-20240510-094438-47",
+    "P06-20240510-094438-48",
+    "P06-20240510-094438-49"
+   ],
+   "rationale": "The person flips the pancake over and presses it down to cook the other side."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

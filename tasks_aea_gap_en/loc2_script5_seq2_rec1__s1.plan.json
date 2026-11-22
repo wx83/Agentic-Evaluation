@@ -1,0 +1,447 @@
+{
+ "task_id": "loc2_script5_seq2_rec1__s1",
+ "prompt_hash": "4165e95d10",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-10T00:06:23",
+ "input": {
+  "task_id": "loc2_script5_seq2_rec1__s1",
+  "goal": "Start a load of laundry",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Load clothes into the washing machine",
+    "annotated_events": [
+     {
+      "id": "snd8",
+      "type": "sound",
+      "label": "clothes being picked up",
+      "object": "clothing",
+      "direction": "front (6 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Retrieve detergent, add it to the washer, and put it away",
+    "annotated_events": [
+     {
+      "id": "snd9",
+      "type": "sound",
+      "label": "cabinet opening",
+      "object": "cabinet",
+      "direction": "front (6 deg off forward)"
+     },
+     {
+      "id": "snd10",
+      "type": "sound",
+      "label": "item being picked up",
+      "object": "object",
+      "direction": "front (3 deg off forward)"
+     },
+     {
+      "id": "snd11",
+      "type": "sound",
+      "label": "lid being opened",
+      "object": "lid",
+      "direction": "front (3 deg off forward)"
+     },
+     {
+      "id": "snd12",
+      "type": "sound",
+      "label": "item being picked up",
+      "object": "object",
+      "direction": "front (27 deg off forward)"
+     },
+     {
+      "id": "snd13",
+      "type": "sound",
+      "label": "lid being closed",
+      "object": "lid",
+      "direction": "front (21 deg off forward)"
+     },
+     {
+      "id": "snd14",
+      "type": "sound",
+      "label": "cabinet closing",
+      "object": "cabinet",
+      "direction": "front (12 deg off forward)"
+     },
+     {
+      "id": "snd15",
+      "type": "sound",
+      "label": "item being moved",
+      "object": "item",
+      "direction": "front (9 deg off forward)"
+     },
+     {
+      "id": "snd16",
+      "type": "sound",
+      "label": "washing machine door close",
+      "object": "washing machine",
+      "direction": "front (21 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 3,
+    "text": "Close the washing machine and start the wash cycle",
+    "annotated_events": [
+     {
+      "id": "snd15",
+      "type": "sound",
+      "label": "item being moved",
+      "object": "item",
+      "direction": "front (9 deg off forward)"
+     },
+     {
+      "id": "snd16",
+      "type": "sound",
+      "label": "washing machine door close",
+      "object": "washing machine",
+      "direction": "front (21 deg off forward)"
+     },
+     {
+      "id": "snd17",
+      "type": "sound",
+      "label": "washing machine dial turn",
+      "object": "washing machine",
+      "direction": "front (9 deg off forward)"
+     },
+     {
+      "id": "snd18",
+      "type": "sound",
+      "label": "washing machine dial turn",
+      "object": "washing machine",
+      "direction": "front (6 deg off forward)"
+     },
+     {
+      "id": "snd19",
+      "type": "sound",
+      "label": "washing machine button press",
+      "object": "washing machine",
+      "direction": "front (3 deg off forward)"
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 3
+ },
+ "plan": {
+  "task_id": "loc2_script5_seq2_rec1__s1",
+  "goal": "Start a load of laundry",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The washing machine door is opened.",
+      "objects": [
+       "washing machine door",
+       "washing machine"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the washing machine is closed: clothes cannot be loaded",
+      "source_ids": [],
+      "enables": "s1e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "Clothes are picked up and loaded into the washing machine.",
+      "objects": [
+       "clothes",
+       "washing machine"
+      ],
+      "verbs": [
+       "pick",
+       "load"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "clothes must be placed in the washing machine to be washed",
+      "source_ids": [
+       "snd8"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The cabinet is opened and the detergent is picked up.",
+      "objects": [
+       "cabinet",
+       "detergent"
+      ],
+      "verbs": [
+       "open",
+       "pick"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the cabinet is closed: the detergent cannot be retrieved",
+      "source_ids": [
+       "snd9",
+       "snd10"
+      ],
+      "enables": "s2e3",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The lid of the detergent is opened.",
+      "objects": [
+       "detergent lid",
+       "detergent"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the detergent lid is closed: detergent cannot be poured",
+      "source_ids": [
+       "snd11"
+      ],
+      "enables": "s2e3",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s2e3",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "Detergent is poured into the washing machine.",
+      "objects": [
+       "detergent",
+       "washing machine"
+      ],
+      "verbs": [
+       "pour"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "detergent is needed to wash the clothes",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e4",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The detergent lid is closed and the cabinet is closed.",
+      "objects": [
+       "detergent lid",
+       "cabinet"
+      ],
+      "verbs": [
+       "close"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the detergent must be put away and the cabinet closed to keep the area tidy",
+      "source_ids": [
+       "snd13",
+       "snd14"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The washing machine door is closed.",
+      "objects": [
+       "washing machine door",
+       "washing machine"
+      ],
+      "verbs": [
+       "close"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the washing machine door must be closed to start the cycle",
+      "source_ids": [
+       "snd16"
+      ]
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The washing machine dial is turned.",
+      "objects": [
+       "washing machine dial",
+       "washing machine"
+      ],
+      "verbs": [
+       "turn"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the washing machine dial must be set to the correct cycle: the machine cannot be started otherwise",
+      "source_ids": [
+       "snd17",
+       "snd18"
+      ],
+      "enables": "s3e3",
+      "enabling_kind": "setup"
+     },
+     {
+      "event_id": "s3e3",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The washing machine button is pressed to start the cycle.",
+      "objects": [
+       "washing machine button",
+       "washing machine"
+      ],
+      "verbs": [
+       "press"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the button must be pressed to start the wash cycle",
+      "source_ids": [
+       "snd19"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e3"
+    ],
+    "ask": "Why is the detergent being poured into the washing machine?",
+    "answer_hint": "Clothes were loaded into the washing machine in the previous step."
+   },
+   {
+    "rel_id": "r2",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s1e1",
+     "s2e3"
+    ],
+    "ask": "Is the washing machine door open or closed while pouring the detergent?",
+    "answer_hint": "The washing machine door was opened in the previous step and not closed yet."
+   },
+   {
+    "rel_id": "r3",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e3",
+     "s3e1"
+    ],
+    "ask": "Why is the washing machine door being closed?",
+    "answer_hint": "Detergent was added to the washing machine in the previous step."
+   },
+   {
+    "rel_id": "r4",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s2e4",
+     "s3e2"
+    ],
+    "ask": "Is the cabinet open or closed while turning the dial?",
+    "answer_hint": "The cabinet was closed in the previous step."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "After loading the clothes, the person must decide to retrieve the detergent."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "After adding the detergent and putting it away, the person must decide to close the machine and start the cycle."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "After starting the wash cycle, the person must decide that the task is complete."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2637,
+  "tok_out": 4581,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 7404,
+ "prompt_variant": "aea"
+}

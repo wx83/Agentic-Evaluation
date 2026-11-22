@@ -1,0 +1,79 @@
+{
+ "task_id": "loc1_script5_seq2_rec1__s1",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The washing machine door is opened.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd0"
+   ],
+   "matched": true,
+   "t0": 24.05,
+   "t1": 29.05,
+   "record": "caption:loc1_script5_seq2_rec1-n9",
+   "record_text": "opening washing machine",
+   "score": 6.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "Laundry detergent is poured into the washing machine.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 51.05,
+   "t1": 52.05,
+   "record": "caption:loc1_script5_seq2_rec1-n16",
+   "record_text": "Pours detergent",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The washing machine door is closed.",
+   "skills": [
+    "action_recognition"
+   ],
+   "source_ids": [],
+   "matched": false,
+   "miss_kind": "inferred_no_annotation"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "A switch is clicked to start the washing machine.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd2"
+   ],
+   "matched": true,
+   "t0": 64.21,
+   "t1": 64.38,
+   "record": "sound:snd2",
+   "via": "sound_via_source"
+  }
+ ],
+ "n_events": 4,
+ "n_matched": 3,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 2
+}

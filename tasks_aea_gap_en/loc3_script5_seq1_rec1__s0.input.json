@@ -1,0 +1,67 @@
+{
+ "task_id": "loc3_script5_seq1_rec1__s0",
+ "goal": "Unpack items from a backpack onto the bed",
+ "clip_goal": "unpack items from a backpack",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "loc3_script5_seq1_rec1",
+ "draft_steps": [
+  "Reach into the backpack",
+  "Pull clothes out of the backpack",
+  "Place the clothes on the bed",
+  "Pull a glasses case out of the backpack",
+  "Place the glasses case on the bed"
+ ],
+ "clip_start_sec": 61.0,
+ "clip_end_sec": 78.0,
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Reach into the backpack and retrieve clothes",
+   "t0": 64.05,
+   "t1": 69.05,
+   "action_ids": [
+    "loc3_script5_seq1_rec1-n17",
+    "loc3_script5_seq1_rec1-n18",
+    "loc3_script5_seq1_rec1-n19",
+    "loc3_script5_seq1_rec1-n20"
+   ],
+   "method_e_goal_id": "E_g1",
+   "annotated_events": [
+    {
+     "id": "snd7",
+     "type": "sound",
+     "label": "Rustling",
+     "object": "Clothing"
+    }
+   ]
+  },
+  {
+   "idx": 2,
+   "text": "Place and sort the clothes on the bed",
+   "t0": 69.05,
+   "t1": 71.05,
+   "action_ids": [
+    "loc3_script5_seq1_rec1-n21",
+    "loc3_script5_seq1_rec1-n22"
+   ],
+   "method_e_goal_id": "E_g2"
+  },
+  {
+   "idx": 3,
+   "text": "Retrieve glasses and place them on the bed",
+   "t0": 74.05,
+   "t1": 77.05,
+   "action_ids": [
+    "loc3_script5_seq1_rec1-n23",
+    "loc3_script5_seq1_rec1-n24"
+   ],
+   "method_e_goal_id": "E_g3"
+  }
+ ],
+ "sound_cues": [],
+ "source": {
+  "method": "E_aea+audio_gap+enabling",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out_aea_gap_en/loc3_script5_seq1_rec1__s0/merged.json"
+ }
+}

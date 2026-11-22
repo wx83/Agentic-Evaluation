@@ -1,0 +1,114 @@
+{
+ "task_id": "loc2_script1_seq6_rec1__s1",
+ "goal": "Retrieve drinks from the refrigerator and put them on the table",
+ "clip_goal": "Fetch drinks from the fridge and place them on the table",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "loc2_script1_seq6_rec1",
+ "draft_steps": [
+  "Open the refrigerator",
+  "Take out cans of drinks",
+  "Close the refrigerator",
+  "Walk to the living room",
+  "Place the drinks on the table"
+ ],
+ "clip_start_sec": 115.0,
+ "clip_end_sec": 145.0,
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Walk to the refrigerator, open it, and take out the drinks",
+   "t0": 116.05,
+   "t1": 128.05,
+   "action_ids": [
+    "loc2_script1_seq6_rec1-n33",
+    "loc2_script1_seq6_rec1-n34",
+    "loc2_script1_seq6_rec1-n35",
+    "loc2_script1_seq6_rec1-n36",
+    "loc2_script1_seq6_rec1-n37"
+   ],
+   "method_e_goal_id": "E_g1",
+   "annotated_events": [
+    {
+     "id": "snd30",
+     "type": "sound",
+     "label": "opening refrigerator",
+     "object": "refrigerator",
+     "direction": "front (15 deg off forward)"
+    },
+    {
+     "id": "snd31",
+     "type": "sound",
+     "label": "Refrigerator door opens",
+     "object": "refrigerator",
+     "direction": "front (3 deg off forward)"
+    },
+    {
+     "id": "snd32",
+     "type": "sound",
+     "label": "Soda can being removed from refrigerator",
+     "object": "soda can",
+     "direction": "front (6 deg off forward)"
+    },
+    {
+     "id": "snd33",
+     "type": "sound",
+     "label": "Soda can being removed from refrigerator",
+     "object": "soda can",
+     "direction": "front (9 deg off forward)"
+    },
+    {
+     "id": "snd34",
+     "type": "sound",
+     "label": "Refrigerator door shuts",
+     "object": "refrigerator door",
+     "direction": "front (3 deg off forward)"
+    },
+    {
+     "id": "sp8",
+     "type": "speech",
+     "text": "To do."
+    },
+    {
+     "id": "sp9",
+     "type": "speech",
+     "text": "Set some of these."
+    }
+   ]
+  },
+  {
+   "idx": 2,
+   "text": "Walk to the table and place the drinks down",
+   "t0": 135.05,
+   "t1": 144.05,
+   "action_ids": [
+    "loc2_script1_seq6_rec1-n38",
+    "loc2_script1_seq6_rec1-n39",
+    "loc2_script1_seq6_rec1-n40",
+    "loc2_script1_seq6_rec1-n41"
+   ],
+   "method_e_goal_id": "E_g2",
+   "annotated_events": [
+    {
+     "id": "snd35",
+     "type": "sound",
+     "label": "can dropping onto table",
+     "object": "can",
+     "direction": "front (3 deg off forward)"
+    },
+    {
+     "id": "snd36",
+     "type": "sound",
+     "label": "can dropping onto table",
+     "object": "can",
+     "direction": "front (6 deg off forward)"
+    }
+   ]
+  }
+ ],
+ "sound_cues": [],
+ "source": {
+  "method": "E_aea+audio_gap+enabling",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out_aea_gap_en/loc2_script1_seq6_rec1__s1/merged.json"
+ }
+}

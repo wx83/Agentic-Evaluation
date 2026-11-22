@@ -1,0 +1,61 @@
+{
+ "overall_goal": "Add water to the curry, stir it, and remove the cinnamon stick.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Boil water and pour it into the curry",
+   "action_ids": [
+    "P05-20240423-180529-121",
+    "P05-20240423-180529-122",
+    "P05-20240423-180529-123",
+    "P05-20240423-180529-124",
+    "P05-20240423-180529-125",
+    "P05-20240423-180529-126",
+    "P05-20240423-180529-205",
+    "P05-20240423-180529-206",
+    "P05-20240423-180529-207"
+   ],
+   "rationale": "The person fills the kettle, boils it, and adds the hot water to the curry to prevent it from drying out."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Put on an oven glove, remove the lid, and stir the curry",
+   "action_ids": [
+    "P05-20240423-180529-304",
+    "P05-20240423-180529-305",
+    "P05-20240423-180529-306",
+    "P05-20240423-180529-307",
+    "P05-20240423-180529-308",
+    "P05-20240423-180529-309",
+    "P05-20240423-180529-310"
+   ],
+   "rationale": "The person safely removes the hot lid using an oven glove and stirs the curry with a wooden spoon."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Remove the cinnamon stick from the curry and discard it",
+   "action_ids": [
+    "P05-20240423-180529-311",
+    "P05-20240423-180529-312",
+    "P05-20240423-180529-313",
+    "P05-20240423-180529-314"
+   ],
+   "rationale": "The person fishes out the cinnamon stick from the curry and throws it into the bin."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P05-20240423-180529-118",
+  "P05-20240423-180529-119",
+  "P05-20240423-180529-120",
+  "P05-20240423-180529-298",
+  "P05-20240423-180529-299",
+  "P05-20240423-180529-300",
+  "P05-20240423-180529-301",
+  "P05-20240423-180529-302",
+  "P05-20240423-180529-303"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

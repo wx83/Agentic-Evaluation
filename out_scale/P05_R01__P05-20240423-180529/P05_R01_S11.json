@@ -1,0 +1,58 @@
+{
+ "overall_goal": "Add coconut milk and freshly squeezed lemon juice to the curry to taste",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve coconut milk from the fridge and prepare measuring tools",
+   "action_ids": [
+    "P05-20240423-180529-211",
+    "P05-20240423-180529-212",
+    "P05-20240423-180529-213",
+    "P05-20240423-180529-214",
+    "P05-20240423-180529-215",
+    "P05-20240423-180529-216",
+    "P05-20240423-180529-217",
+    "P05-20240423-180529-218",
+    "P05-20240423-180529-219",
+    "P05-20240423-180529-220"
+   ],
+   "rationale": "The person gets the coconut milk from the fridge, then retrieves a spoon and scales from the drawer to prepare for measuring."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Measure and add coconut milk to the curry",
+   "action_ids": [
+    "P05-20240423-180529-221",
+    "P05-20240423-180529-222",
+    "P05-20240423-180529-223",
+    "P05-20240423-180529-224"
+   ],
+   "rationale": "The person weighs the coconut milk and spoons it into the curry."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Taste the curry, cut a lemon segment, and squeeze the juice into the curry",
+   "action_ids": [
+    "P05-20240423-180529-235",
+    "P05-20240423-180529-237",
+    "P05-20240423-180529-238",
+    "P05-20240423-180529-239",
+    "P05-20240423-180529-240",
+    "P05-20240423-180529-241",
+    "P05-20240423-180529-242",
+    "P05-20240423-180529-243",
+    "P05-20240423-180529-244",
+    "P05-20240423-180529-245",
+    "P05-20240423-180529-246",
+    "P05-20240423-180529-247",
+    "P05-20240423-180529-248"
+   ],
+   "rationale": "The person tastes the curry, decides it needs acid, cleans a knife, cuts a segment of lemon, and squeezes the juice into the dish."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

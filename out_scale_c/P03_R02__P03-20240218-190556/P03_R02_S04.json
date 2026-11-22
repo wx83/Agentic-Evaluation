@@ -1,0 +1,95 @@
+{
+ "overall_goal": "Peel and finely chop an onion",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Prepare the workspace and retrieve an onion",
+   "action_ids": [
+    "P03-20240218-190556-405",
+    "P03-20240218-190556-406",
+    "P03-20240218-190556-407",
+    "P03-20240218-190556-408",
+    "P03-20240218-190556-409",
+    "P03-20240218-190556-410",
+    "P03-20240218-190556-411",
+    "P03-20240218-190556-412",
+    "P03-20240218-190556-413"
+   ],
+   "rationale": "The person clears the kitchen top and gets an onion from the storage bag to prepare for chopping."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Halve and peel the onion",
+   "action_ids": [
+    "P03-20240218-190556-414",
+    "P03-20240218-190556-415",
+    "P03-20240218-190556-416",
+    "P03-20240218-190556-417",
+    "P03-20240218-190556-418",
+    "P03-20240218-190556-419",
+    "P03-20240218-190556-422",
+    "P03-20240218-190556-423",
+    "P03-20240218-190556-424"
+   ],
+   "rationale": "The person cuts the onion in half and removes the skin from both halves."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Trim the ends of the onion halves",
+   "action_ids": [
+    "P03-20240218-190556-425",
+    "P03-20240218-190556-426",
+    "P03-20240218-190556-427",
+    "P03-20240218-190556-428",
+    "P03-20240218-190556-429",
+    "P03-20240218-190556-430",
+    "P03-20240218-190556-431",
+    "P03-20240218-190556-432",
+    "P03-20240218-190556-433"
+   ],
+   "rationale": "The person chops off the top and bottom parts of the onion halves and discards the scraps."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Slice and dice the onion halves",
+   "action_ids": [
+    "P03-20240218-190556-434",
+    "P03-20240218-190556-435",
+    "P03-20240218-190556-436",
+    "P03-20240218-190556-437",
+    "P03-20240218-190556-438",
+    "P03-20240218-190556-439",
+    "P03-20240218-190556-440",
+    "P03-20240218-190556-441",
+    "P03-20240218-190556-442",
+    "P03-20240218-190556-443",
+    "P03-20240218-190556-444",
+    "P03-20240218-190556-445",
+    "P03-20240218-190556-446",
+    "P03-20240218-190556-447"
+   ],
+   "rationale": "The person slices the onion halves into strips and then cuts them in the opposite direction to create small chunks."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Clean the knife, hands, and floor",
+   "action_ids": [
+    "P03-20240218-190556-448",
+    "P03-20240218-190556-451",
+    "P03-20240218-190556-449",
+    "P03-20240218-190556-450",
+    "P03-20240218-190556-452",
+    "P03-20240218-190556-453"
+   ],
+   "rationale": "The person wipes the knife and their hands to remove onion bits, puts the knife down, and picks up a dropped piece of onion from the floor."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P03-20240218-190556-420",
+  "P03-20240218-190556-421"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

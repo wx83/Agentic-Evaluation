@@ -1,0 +1,80 @@
+{
+ "overall_goal": "Heat a frying pan on the stove and spread butter evenly across its surface",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Place the frying pan on the stove and turn on the heat",
+   "action_ids": [
+    "P06-20240510-090328-250",
+    "P06-20240510-090328-251",
+    "P06-20240510-090328-320",
+    "P06-20240510-090328-321"
+   ],
+   "rationale": "The person places the frying pan on the gas stove and turns on the flame to heat it up."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Retrieve butter and a butter knife",
+   "action_ids": [
+    "P06-20240510-090328-317",
+    "P06-20240510-090328-318",
+    "P06-20240510-090328-322",
+    "P06-20240510-090328-323",
+    "P06-20240510-090328-324",
+    "P06-20240510-090328-325",
+    "P06-20240510-090328-326",
+    "P06-20240510-090328-327"
+   ],
+   "rationale": "The person gets a pack of butter from the refrigerator, peels it, and retrieves a butter knife from a drawer."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Cut a piece of butter and spread it on the heated pan",
+   "action_ids": [
+    "P06-20240510-090328-331",
+    "P06-20240510-090328-332",
+    "P06-20240510-090328-333",
+    "P06-20240510-090328-334",
+    "P06-20240510-090328-363",
+    "P06-20240510-090328-366",
+    "P06-20240510-090328-367",
+    "P06-20240510-090328-370",
+    "P06-20240510-090328-371",
+    "P06-20240510-090328-372"
+   ],
+   "rationale": "The person cuts a piece of butter, places it on the frying pan, and spreads it using the butter knife and a spatula while adjusting the flame."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Add more butter to the pan and spread it evenly",
+   "action_ids": [
+    "P06-20240510-090328-374",
+    "P06-20240510-090328-375",
+    "P06-20240510-090328-376",
+    "P06-20240510-090328-413",
+    "P06-20240510-090328-524",
+    "P06-20240510-090328-525",
+    "P06-20240510-090328-526",
+    "P06-20240510-090328-527",
+    "P06-20240510-090328-528",
+    "P06-20240510-090328-529",
+    "P06-20240510-090328-548",
+    "P06-20240510-090328-549",
+    "P06-20240510-090328-550"
+   ],
+   "rationale": "The person repeatedly adds more butter to the pan using their hands and a spoon, spreading it evenly across the surface."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P06-20240510-090328-319",
+  "P06-20240510-090328-328",
+  "P06-20240510-090328-329",
+  "P06-20240510-090328-330",
+  "P06-20240510-090328-364",
+  "P06-20240510-090328-365"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

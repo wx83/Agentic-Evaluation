@@ -1,0 +1,301 @@
+{
+ "task_id": "loc2_script5_seq1_rec1__s0",
+ "prompt_hash": "76944f0c73",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-11T02:43:43",
+ "input": {
+  "task_id": "loc2_script5_seq1_rec1__s0",
+  "goal": "Bring luggage into the bedroom, open it, and start unpacking",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Enter the house and pull the luggage to the bedroom",
+    "annotated_events": [
+     {
+      "id": "snd0",
+      "type": "sound",
+      "label": "Door opens",
+      "object": "door",
+      "direction": "front (18 deg off forward)"
+     },
+     {
+      "id": "snd1",
+      "type": "sound",
+      "label": "Rolling",
+      "object": "luggage",
+      "direction": "front (45 deg off forward)"
+     },
+     {
+      "id": "snd2",
+      "type": "sound",
+      "label": "Rolling",
+      "object": "luggage",
+      "direction": "side (60 deg off forward)"
+     },
+     {
+      "id": "sp0",
+      "type": "speech",
+      "text": "I'm recording."
+     },
+     {
+      "id": "sp1",
+      "type": "speech",
+      "text": "Coming down the hallway."
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Set down and open the suitcase"
+   },
+   {
+    "idx": 3,
+    "text": "Unpack clothes from the suitcase",
+    "annotated_events": [
+     {
+      "id": "snd3",
+      "type": "sound",
+      "label": "Suitcase opening",
+      "object": "Suitcase",
+      "direction": "front (24 deg off forward)"
+     },
+     {
+      "id": "snd4",
+      "type": "sound",
+      "label": "Fabric grabbing",
+      "object": "Fabric"
+     },
+     {
+      "id": "snd5",
+      "type": "sound",
+      "label": "Fabric grabbing",
+      "object": "Fabric"
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 3
+ },
+ "plan": {
+  "task_id": "loc2_script5_seq1_rec1__s0",
+  "goal": "Bring luggage into the bedroom, open it, and start unpacking",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The front door is opened to enter the house.",
+      "objects": [
+       "door"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the door is closed: the house cannot be entered",
+      "source_ids": [
+       "snd0"
+      ],
+      "enables": "s1e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The luggage is pulled along the floor.",
+      "objects": [
+       "luggage"
+      ],
+      "verbs": [
+       "pull",
+       "roll"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding",
+       "sound_movement_binding"
+      ],
+      "relevance": "moves the luggage towards the bedroom",
+      "source_ids": [
+       "snd1",
+       "snd2"
+      ]
+     }
+    ],
+    "irrelevant": "Speech sp0 and sp1 are remarks to oneself and not part of the goal."
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "placement",
+      "description": "The suitcase is set down in the bedroom.",
+      "objects": [
+       "suitcase"
+      ],
+      "verbs": [
+       "set",
+       "place"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "positions the suitcase for unpacking",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The suitcase zipper is unzipped.",
+      "objects": [
+       "suitcase"
+      ],
+      "verbs": [
+       "unzip"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "prepares the suitcase lid to be lifted",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The suitcase lid is lifted open.",
+      "objects": [
+       "suitcase"
+      ],
+      "verbs": [
+       "open",
+       "lift"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the suitcase is closed: the clothes cannot be taken out",
+      "source_ids": [
+       "snd3"
+      ],
+      "enables": "s3e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "Clothes are grabbed from inside the suitcase.",
+      "objects": [
+       "clothes",
+       "suitcase"
+      ],
+      "verbs": [
+       "grab",
+       "unpack"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "removes the items from the luggage",
+      "source_ids": [
+       "snd4",
+       "snd5"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e1"
+    ],
+    "ask": "Why is the suitcase able to be set down in the bedroom?",
+    "answer_hint": "The luggage was pulled into the bedroom in the previous step."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e2",
+     "s3e1"
+    ],
+    "ask": "What allowed the suitcase lid to be lifted open?",
+    "answer_hint": "The suitcase was unzipped in the previous step."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The person has reached the bedroom and must decide exactly where to place the suitcase."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The suitcase is set down, and the person must decide to open it and start unpacking rather than doing something else."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "The initial clothes are unpacked, and the person must decide where to put them or what to unpack next."
+   }
+  ]
+ },
+ "warnings": [
+  "relation r3: needs >= 2 events from different sub-goals"
+ ],
+ "usage": {
+  "tok_in": 2314,
+  "tok_out": 4550,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 4999,
+ "prompt_variant": "aea"
+}

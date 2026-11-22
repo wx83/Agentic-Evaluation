@@ -1,0 +1,19 @@
+{
+ "overall_goal": "Retrieve the plant-based burger and place it on the counter",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Close the fridge and place the plant-based burger on the counter",
+   "action_ids": [
+    "P03-20240218-190556-249",
+    "P03-20240218-190556-250"
+   ],
+   "rationale": "The person finishes retrieving the plant-based burger by closing the fridge and placing the ingredient on the counter."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

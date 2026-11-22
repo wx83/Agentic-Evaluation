@@ -1,0 +1,33 @@
+{
+ "overall_goal": "Marinate the beef with ginger and garlic paste",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve and open the garlic and ginger paste bottle",
+   "action_ids": [
+    "P09-20240624-160737-46",
+    "P09-20240624-160737-47",
+    "P09-20240624-160737-48",
+    "P09-20240624-160737-116",
+    "P09-20240624-160737-117",
+    "P09-20240624-160737-118"
+   ],
+   "rationale": "The person gets the paste from the fridge, brings it to the counter, and unscrews the cap to prepare it for use."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Add the garlic and ginger paste to the beef and mix",
+   "action_ids": [
+    "P09-20240624-160737-119",
+    "P09-20240624-160737-120",
+    "P09-20240624-160737-137"
+   ],
+   "rationale": "The person scoops the paste onto the meat and mixes the marinade thoroughly."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

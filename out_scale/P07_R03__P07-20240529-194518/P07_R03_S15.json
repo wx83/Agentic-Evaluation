@@ -1,0 +1,79 @@
+{
+ "overall_goal": "Weigh and grate the cheese",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve and unpackage the cheese and set up the scales",
+   "action_ids": [
+    "P07-20240529-194518-153",
+    "P07-20240529-194518-154",
+    "P07-20240529-194518-155",
+    "P07-20240529-194518-156",
+    "P07-20240529-194518-157",
+    "P07-20240529-194518-158"
+   ],
+   "rationale": "The person gets the cheese from the fridge, places the scales on the counter, and removes the plastic packaging from the cheese."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Cut and weigh portions of cheese",
+   "action_ids": [
+    "P07-20240529-194518-159",
+    "P07-20240529-194518-177",
+    "P07-20240529-194518-178",
+    "P07-20240529-194518-179",
+    "P07-20240529-194518-180",
+    "P07-20240529-194518-181",
+    "P07-20240529-194518-182",
+    "P07-20240529-194518-183",
+    "P07-20240529-194518-184",
+    "P07-20240529-194518-185",
+    "P07-20240529-194518-186"
+   ],
+   "rationale": "The person cuts multiple pieces and thin slices of cheese from the block and places them on the scales to weigh them."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Retrieve the grater and begin grating the cheese into a bowl",
+   "action_ids": [
+    "P07-20240529-194518-225",
+    "P07-20240529-194518-226",
+    "P07-20240529-194518-230",
+    "P07-20240529-194518-231",
+    "P07-20240529-194518-232",
+    "P07-20240529-194518-233",
+    "P07-20240529-194518-234",
+    "P07-20240529-194518-235",
+    "P07-20240529-194518-236",
+    "P07-20240529-194518-237",
+    "P07-20240529-194518-238",
+    "P07-20240529-194518-239",
+    "P07-20240529-194518-240",
+    "P07-20240529-194518-241"
+   ],
+   "rationale": "The person gets a grater and a bowl, then starts grating the weighed pieces of cheese into the bowl."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Finish grating the remaining cheese and set the bowl aside",
+   "action_ids": [
+    "P07-20240529-194518-243",
+    "P07-20240529-194518-244",
+    "P07-20240529-194518-245",
+    "P07-20240529-194518-246",
+    "P07-20240529-194518-247",
+    "P07-20240529-194518-248",
+    "P07-20240529-194518-249",
+    "P07-20240529-194518-250"
+   ],
+   "rationale": "The person grates the last pieces of cheese, knocks the leftover bits off the grater, and moves the bowl of grated cheese out of the way."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P07-20240529-194518-242"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

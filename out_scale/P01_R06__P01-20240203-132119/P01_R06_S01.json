@@ -1,0 +1,49 @@
+{
+ "overall_goal": "Cook the vegetables, add water and broth, and bring the soup to a simmer.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Hear the sizzling, stir the vegetables, add hot water, and increase the heat.",
+   "action_ids": [
+    "P01-20240203-132119-1",
+    "P01-20240203-132119-2",
+    "P01-20240203-132119-5",
+    "P01-20240203-132119-6",
+    "P01-20240203-132119-9",
+    "P01-20240203-132119-10"
+   ],
+   "rationale": "The person responds to the sizzling by stirring the softened carrots and onions, then pours hot water from the kettle, increases the heat, and stirs again."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Prepare and add a stock cube to the pot.",
+   "action_ids": [
+    "P01-20240203-132119-13",
+    "P01-20240203-132119-14",
+    "P01-20240203-132119-15",
+    "P01-20240203-132119-16",
+    "P01-20240203-132119-17",
+    "P01-20240203-132119-18",
+    "P01-20240203-132119-19"
+   ],
+   "rationale": "The person retrieves a new box of stock cubes, opens it, unwraps a single cube, and drops it into the pot to season the soup."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Stir the soup to dissolve the stock cube and cover the pot to simmer.",
+   "action_ids": [
+    "P01-20240203-132119-25",
+    "P01-20240203-132119-37",
+    "P01-20240203-132119-38",
+    "P01-20240203-132119-48",
+    "P01-20240203-132119-49"
+   ],
+   "rationale": "The person stirs the soup continuously to dissolve the stock cube and then covers the pot with a lid to let it simmer."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

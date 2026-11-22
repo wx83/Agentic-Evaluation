@@ -1,0 +1,131 @@
+{
+ "video_id": "loc1_script1_seq3_rec1",
+ "seg_id": "loc1_script1_seq3_rec1__s1",
+ "method": "E_aea+audio_gap+enabling+video",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "caption_corrections": [
+  {
+   "action_id": "loc1_script1_seq3_rec1-n22",
+   "original": "Untangling the vacuum cleaner wire",
+   "corrected": "Winding the vacuum cleaner cord"
+  },
+  {
+   "action_id": "loc1_script1_seq3_rec1-n25",
+   "original": "Untangling the vacuum cleaner wire",
+   "corrected": "Winding the vacuum cleaner cord"
+  },
+  {
+   "action_id": "loc1_script1_seq3_rec1-n27",
+   "original": "Untangling the vacuum cleaner wire",
+   "corrected": "Winding the vacuum cleaner cord"
+  },
+  {
+   "action_id": "loc1_script1_seq3_rec1-n31",
+   "original": "Preparing to vacuum",
+   "corrected": "Picking up the vacuum cleaner"
+  },
+  {
+   "action_id": "loc1_script1_seq3_rec1-n32",
+   "original": "Turning on vacuum cleaner",
+   "corrected": "Pushing the vacuum cleaner"
+  },
+  {
+   "action_id": "loc1_script1_seq3_rec1-n33",
+   "original": "Vacuuming rug",
+   "corrected": "Pushing the vacuum cleaner across the rug"
+  }
+ ],
+ "merged_duplicates": [],
+ "clip": {
+  "goal": "Wind the cord and put away the vacuum cleaner",
+  "steps": [
+   "Untangle the vacuum cord",
+   "Wind the cord around the vacuum hooks",
+   "Wheel the vacuum to the closet",
+   "Open the closet door",
+   "Place the vacuum inside the closet"
+  ],
+  "clip_start_sec": 138.0,
+  "clip_end_sec": 179.0,
+  "clip_start_device_sec": 1672.324,
+  "clip_end_device_sec": 1713.324,
+  "spatial_audio_score": 0.325
+ },
+ "device_offset_s": 1534.324,
+ "audio_gaps": [],
+ "cues_shown": [],
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Wind the vacuum cleaner cord",
+   "action_ids": [
+    "loc1_script1_seq3_rec1-n21",
+    "loc1_script1_seq3_rec1-n22",
+    "loc1_script1_seq3_rec1-n23",
+    "loc1_script1_seq3_rec1-n24",
+    "loc1_script1_seq3_rec1-n25",
+    "loc1_script1_seq3_rec1-n26",
+    "loc1_script1_seq3_rec1-n27",
+    "loc1_script1_seq3_rec1-n28",
+    "loc1_script1_seq3_rec1-n29",
+    "loc1_script1_seq3_rec1-n30"
+   ],
+   "segment": "loc1_script1_seq3_rec1__s1",
+   "segment_summary": "Wind the cord and put away the vacuum cleaner",
+   "segment_overall_goal": "Wind the cord and store the vacuum cleaner in the closet",
+   "model_goal_id": "e1",
+   "start_s": 139.05,
+   "end_s": 154.05,
+   "n_actions": 10,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Move the vacuum cleaner to the closet",
+   "action_ids": [
+    "loc1_script1_seq3_rec1-n31",
+    "loc1_script1_seq3_rec1-n32",
+    "loc1_script1_seq3_rec1-n33",
+    "loc1_script1_seq3_rec1-n34"
+   ],
+   "segment": "loc1_script1_seq3_rec1__s1",
+   "segment_summary": "Wind the cord and put away the vacuum cleaner",
+   "segment_overall_goal": "Wind the cord and store the vacuum cleaner in the closet",
+   "model_goal_id": "e2",
+   "start_s": 154.05,
+   "end_s": 167.05,
+   "n_actions": 4,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g3",
+   "description": "Open the closet, put the vacuum cleaner inside, and close the door",
+   "action_ids": [
+    "loc1_script1_seq3_rec1-n35",
+    "loc1_script1_seq3_rec1-n36",
+    "loc1_script1_seq3_rec1-n37",
+    "loc1_script1_seq3_rec1-n38",
+    "loc1_script1_seq3_rec1-n39"
+   ],
+   "segment": "loc1_script1_seq3_rec1__s1",
+   "segment_summary": "Wind the cord and put away the vacuum cleaner",
+   "segment_overall_goal": "Wind the cord and store the vacuum cleaner in the closet",
+   "model_goal_id": "e3",
+   "start_s": 167.05,
+   "end_s": 179.05,
+   "n_actions": 5,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [
+  "loc1_script1_seq3_rec1-n20"
+ ],
+ "window_validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "verification_status": "candidate (provisional, not verified)"
+}

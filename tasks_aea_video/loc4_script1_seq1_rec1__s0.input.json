@@ -1,0 +1,95 @@
+{
+ "task_id": "loc4_script1_seq1_rec1__s0",
+ "goal": "Perform push-ups using handles",
+ "clip_goal": "do push-ups using handles",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "loc4_script1_seq1_rec1",
+ "draft_steps": [
+  "Retrieve push-up handles from under the cabinet.",
+  "Position the handles on the floor.",
+  "Get into a push-up position.",
+  "Perform push-ups."
+ ],
+ "clip_start_sec": 1.0,
+ "clip_end_sec": 20.0,
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Place the push-up handles on the floor",
+   "t0": 2.05,
+   "t1": 7.05,
+   "action_ids": [
+    "loc4_script1_seq1_rec1-n1",
+    "loc4_script1_seq1_rec1-n2"
+   ],
+   "method_e_goal_id": "E_g1",
+   "annotated_events": [
+    {
+     "id": "snd0",
+     "type": "sound",
+     "label": "Footstep",
+     "object": "Human"
+    },
+    {
+     "id": "snd1",
+     "type": "sound",
+     "label": "Hand movement",
+     "object": "Human"
+    },
+    {
+     "id": "snd2",
+     "type": "sound",
+     "label": "Object movement"
+    },
+    {
+     "id": "snd3",
+     "type": "sound",
+     "label": "Footstep",
+     "object": "Human"
+    }
+   ]
+  },
+  {
+   "idx": 2,
+   "text": "Do push-ups using the handles",
+   "t0": 9.05,
+   "t1": 19.05,
+   "action_ids": [
+    "loc4_script1_seq1_rec1-n3",
+    "loc4_script1_seq1_rec1-n4",
+    "loc4_script1_seq1_rec1-n8"
+   ],
+   "method_e_goal_id": "E_g2",
+   "annotated_events": [
+    {
+     "id": "snd4",
+     "type": "sound",
+     "label": "Object movement"
+    },
+    {
+     "id": "snd5",
+     "type": "sound",
+     "label": "Object movement"
+    },
+    {
+     "id": "snd6",
+     "type": "sound",
+     "label": "Object movement"
+    },
+    {
+     "id": "snd7",
+     "type": "sound",
+     "label": "Human respiration",
+     "object": "Human",
+     "direction": "front (9 deg off forward)"
+    }
+   ]
+  }
+ ],
+ "sound_cues": [],
+ "source": {
+  "method": "E_aea+audio_gap+enabling+video",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out_aea_video/loc4_script1_seq1_rec1__s0/merged.json"
+ }
+}

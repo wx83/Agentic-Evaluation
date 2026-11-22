@@ -1,0 +1,35 @@
+{
+ "overall_goal": "Cook the uttapam pancake thoroughly on both sides",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Pick up the spatula to press and flip the pancake.",
+   "action_ids": [
+    "P06-20240510-094438-78",
+    "P06-20240510-094438-79",
+    "P06-20240510-094438-80",
+    "P06-20240510-094438-81",
+    "P06-20240510-094438-82",
+    "P06-20240510-094438-83"
+   ],
+   "rationale": "The person retrieves the spatula, presses the pancake to cook the inside, and flips it over."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Return the broken piece to the pan and press the pancake again to ensure it is fully cooked.",
+   "action_ids": [
+    "P06-20240510-094438-84",
+    "P06-20240510-094438-85",
+    "P06-20240510-094438-87",
+    "P06-20240510-094438-88",
+    "P06-20240510-094438-89"
+   ],
+   "rationale": "The person places a broken piece back into the pan to cook and uses the spatula to press the pancake once more."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

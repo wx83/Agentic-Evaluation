@@ -1,0 +1,330 @@
+{
+ "task_id": "loc4_script5_seq7_rec1__s1",
+ "prompt_hash": "ac28279f37",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-10T00:05:04",
+ "input": {
+  "task_id": "loc4_script5_seq7_rec1__s1",
+  "goal": "Update a grocery list by checking the refrigerator",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Move to the counter and start writing the grocery list",
+    "annotated_events": [
+     {
+      "id": "snd14",
+      "type": "sound",
+      "label": "writing",
+      "object": "pen on paper",
+      "direction": "front (9 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Walk to the refrigerator and check its contents",
+    "annotated_events": [
+     {
+      "id": "snd15",
+      "type": "sound",
+      "label": "refrigerator opening",
+      "object": "refrigerator",
+      "direction": "front (15 deg off forward)"
+     },
+     {
+      "id": "snd16",
+      "type": "sound",
+      "label": "drawer opening",
+      "object": "drawer",
+      "direction": "front (6 deg off forward)"
+     },
+     {
+      "id": "snd17",
+      "type": "sound",
+      "label": "drawer closing",
+      "object": "drawer",
+      "direction": "front (18 deg off forward)"
+     },
+     {
+      "id": "snd18",
+      "type": "sound",
+      "label": "refrigerator closing",
+      "object": "refrigerator",
+      "direction": "front (18 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 3,
+    "text": "Walk back and continue writing the grocery list",
+    "annotated_events": [
+     {
+      "id": "snd17",
+      "type": "sound",
+      "label": "drawer closing",
+      "object": "drawer",
+      "direction": "front (18 deg off forward)"
+     },
+     {
+      "id": "snd18",
+      "type": "sound",
+      "label": "refrigerator closing",
+      "object": "refrigerator",
+      "direction": "front (18 deg off forward)"
+     },
+     {
+      "id": "snd19",
+      "type": "sound",
+      "label": "Writing",
+      "object": "pen on paper",
+      "direction": "front (15 deg off forward)"
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 3
+ },
+ "plan": {
+  "task_id": "loc4_script5_seq7_rec1__s1",
+  "goal": "Update a grocery list by checking the refrigerator",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The person writes on the paper with a pen.",
+      "objects": [
+       "pen",
+       "paper"
+      ],
+      "verbs": [
+       "write"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the person must physically record the items to start the grocery list",
+      "source_ids": [
+       "snd14"
+      ]
+     }
+    ],
+    "irrelevant": "Moving to the counter is not a state-changing event."
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person opens the refrigerator door.",
+      "objects": [
+       "refrigerator",
+       "door"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the refrigerator must be open to access the drawers inside",
+      "source_ids": [
+       "snd15"
+      ],
+      "enables": "s2e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person opens the refrigerator drawer.",
+      "objects": [
+       "refrigerator",
+       "drawer"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the drawer must be opened to check its contents for the grocery list",
+      "source_ids": [
+       "snd16"
+      ]
+     },
+     {
+      "event_id": "s2e3",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person closes the refrigerator drawer.",
+      "objects": [
+       "refrigerator",
+       "drawer"
+      ],
+      "verbs": [
+       "close"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the drawer must be closed to restore the refrigerator's state",
+      "source_ids": [
+       "snd17"
+      ]
+     },
+     {
+      "event_id": "s2e4",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person closes the refrigerator door.",
+      "objects": [
+       "refrigerator",
+       "door"
+      ],
+      "verbs": [
+       "close"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the refrigerator must be closed to keep the food cold",
+      "source_ids": [
+       "snd18"
+      ]
+     }
+    ],
+    "irrelevant": "Walking to the refrigerator is a movement that does not change object states."
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person writes on the paper with a pen to add items.",
+      "objects": [
+       "pen",
+       "paper"
+      ],
+      "verbs": [
+       "write"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the person must physically record the missing items to update the list",
+      "source_ids": [
+       "snd19"
+      ]
+     }
+    ],
+    "irrelevant": "Walking back is a movement that does not change object states."
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s1e1",
+     "s2e1"
+    ],
+    "ask": "Is the grocery list completely blank when the person opens the refrigerator?",
+    "answer_hint": "The person already started writing on the paper before walking to the refrigerator."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e2",
+     "s3e1"
+    ],
+    "ask": "How does the person know what specific items to write down on the paper?",
+    "answer_hint": "The person opened the refrigerator drawer to check its contents beforehand."
+   },
+   {
+    "rel_id": "r3",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s2e4",
+     "s3e1"
+    ],
+    "ask": "Is the refrigerator door open or closed while the person is writing the list?",
+    "answer_hint": "The person closed the refrigerator door before returning to the counter to write."
+   },
+   {
+    "rel_id": "r4",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s2e3",
+     "s3e1"
+    ],
+    "ask": "Is the refrigerator drawer open or closed at the end of the video?",
+    "answer_hint": "The person closed the drawer before closing the refrigerator door and walking away."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The person decides to pause writing and check the refrigerator to see what groceries are actually needed."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "After seeing the contents of the refrigerator, the person decides they have enough information to return and continue writing the list."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "The person decides they have finished writing down the needed items and completes the task."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2390,
+  "tok_out": 4945,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 5765,
+ "prompt_variant": "aea"
+}

@@ -1,0 +1,133 @@
+{
+ "task_id": "loc2_script1_seq3_rec1__s1",
+ "goal": "Sweep the living room floor",
+ "clip_goal": "sweep the living room floor",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "loc2_script1_seq3_rec1",
+ "draft_steps": [
+  "Grab the broom",
+  "Sweep the floor",
+  "Move the floor pillow onto the couch",
+  "Continue sweeping the floor to gather dirt into a pile",
+  "Retrieve the dustpan and hand brush",
+  "Sweep the gathered dirt into the dustpan",
+  "Carry the cleaning tools away"
+ ],
+ "clip_start_sec": 102.0,
+ "clip_end_sec": 180.0,
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Walk with the broom to the area to be swept",
+   "t0": 103.05,
+   "t1": 120.05,
+   "action_ids": [
+    "loc2_script1_seq3_rec1-n25"
+   ],
+   "method_e_goal_id": "E_g1",
+   "annotated_events": [
+    {
+     "id": "snd8",
+     "type": "sound",
+     "label": "Placing",
+     "direction": "side (111 deg off forward)"
+    },
+    {
+     "id": "snd9",
+     "type": "sound",
+     "label": "Music",
+     "object": "audio",
+     "direction": "side (48 deg off forward)",
+     "cue": true
+    }
+   ]
+  },
+  {
+   "idx": 2,
+   "text": "Sweep the floor while moving a pillow out of the way",
+   "t0": 120.05,
+   "t1": 150.05,
+   "action_ids": [
+    "loc2_script1_seq3_rec1-n26",
+    "loc2_script1_seq3_rec1-n27",
+    "loc2_script1_seq3_rec1-n28",
+    "loc2_script1_seq3_rec1-n29",
+    "loc2_script1_seq3_rec1-n30"
+   ],
+   "method_e_goal_id": "E_g2",
+   "annotated_events": [
+    {
+     "id": "snd9",
+     "type": "sound",
+     "label": "Music",
+     "object": "audio",
+     "direction": "side (48 deg off forward)",
+     "cue": true
+    },
+    {
+     "id": "snd10",
+     "type": "sound",
+     "label": "Vacuum cleaner",
+     "object": "vacuum cleaner",
+     "direction": "side (81 deg off forward)",
+     "cue": true
+    }
+   ]
+  },
+  {
+   "idx": 3,
+   "text": "Walk to the shelf and grab the dustpan and brush",
+   "t0": 152.05,
+   "t1": 165.05,
+   "action_ids": [
+    "loc2_script1_seq3_rec1-n31",
+    "loc2_script1_seq3_rec1-n32",
+    "loc2_script1_seq3_rec1-n33",
+    "loc2_script1_seq3_rec1-n34"
+   ],
+   "method_e_goal_id": "E_g3"
+  },
+  {
+   "idx": 4,
+   "text": "Sweep the gathered dirt into the dustpan",
+   "t0": 167.05,
+   "t1": 176.05,
+   "action_ids": [
+    "loc2_script1_seq3_rec1-n35",
+    "loc2_script1_seq3_rec1-n36",
+    "loc2_script1_seq3_rec1-n37"
+   ],
+   "method_e_goal_id": "E_g4",
+   "annotated_events": [
+    {
+     "id": "snd11",
+     "type": "sound",
+     "label": "brushing",
+     "object": "brush",
+     "direction": "front (18 deg off forward)"
+    }
+   ]
+  }
+ ],
+ "sound_cues": [
+  {
+   "id": "snd9",
+   "label": "Music",
+   "t0": 120.09,
+   "direction": "side (48 deg off forward)",
+   "in_sub_goal": true
+  },
+  {
+   "id": "snd10",
+   "label": "Vacuum cleaner",
+   "t0": 148.53,
+   "direction": "side (81 deg off forward)",
+   "in_sub_goal": true
+  }
+ ],
+ "source": {
+  "method": "E_aea+audio_gap+enabling",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out_aea_gap_en/loc2_script1_seq3_rec1__s1/merged.json"
+ }
+}

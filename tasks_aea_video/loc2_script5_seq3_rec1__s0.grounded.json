@@ -1,0 +1,86 @@
+{
+ "task_id": "loc2_script5_seq3_rec1__s0",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The wearer unzips the suitcase.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd0"
+   ],
+   "matched": true,
+   "t0": 3.72,
+   "t1": 4.59,
+   "record": "sound:snd0",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The wearer opens the suitcase.",
+   "skills": [
+    "action_recognition"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 0.05,
+   "t1": 2.05,
+   "record": "caption:loc2_script5_seq3_rec1-n0",
+   "record_text": "Opening suitcase",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e3",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The wearer takes toiletries out of the suitcase.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd1"
+   ],
+   "matched": true,
+   "t0": 3.05,
+   "t1": 6.05,
+   "record": "caption:loc2_script5_seq3_rec1-n3",
+   "record_text": "Taking items out of suitcase",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "placement",
+   "description": "The wearer places the toiletries on the bathroom counter.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 10.05,
+   "t1": 11.05,
+   "record": "caption:loc2_script5_seq3_rec1-n6",
+   "record_text": "Placing items on counter",
+   "score": 4.0,
+   "via": "caption"
+  }
+ ],
+ "n_events": 4,
+ "n_matched": 4,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 2
+}

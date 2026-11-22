@@ -1,0 +1,34 @@
+{
+ "overall_goal": "Retrieve the plant-based beef burger from the fridge to prepare for cutting",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Read the recipe card for instructions",
+   "action_ids": [
+    "P03-20240218-190556-245",
+    "P03-20240218-190556-246"
+   ],
+   "rationale": "The person picks up and reads the recipe card to check the next steps before putting it back down."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Fetch the plant-based burger from the fridge",
+   "action_ids": [
+    "P03-20240218-190556-247",
+    "P03-20240218-190556-248",
+    "P03-20240218-190556-249",
+    "P03-20240218-190556-250"
+   ],
+   "rationale": "The person opens the fridge, takes out the plant-based burger, closes the fridge, and places the burger on the counter."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P03-20240218-190556-242",
+  "P03-20240218-190556-243",
+  "P03-20240218-190556-244"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

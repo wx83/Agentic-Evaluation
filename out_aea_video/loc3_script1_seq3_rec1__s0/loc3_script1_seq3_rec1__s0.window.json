@@ -1,0 +1,86 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc3_script1_seq3_rec1\nClip loc3_script1_seq3_rec1__s0\nSummary: Task clip: Tidy the couch\n\nNarrations in this clip (14):\nloc3_script1_seq3_rec1-n3 [2.00-3.00s] Placing phone on furniture\nloc3_script1_seq3_rec1-n4 [3.00-11.00s] Hands on phone\nloc3_script1_seq3_rec1-n5 [20.00-23.00s] holding pillow\nloc3_script1_seq3_rec1-n6 [23.00-24.00s] moving pillow\nloc3_script1_seq3_rec1-n7 [26.00-27.00s] holding blanket\nloc3_script1_seq3_rec1-n8 [30.00-31.00s] walking\nloc3_script1_seq3_rec1-n9 [33.00-34.00s] throwing pillow\nloc3_script1_seq3_rec1-n10 [40.00-41.00s] holding blanket\nloc3_script1_seq3_rec1-n11 [45.00-46.00s] placing blanket\nloc3_script1_seq3_rec1-n12 [50.00-51.00s] standing in living room\nloc3_script1_seq3_rec1-n13 [52.00-53.00s] grabbing pillow\nloc3_script1_seq3_rec1-n14 [53.00-54.00s] adjusting pillow\nloc3_script1_seq3_rec1-n15 [56.00-57.00s] grabbing toy\nloc3_script1_seq3_rec1-n16 [57.00-58.00s] walking with toy\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nSound cues heard in this clip that the person's hands did not make at that moment (dataset sound annotations; direction from the 7-microphone array relative to where the wearer faces):\nMusic (Speaker) [5.57-10.86s]\nMusic (Speaker) [10.86-20.90s]\nIf a subgoal starts because of one of these sounds (music starting, an appliance running or stopping, a beep), say so in its description, e.g. \"Hear the washing machine stop and open its door\".\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".\n\nThe video of this clip is attached; narration times are seconds from the start of the attached video. The narrations are automatic captions and can be wrong (wrong object or place, or the wrong direction, e.g. \"takes out\" when the person puts in). Treat the video as the ground truth:\n- write every subgoal description from what the video shows, not from a narration the video contradicts;\n- for every narration the video contradicts, add {{\"action_id\": \"...\", \"corrected\": \"<what actually happens, in the same short caption style>\"}} to \"caption_corrections\" (an empty list if none);\n- still put every action_id exactly once in a goal or in unrelated_action_ids.",
+ "response": {
+  "overall_goal": "Tidy the living room couch",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Adjust the pillows and remove the blue blanket from the couch.",
+    "action_ids": [
+     "loc3_script1_seq3_rec1-n5",
+     "loc3_script1_seq3_rec1-n6",
+     "loc3_script1_seq3_rec1-n7",
+     "loc3_script1_seq3_rec1-n8"
+    ],
+    "rationale": "The person organizes the pillows already on the couch and removes a blue blanket, dropping it on the floor."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Pick up a pillow and fold a blanket from the floor to place on the couch.",
+    "action_ids": [
+     "loc3_script1_seq3_rec1-n9",
+     "loc3_script1_seq3_rec1-n10",
+     "loc3_script1_seq3_rec1-n11"
+    ],
+    "rationale": "The person retrieves a pillow and a red and white blanket from the floor, folding the blanket before placing both on the couch."
+   },
+   {
+    "goal_id": "e3",
+    "description": "Pick up another pillow and a toy from the floor to place on the couch.",
+    "action_ids": [
+     "loc3_script1_seq3_rec1-n13",
+     "loc3_script1_seq3_rec1-n14",
+     "loc3_script1_seq3_rec1-n15",
+     "loc3_script1_seq3_rec1-n16"
+    ],
+    "rationale": "The person picks up a second pillow and a toy giraffe from the floor and arranges them on the couch."
+   }
+  ],
+  "caption_corrections": [
+   {
+    "action_id": "loc3_script1_seq3_rec1-n3",
+    "corrected": "tapping on the phone"
+   },
+   {
+    "action_id": "loc3_script1_seq3_rec1-n4",
+    "corrected": "tapping and placing the phone on the furniture"
+   },
+   {
+    "action_id": "loc3_script1_seq3_rec1-n7",
+    "corrected": "picking up a blue blanket"
+   },
+   {
+    "action_id": "loc3_script1_seq3_rec1-n8",
+    "corrected": "walking and dropping the blue blanket on the floor"
+   },
+   {
+    "action_id": "loc3_script1_seq3_rec1-n9",
+    "corrected": "picking up a pillow from the floor and throwing it onto the couch"
+   },
+   {
+    "action_id": "loc3_script1_seq3_rec1-n10",
+    "corrected": "folding a red and white blanket"
+   },
+   {
+    "action_id": "loc3_script1_seq3_rec1-n14",
+    "corrected": "placing a pillow on the couch"
+   },
+   {
+    "action_id": "loc3_script1_seq3_rec1-n16",
+    "corrected": "placing a toy on the couch"
+   }
+  ],
+  "unassigned_action_ids": [
+   "loc3_script1_seq3_rec1-n3",
+   "loc3_script1_seq3_rec1-n4",
+   "loc3_script1_seq3_rec1-n12"
+  ],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ },
+ "video": "loc3_script1_seq3_rec1__s0.video.mp4",
+ "video_start_s": 10.05
+}

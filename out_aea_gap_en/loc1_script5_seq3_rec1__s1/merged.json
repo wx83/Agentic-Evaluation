@@ -1,0 +1,72 @@
+{
+ "video_id": "loc1_script5_seq3_rec1",
+ "seg_id": "loc1_script5_seq3_rec1__s1",
+ "method": "E_aea+audio_gap+enabling",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "clip": {
+  "goal": "Put away a charger",
+  "steps": [
+   "Unplug the charger and gather the cable.",
+   "Open the nightstand drawer.",
+   "Place the charger in the drawer.",
+   "Close the drawer."
+  ],
+  "clip_start_sec": 90.0,
+  "clip_end_sec": 104.0,
+  "clip_start_device_sec": 4480.327,
+  "clip_end_device_sec": 4494.327,
+  "spatial_audio_score": 0.277
+ },
+ "device_offset_s": 4390.327,
+ "audio_gaps": [],
+ "cues_shown": [],
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Unplug and retrieve the charger",
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n29",
+    "loc1_script5_seq3_rec1-n30",
+    "loc1_script5_seq3_rec1-n31",
+    "loc1_script5_seq3_rec1-n32"
+   ],
+   "segment": "loc1_script5_seq3_rec1__s1",
+   "segment_summary": "Put away a charger",
+   "segment_overall_goal": "Store the charger in the nightstand drawer",
+   "model_goal_id": "e1",
+   "start_s": 91.05,
+   "end_s": 99.05,
+   "n_actions": 4,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Open the drawer and put the charger away",
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n33",
+    "loc1_script5_seq3_rec1-n34",
+    "loc1_script5_seq3_rec1-n35",
+    "loc1_script5_seq3_rec1-n36"
+   ],
+   "segment": "loc1_script5_seq3_rec1__s1",
+   "segment_summary": "Put away a charger",
+   "segment_overall_goal": "Store the charger in the nightstand drawer",
+   "model_goal_id": "e2",
+   "start_s": 100.05,
+   "end_s": 103.05,
+   "n_actions": 4,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [
+  "loc1_script5_seq3_rec1-n28",
+  "loc1_script5_seq3_rec1-n37"
+ ],
+ "window_validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "verification_status": "candidate (provisional, not verified)"
+}

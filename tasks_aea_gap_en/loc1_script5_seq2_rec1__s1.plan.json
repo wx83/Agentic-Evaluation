@@ -1,0 +1,205 @@
+{
+ "task_id": "loc1_script5_seq2_rec1__s1",
+ "prompt_hash": "342ada4392",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-10T00:06:06",
+ "input": {
+  "task_id": "loc1_script5_seq2_rec1__s1",
+  "goal": "Prepare and start the washing machine",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Open the washing machine and add laundry detergent",
+    "annotated_events": [
+     {
+      "id": "snd0",
+      "type": "sound",
+      "label": "Door open or close",
+      "object": "laundry dryer",
+      "direction": "front (12 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Start the washing machine",
+    "annotated_events": [
+     {
+      "id": "snd2",
+      "type": "sound",
+      "label": "Switch clicked",
+      "object": "appliance",
+      "direction": "side (57 deg off forward)"
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 2
+ },
+ "plan": {
+  "task_id": "loc1_script5_seq2_rec1__s1",
+  "goal": "Prepare and start the washing machine",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The washing machine door is opened.",
+      "objects": [
+       "washing machine door",
+       "washing machine"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the washing machine is closed: detergent cannot be added",
+      "source_ids": [
+       "snd0"
+      ],
+      "enables": "s1e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "Laundry detergent is poured into the washing machine.",
+      "objects": [
+       "laundry detergent",
+       "washing machine"
+      ],
+      "verbs": [
+       "pour",
+       "add"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "detergent is required to clean the laundry",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The washing machine door is closed.",
+      "objects": [
+       "washing machine door",
+       "washing machine"
+      ],
+      "verbs": [
+       "close"
+      ],
+      "skills": [
+       "action_recognition"
+      ],
+      "relevance": "the washing machine must be closed to operate safely",
+      "source_ids": [],
+      "enables": "s2e2",
+      "enabling_kind": "setup"
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "A switch is clicked to start the washing machine.",
+      "objects": [
+       "switch",
+       "washing machine"
+      ],
+      "verbs": [
+       "click",
+       "start"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "initiates the washing cycle",
+      "source_ids": [
+       "snd2"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e2"
+    ],
+    "ask": "What necessary item was added to the machine before it was started?",
+    "answer_hint": "Laundry detergent was poured into the machine in the previous step."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e1",
+     "s2e1"
+    ],
+    "ask": "Why did the washing machine door need to be closed?",
+    "answer_hint": "The door was opened in the previous step to add detergent and must be closed before starting."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "After adding the detergent, the person must decide to move on to closing the machine and starting the cycle."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The washing machine has been started, completing the task."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2114,
+  "tok_out": 2206,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 3433,
+ "prompt_variant": "aea"
+}

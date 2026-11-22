@@ -1,0 +1,177 @@
+{
+ "task_id": "loc1_script5_seq2_rec1__s1",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The washing machine door is opened.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd0"
+   ],
+   "matched": true,
+   "t0": 24.05,
+   "t1": 29.05,
+   "record": "caption:loc1_script5_seq2_rec1-n9",
+   "record_text": "opening washing machine",
+   "score": 6.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The clothes are removed from the washing machine.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 32.05,
+   "t1": 33.05,
+   "record": "caption:loc1_script5_seq2_rec1-n11",
+   "record_text": "Removes clothes from washing machine",
+   "score": 9.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e3",
+   "sub_goal": 1,
+   "type": "placement",
+   "description": "The clothes are placed into the laundry basket.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 33.05,
+   "t1": 34.05,
+   "record": "caption:loc1_script5_seq2_rec1-n12",
+   "record_text": "Places clothes in laundry basket",
+   "score": 9.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The laundry detergent bottle cap is opened.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd1"
+   ],
+   "matched": true,
+   "t0": 60.49,
+   "t1": 60.99,
+   "record": "sound:snd1",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The laundry detergent is poured into a measuring cap.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 51.05,
+   "t1": 52.05,
+   "record": "caption:loc1_script5_seq2_rec1-n16",
+   "record_text": "Pours detergent into cap",
+   "score": 6.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e3",
+   "sub_goal": 2,
+   "type": "placement",
+   "description": "The measured detergent is poured into the washing machine dispenser.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 55.05,
+   "t1": 56.05,
+   "record": "caption:loc1_script5_seq2_rec1-n17",
+   "record_text": "Pours detergent into washing machine dispenser",
+   "score": 11.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The detergent bottle cap is closed.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd1"
+   ],
+   "matched": true,
+   "t0": 60.49,
+   "t1": 60.99,
+   "record": "sound:snd1",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s3e2",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The washing machine is started by clicking a switch.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd2"
+   ],
+   "matched": true,
+   "t0": 64.21,
+   "t1": 64.38,
+   "record": "sound:snd2",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s3e3",
+   "sub_goal": 3,
+   "type": "placement",
+   "description": "The detergent bottle is returned to the shelf.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 66.05,
+   "t1": 68.05,
+   "record": "caption:loc1_script5_seq2_rec1-n23",
+   "record_text": "Places detergent bottle on shelf",
+   "score": 8.5,
+   "via": "caption"
+  }
+ ],
+ "n_events": 9,
+ "n_matched": 9,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 3
+}

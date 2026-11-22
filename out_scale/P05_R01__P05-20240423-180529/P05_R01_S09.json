@@ -1,0 +1,60 @@
+{
+ "overall_goal": "Remove the lid and periodically stir the curry as it reduces",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Hear sizzling and boiling, put on oven gloves to safely remove the hot lid, and stir the curry to break up tomatoes.",
+   "action_ids": [
+    "P05-20240423-180529-24",
+    "P05-20240423-180529-25",
+    "P05-20240423-180529-26",
+    "P05-20240423-180529-27",
+    "P05-20240423-180529-28",
+    "P05-20240423-180529-29",
+    "P05-20240423-180529-30"
+   ],
+   "rationale": "The person removes the lid using an oven glove for safety and stirs the curry to prevent sticking and break up ingredients."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Stir the curry to mix in the chickpeas and frozen spinach.",
+   "action_ids": [
+    "P05-20240423-180529-112",
+    "P05-20240423-180529-113",
+    "P05-20240423-180529-147",
+    "P05-20240423-180529-148"
+   ],
+   "rationale": "The person periodically stirs the curry while adding chickpeas and frozen spinach to ensure they are well incorporated."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Break up the remaining tomatoes, adjust the pan on the hot plate, and taste the curry.",
+   "action_ids": [
+    "P05-20240423-180529-160",
+    "P05-20240423-180529-161",
+    "P05-20240423-180529-162",
+    "P05-20240423-180529-164"
+   ],
+   "rationale": "The person continues to manage the curry by breaking up tomatoes, moving the pan, and tasting it to check the flavor."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Continue stirring to break up the spinach and mix in coconut milk, lemon juice, and salt.",
+   "action_ids": [
+    "P05-20240423-180529-203",
+    "P05-20240423-180529-234",
+    "P05-20240423-180529-250",
+    "P05-20240423-180529-251",
+    "P05-20240423-180529-252",
+    "P05-20240423-180529-257",
+    "P05-20240423-180529-258"
+   ],
+   "rationale": "The person stirs the curry multiple times to incorporate the remaining ingredients and break up the frozen spinach."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

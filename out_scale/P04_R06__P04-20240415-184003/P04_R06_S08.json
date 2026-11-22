@@ -1,0 +1,64 @@
+{
+ "overall_goal": "Open the pressure cooker, fluff the peas pulao, and serve it onto a plate.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Open the pressure cooker.",
+   "action_ids": [
+    "P04-20240415-184003-374",
+    "P04-20240415-184003-376",
+    "P04-20240415-184003-377",
+    "P04-20240415-184003-381",
+    "P04-20240415-184003-380",
+    "P04-20240415-184003-382"
+   ],
+   "rationale": "The person removes the regulator to release any remaining pressure and carefully opens the lid of the pressure cooker."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Fluff the peas pulao and clean the wooden spatula.",
+   "action_ids": [
+    "P04-20240415-184003-386",
+    "P04-20240415-184003-387",
+    "P04-20240415-184003-414",
+    "P04-20240415-184003-415",
+    "P04-20240415-184003-416",
+    "P04-20240415-184003-417",
+    "P04-20240415-184003-418",
+    "P04-20240415-184003-419",
+    "P04-20240415-184003-420"
+   ],
+   "rationale": "The person uses a wooden spatula to stir and fluff the rice, then scrapes the stuck grains off the spatula with a serving spoon before placing it in the sink."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Prepare the plate and serve the peas pulao.",
+   "action_ids": [
+    "P04-20240415-184003-394",
+    "P04-20240415-184003-395",
+    "P04-20240415-184003-421",
+    "P04-20240415-184003-422",
+    "P04-20240415-184003-424",
+    "P04-20240415-184003-425",
+    "P04-20240415-184003-426",
+    "P04-20240415-184003-427",
+    "P04-20240415-184003-428",
+    "P04-20240415-184003-429",
+    "P04-20240415-184003-430",
+    "P04-20240415-184003-431",
+    "P04-20240415-184003-432",
+    "P04-20240415-184003-433",
+    "P04-20240415-184003-434",
+    "P04-20240415-184003-435"
+   ],
+   "rationale": "The person sets out a plate, brings the pressure cooker closer, and repeatedly scoops the peas pulao onto the plate, spreading it to let the steam escape."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P04-20240415-184003-413"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

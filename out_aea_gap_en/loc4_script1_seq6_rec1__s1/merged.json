@@ -1,0 +1,80 @@
+{
+ "video_id": "loc4_script1_seq6_rec1",
+ "seg_id": "loc4_script1_seq6_rec1__s1",
+ "method": "E_aea+audio_gap+enabling",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "clip": {
+  "goal": "Fetch drinks from the refrigerator",
+  "steps": [
+   "Open the refrigerator.",
+   "Take a can from the refrigerator.",
+   "Close the refrigerator.",
+   "Carry the can to the table.",
+   "Place the can on the table.",
+   "Walk back to the refrigerator.",
+   "Open the refrigerator.",
+   "Take a second can from the refrigerator.",
+   "Close the refrigerator.",
+   "Carry the second can to the table.",
+   "Place the second can on the table."
+  ],
+  "clip_start_sec": 90.0,
+  "clip_end_sec": 121.0,
+  "clip_start_device_sec": 1559.331,
+  "clip_end_device_sec": 1590.331,
+  "spatial_audio_score": 0.3
+ },
+ "device_offset_s": 1469.331,
+ "audio_gaps": [],
+ "cues_shown": [],
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Open the refrigerator, take out a can, and place it on the table",
+   "action_ids": [
+    "loc4_script1_seq6_rec1-n27",
+    "loc4_script1_seq6_rec1-n28",
+    "loc4_script1_seq6_rec1-n29",
+    "loc4_script1_seq6_rec1-n30",
+    "loc4_script1_seq6_rec1-n31"
+   ],
+   "segment": "loc4_script1_seq6_rec1__s1",
+   "segment_summary": "Fetch drinks from the refrigerator",
+   "segment_overall_goal": "Retrieve drinks from the refrigerator and place them on the table",
+   "model_goal_id": "e1",
+   "start_s": 91.05,
+   "end_s": 107.05,
+   "n_actions": 5,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Open the refrigerator again, take out a second can, and place it on the table",
+   "action_ids": [
+    "loc4_script1_seq6_rec1-n32",
+    "loc4_script1_seq6_rec1-n33",
+    "loc4_script1_seq6_rec1-n34",
+    "loc4_script1_seq6_rec1-n35",
+    "loc4_script1_seq6_rec1-n36"
+   ],
+   "segment": "loc4_script1_seq6_rec1__s1",
+   "segment_summary": "Fetch drinks from the refrigerator",
+   "segment_overall_goal": "Retrieve drinks from the refrigerator and place them on the table",
+   "model_goal_id": "e2",
+   "start_s": 110.05,
+   "end_s": 120.05,
+   "n_actions": 5,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [
+  "loc4_script1_seq6_rec1-n37"
+ ],
+ "window_validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "verification_status": "candidate (provisional, not verified)"
+}

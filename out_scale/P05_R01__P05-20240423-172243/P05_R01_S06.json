@@ -1,0 +1,50 @@
+{
+ "overall_goal": "Add canned tomatoes and tomato water to the pan, then stir and cook.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Open and add two tins of tomatoes to the pan.",
+   "action_ids": [
+    "P05-20240423-172243-21",
+    "P05-20240423-172243-22",
+    "P05-20240423-172243-24",
+    "P05-20240423-172243-25",
+    "P05-20240423-172243-27",
+    "P05-20240423-172243-28",
+    "P05-20240423-172243-29",
+    "P05-20240423-172243-30",
+    "P05-20240423-172243-31"
+   ],
+   "rationale": "The person shakes, opens, and pours the contents of two separate tins of tomatoes into the pan."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Rinse the empty tomato cans with hot water and pour the liquid into the pan.",
+   "action_ids": [
+    "P05-20240423-172243-33",
+    "P05-20240423-172243-34",
+    "P05-20240423-172243-35",
+    "P05-20240423-172243-36",
+    "P05-20240423-172243-37",
+    "P05-20240423-172243-38",
+    "P05-20240423-172243-39",
+    "P05-20240423-172243-40"
+   ],
+   "rationale": "The person pours hot water from the kettle into the empty cans, swirls it to collect the remaining tomato juice, and adds it to the pan."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Break up the whole tomatoes and stir the curry.",
+   "action_ids": [
+    "P05-20240423-172243-41",
+    "P05-20240423-172243-42"
+   ],
+   "rationale": "The person uses a wooden spoon to break down the plum tomatoes and stir the ingredients together in the pan."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc1_script1_seq6_rec1\nClip loc1_script1_seq6_rec1__s1\nSummary: Task clip: Serve a plate of pretzels\n\nNarrations in this clip (17):\nloc1_script1_seq6_rec1-n19 [98.05-99.05s] picking up pretzels\nloc1_script1_seq6_rec1-n20 [100.05-101.05s] holding pretzels\nloc1_script1_seq6_rec1-n21 [104.05-105.05s] placing pretzels on the counter\nloc1_script1_seq6_rec1-n22 [108.05-109.05s] opening a cabinet\nloc1_script1_seq6_rec1-n23 [115.05-116.05s] taking out a bowl\nloc1_script1_seq6_rec1-n24 [117.05-118.05s] closing a cabinet\nloc1_script1_seq6_rec1-n25 [118.05-119.05s] closing cabinet\nloc1_script1_seq6_rec1-n26 [120.05-121.05s] reaches for pretzel bag\nloc1_script1_seq6_rec1-n27 [121.05-122.05s] opens pretzel bag\nloc1_script1_seq6_rec1-n28 [124.05-125.05s] opens pretzel bag\nloc1_script1_seq6_rec1-n29 [126.05-127.05s] pours pretzels onto plate\nloc1_script1_seq6_rec1-n30 [134.05-135.05s] walks to cabinet\nloc1_script1_seq6_rec1-n31 [136.05-137.05s] opens cabinet\nloc1_script1_seq6_rec1-n32 [137.05-138.05s] reaches for pretzel bag\nloc1_script1_seq6_rec1-n33 [138.05-139.05s] removes pretzel bag\nloc1_script1_seq6_rec1-n34 [140.05-141.05s] places pretzel bag back in cabinet\nloc1_script1_seq6_rec1-n35 [141.05-142.05s] closes cabinet\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".",
+ "response": {
+  "overall_goal": "Prepare a plate of pretzels to serve",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Retrieve the bag of pretzels and place it on the counter",
+    "action_ids": [
+     "loc1_script1_seq6_rec1-n19",
+     "loc1_script1_seq6_rec1-n20",
+     "loc1_script1_seq6_rec1-n21"
+    ],
+    "rationale": "The person picks up the pretzels and places them on the counter to prepare for serving."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Take a bowl out of the cabinet",
+    "action_ids": [
+     "loc1_script1_seq6_rec1-n22",
+     "loc1_script1_seq6_rec1-n23",
+     "loc1_script1_seq6_rec1-n24",
+     "loc1_script1_seq6_rec1-n25"
+    ],
+    "rationale": "The person opens the cabinet, retrieves a bowl, and closes the cabinet doors."
+   },
+   {
+    "goal_id": "e3",
+    "description": "Open the pretzel bag and pour pretzels onto the plate",
+    "action_ids": [
+     "loc1_script1_seq6_rec1-n26",
+     "loc1_script1_seq6_rec1-n27",
+     "loc1_script1_seq6_rec1-n28",
+     "loc1_script1_seq6_rec1-n29"
+    ],
+    "rationale": "The person opens the bag of pretzels and pours them out to serve."
+   },
+   {
+    "goal_id": "e4",
+    "description": "Put the pretzel bag back into the cabinet",
+    "action_ids": [
+     "loc1_script1_seq6_rec1-n30",
+     "loc1_script1_seq6_rec1-n31",
+     "loc1_script1_seq6_rec1-n32",
+     "loc1_script1_seq6_rec1-n33",
+     "loc1_script1_seq6_rec1-n34",
+     "loc1_script1_seq6_rec1-n35"
+    ],
+    "rationale": "The person opens the cabinet, places the pretzel bag inside, and closes the cabinet."
+   }
+  ],
+  "unassigned_action_ids": [],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ }
+}

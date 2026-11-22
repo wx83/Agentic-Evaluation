@@ -1,0 +1,59 @@
+{
+ "overall_goal": "Drain the soaked mushrooms to separate them from the liquid",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve a saucepan from the drawer and set it up in the sink with a colander on top",
+   "action_ids": [
+    "P07-20240529-191007-365",
+    "P07-20240529-191007-366",
+    "P07-20240529-191007-367",
+    "P07-20240529-191007-368",
+    "P07-20240529-191007-369",
+    "P07-20240529-191007-370",
+    "P07-20240529-191007-371"
+   ],
+   "rationale": "The person searches the drawers for a saucepan, then places it in the sink and puts a colander over it to prepare for draining."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Pour the soaked mushrooms into the colander and shake it to drain the liquid into the saucepan",
+   "action_ids": [
+    "P07-20240529-191007-372",
+    "P07-20240529-191007-373",
+    "P07-20240529-191007-374",
+    "P07-20240529-191007-375",
+    "P07-20240529-191007-376"
+   ],
+   "rationale": "The person pours the mushrooms and their soaking liquid from the jug into the colander, then shakes the colander to ensure all the liquid drains into the saucepan below."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Transfer the drained mushrooms back into the glass jug and set the colander aside",
+   "action_ids": [
+    "P07-20240529-191007-377",
+    "P07-20240529-191007-378",
+    "P07-20240529-191007-379",
+    "P07-20240529-191007-380"
+   ],
+   "rationale": "The person tips the drained mushrooms from the colander back into the jug, then places the empty colander on the worktop."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Place the jug of mushrooms on the countertop and move the saucepan of liquid to the hob",
+   "action_ids": [
+    "P07-20240529-191007-381",
+    "P07-20240529-191007-382",
+    "P07-20240529-191007-383"
+   ],
+   "rationale": "The person sets down the jug containing the mushrooms and transfers the saucepan with the reserved mushroom broth to the hob."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P07-20240529-191007-384"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

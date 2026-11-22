@@ -1,0 +1,43 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc2_script1_seq4_rec1\nClip loc2_script1_seq4_rec1__s0\nSummary: Task clip: inflate and tie a balloon\n\nNarrations in this clip (8):\nloc2_script1_seq4_rec1-n2 [10.05-11.05s] picking up items\nloc2_script1_seq4_rec1-n3 [11.05-12.05s] getting balloon\nloc2_script1_seq4_rec1-n4 [22.05-23.05s] inflating balloon\nloc2_script1_seq4_rec1-n5 [30.05-34.05s] Holding a balloon\nloc2_script1_seq4_rec1-n6 [34.05-46.05s] Inflating a balloon\nloc2_script1_seq4_rec1-n7 [46.05-60.05s] Tying off a balloon\nloc2_script1_seq4_rec1-n8 [60.05-85.05s] Tying a balloon\nloc2_script1_seq4_rec1-n9 [85.05-87.05s] Tying off balloon\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".",
+ "response": {
+  "overall_goal": "Inflate and tie a balloon",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Pick up and get the balloon",
+    "action_ids": [
+     "loc2_script1_seq4_rec1-n2",
+     "loc2_script1_seq4_rec1-n3"
+    ],
+    "rationale": "The person picks up items to retrieve the balloon."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Inflate the balloon",
+    "action_ids": [
+     "loc2_script1_seq4_rec1-n4",
+     "loc2_script1_seq4_rec1-n5",
+     "loc2_script1_seq4_rec1-n6"
+    ],
+    "rationale": "The person holds and inflates the balloon."
+   },
+   {
+    "goal_id": "e3",
+    "description": "Tie the balloon",
+    "action_ids": [
+     "loc2_script1_seq4_rec1-n7",
+     "loc2_script1_seq4_rec1-n8",
+     "loc2_script1_seq4_rec1-n9"
+    ],
+    "rationale": "The person ties off the inflated balloon."
+   }
+  ],
+  "unassigned_action_ids": [],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ }
+}

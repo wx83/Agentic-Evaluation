@@ -1,0 +1,57 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc3_script1_seq3_rec1\nClip loc3_script1_seq3_rec1__s0\nSummary: Task clip: Tidy the couch\n\nNarrations in this clip (14):\nloc3_script1_seq3_rec1-n3 [12.05-13.05s] Placing phone on furniture\nloc3_script1_seq3_rec1-n4 [13.05-21.05s] Hands on phone\nloc3_script1_seq3_rec1-n5 [30.05-33.05s] holding pillow\nloc3_script1_seq3_rec1-n6 [33.05-34.05s] moving pillow\nloc3_script1_seq3_rec1-n7 [36.05-37.05s] holding blanket\nloc3_script1_seq3_rec1-n8 [40.05-41.05s] walking\nloc3_script1_seq3_rec1-n9 [43.05-44.05s] throwing pillow\nloc3_script1_seq3_rec1-n10 [50.05-51.05s] holding blanket\nloc3_script1_seq3_rec1-n11 [55.05-56.05s] placing blanket\nloc3_script1_seq3_rec1-n12 [60.05-61.05s] standing in living room\nloc3_script1_seq3_rec1-n13 [62.05-63.05s] grabbing pillow\nloc3_script1_seq3_rec1-n14 [63.05-64.05s] adjusting pillow\nloc3_script1_seq3_rec1-n15 [66.05-67.05s] grabbing toy\nloc3_script1_seq3_rec1-n16 [67.05-68.05s] walking with toy\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nSound cues heard in this clip that the person's hands did not make at that moment (dataset sound annotations; direction from the 7-microphone array relative to where the wearer faces):\nMusic (Speaker) [15.62-20.91s]\nMusic (Speaker) [20.91-30.95s]\nIf a subgoal starts because of one of these sounds (music starting, an appliance running or stopping, a beep), say so in its description, e.g. \"Hear the washing machine stop and open its door\".\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".",
+ "response": {
+  "overall_goal": "Organize the couch by arranging pillows, placing the blanket, and removing toys",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Move a pillow and pick up the blanket",
+    "action_ids": [
+     "loc3_script1_seq3_rec1-n5",
+     "loc3_script1_seq3_rec1-n6",
+     "loc3_script1_seq3_rec1-n7",
+     "loc3_script1_seq3_rec1-n8",
+     "loc3_script1_seq3_rec1-n9"
+    ],
+    "rationale": "The person moves a pillow out of the way and picks up a blanket while walking."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Place the blanket on the couch",
+    "action_ids": [
+     "loc3_script1_seq3_rec1-n10",
+     "loc3_script1_seq3_rec1-n11"
+    ],
+    "rationale": "The person holds the blanket and places it neatly on the couch."
+   },
+   {
+    "goal_id": "e3",
+    "description": "Adjust a pillow on the couch",
+    "action_ids": [
+     "loc3_script1_seq3_rec1-n13",
+     "loc3_script1_seq3_rec1-n14"
+    ],
+    "rationale": "The person grabs a pillow and adjusts its position on the couch."
+   },
+   {
+    "goal_id": "e4",
+    "description": "Remove a toy from the couch",
+    "action_ids": [
+     "loc3_script1_seq3_rec1-n15",
+     "loc3_script1_seq3_rec1-n16"
+    ],
+    "rationale": "The person grabs a toy and walks away with it to clear the couch."
+   }
+  ],
+  "unassigned_action_ids": [
+   "loc3_script1_seq3_rec1-n3",
+   "loc3_script1_seq3_rec1-n4",
+   "loc3_script1_seq3_rec1-n12"
+  ],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ }
+}

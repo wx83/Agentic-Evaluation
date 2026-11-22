@@ -1,0 +1,212 @@
+{
+ "task_id": "loc1_script5_seq3_rec1__s0",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person unzips the suitcase.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd0",
+    "snd1",
+    "snd2"
+   ],
+   "matched": true,
+   "t0": 8.52,
+   "t1": 9.18,
+   "record": "sound:snd0",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person opens the lid of the suitcase.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 6.05,
+   "t1": 7.05,
+   "record": "caption:loc1_script5_seq3_rec1-n2",
+   "record_text": "opening suitcase",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e3",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person takes the clothes out of the suitcase.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 17.05,
+   "t1": 18.05,
+   "record": "caption:loc1_script5_seq3_rec1-n3",
+   "record_text": "taking clothes out of suitcase",
+   "score": 6.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person opens the dresser drawer.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd7"
+   ],
+   "matched": true,
+   "t0": 30.05,
+   "t1": 31.05,
+   "record": "caption:loc1_script5_seq3_rec1-n5",
+   "record_text": "opens drawer",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person puts the clothes into the dresser drawer.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 32.05,
+   "t1": 34.05,
+   "record": "caption:loc1_script5_seq3_rec1-n6",
+   "record_text": "puts clothes in drawer",
+   "score": 6.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e3",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person closes the dresser drawer.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd8"
+   ],
+   "matched": true,
+   "t0": 69.05,
+   "t1": 70.05,
+   "record": "caption:loc1_script5_seq3_rec1-n21",
+   "record_text": "closes drawer",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person zips the empty suitcase closed.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd9",
+    "snd11"
+   ],
+   "matched": true,
+   "t0": 74.05,
+   "t1": 75.05,
+   "record": "caption:loc1_script5_seq3_rec1-n23",
+   "record_text": "closes suitcase",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e2",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person opens the closet door.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd10"
+   ],
+   "matched": true,
+   "t0": 78.05,
+   "t1": 79.05,
+   "record": "caption:loc1_script5_seq3_rec1-n25",
+   "record_text": "opens closet",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e3",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person puts the empty suitcase into the closet.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 80.05,
+   "t1": 81.05,
+   "record": "caption:loc1_script5_seq3_rec1-n26",
+   "record_text": "places suitcase in closet",
+   "score": 6.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e4",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person closes the closet door.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd12"
+   ],
+   "matched": true,
+   "t0": 86.05,
+   "t1": 87.05,
+   "record": "caption:loc1_script5_seq3_rec1-n27",
+   "record_text": "closes closet",
+   "score": 4.0,
+   "via": "caption"
+  }
+ ],
+ "n_events": 10,
+ "n_matched": 10,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 4
+}

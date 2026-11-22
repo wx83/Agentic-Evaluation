@@ -1,0 +1,219 @@
+{
+ "task_id": "loc3_script5_seq1_rec1__s0",
+ "prompt_hash": "57b2cf807b",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-11T02:49:37",
+ "input": {
+  "task_id": "loc3_script5_seq1_rec1__s0",
+  "goal": "Unpack clothes and a case from a backpack onto the bed",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Take clothes out of the backpack and place them on the bed",
+    "annotated_events": [
+     {
+      "id": "snd7",
+      "type": "sound",
+      "label": "Rustling",
+      "object": "Clothing"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Take a case out of the backpack and place it on the bed"
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 2
+ },
+ "plan": {
+  "task_id": "loc3_script5_seq1_rec1__s0",
+  "goal": "Unpack clothes and a case from a backpack onto the bed",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer unzips or opens the backpack.",
+      "objects": [
+       "backpack"
+      ],
+      "verbs": [
+       "open",
+       "unzip"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the backpack must be open to take items out",
+      "source_ids": [],
+      "enables": "s1e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer pulls clothes out of the backpack.",
+      "objects": [
+       "clothes",
+       "backpack"
+      ],
+      "verbs": [
+       "take",
+       "pull"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the clothes are removed from the backpack",
+      "source_ids": [
+       "snd7"
+      ]
+     },
+     {
+      "event_id": "s1e3",
+      "sub_goal": 1,
+      "type": "placement",
+      "description": "The wearer places the clothes onto the bed.",
+      "objects": [
+       "clothes",
+       "bed"
+      ],
+      "verbs": [
+       "place",
+       "put"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "spatial_near",
+       "spatial_side"
+      ],
+      "relevance": "the clothes are placed in their destination",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The wearer pulls a case out of the backpack.",
+      "objects": [
+       "case",
+       "backpack"
+      ],
+      "verbs": [
+       "take",
+       "pull"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the case is removed from the backpack",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "placement",
+      "description": "The wearer places the case onto the bed.",
+      "objects": [
+       "case",
+       "bed"
+      ],
+      "verbs": [
+       "place",
+       "put"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "spatial_near",
+       "spatial_side"
+      ],
+      "relevance": "the case is placed in its destination",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e1",
+     "s2e1"
+    ],
+    "ask": "what action made it possible to take the case out of the backpack",
+    "answer_hint": "the backpack was opened in the previous sub-goal"
+   },
+   {
+    "rel_id": "r2",
+    "type": "hidden_state",
+    "skill": "hidden_state_inference",
+    "events": [
+     "s1e1",
+     "s2e1"
+    ],
+    "ask": "what is the state of the backpack's opening when the case is removed",
+    "answer_hint": "the backpack was opened in the first sub-goal and remained open"
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "the wearer has finished unpacking the clothes and must decide what item to unpack next"
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "the wearer has unpacked the required items and must decide that the task is complete"
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2071,
+  "tok_out": 2252,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 3952,
+ "prompt_variant": "aea"
+}

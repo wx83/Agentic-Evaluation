@@ -1,0 +1,92 @@
+{
+ "task_id": "loc4_script1_seq1_rec1__s0",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "placement",
+   "description": "The person places the push-up handles on the floor.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd2",
+    "snd4"
+   ],
+   "matched": true,
+   "t0": 2.05,
+   "t1": 3.05,
+   "record": "caption:loc4_script1_seq1_rec1-n1",
+   "record_text": "placing weights on floor",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person grips the push-up handles and assumes the push-up position.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": false,
+   "miss_kind": "unmatched_wording"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person lowers their body towards the floor while holding the handles.",
+   "skills": [
+    "action_recognition"
+   ],
+   "source_ids": [],
+   "matched": false,
+   "miss_kind": "unmatched_wording"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person pushes their body back up to complete a push-up.",
+   "skills": [
+    "action_recognition"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 10.05,
+   "t1": 11.05,
+   "record": "caption:loc4_script1_seq1_rec1-n4",
+   "record_text": "doing push ups",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e3",
+   "sub_goal": 2,
+   "type": "sound",
+   "description": "The person breathes heavily while performing the push-ups.",
+   "skills": [
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd7"
+   ],
+   "matched": true,
+   "t0": 18.64,
+   "t1": 20.06,
+   "record": "sound:snd7",
+   "via": "source_ids"
+  }
+ ],
+ "n_events": 5,
+ "n_matched": 3,
+ "n_sound_speech": 1,
+ "n_sound_speech_matched": 1,
+ "n_enabling": 1
+}

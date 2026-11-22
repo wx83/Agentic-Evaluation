@@ -1,0 +1,185 @@
+{
+ "task_id": "loc2_script5_seq2_rec1__s1",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The washing machine door is opened.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": false,
+   "miss_kind": "inferred_no_annotation"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "Clothes are picked up and loaded into the washing machine.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd8"
+   ],
+   "matched": true,
+   "t0": 41.67,
+   "t1": 44.68,
+   "record": "sound:snd8",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The cabinet is opened and the detergent is picked up.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd9",
+    "snd10"
+   ],
+   "matched": true,
+   "t0": 46.05,
+   "t1": 47.05,
+   "record": "caption:loc2_script5_seq2_rec1-n12",
+   "record_text": "opens cabinet",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The lid of the detergent is opened.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd11"
+   ],
+   "matched": true,
+   "t0": 49.08,
+   "t1": 53.82,
+   "record": "sound:snd11",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s2e3",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "Detergent is poured into the washing machine.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 53.05,
+   "t1": 54.05,
+   "record": "caption:loc2_script5_seq2_rec1-n14",
+   "record_text": "adds detergent to washer",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e4",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The detergent lid is closed and the cabinet is closed.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd13",
+    "snd14"
+   ],
+   "matched": true,
+   "t0": 57.51,
+   "t1": 58.08,
+   "record": "sound:snd13",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The washing machine door is closed.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd16"
+   ],
+   "matched": true,
+   "t0": 60.05,
+   "t1": 61.05,
+   "record": "caption:loc2_script5_seq2_rec1-n16",
+   "record_text": "Closing washing machine",
+   "score": 6.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e2",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The washing machine dial is turned.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd17",
+    "snd18"
+   ],
+   "matched": true,
+   "t0": 66.05,
+   "t1": 67.05,
+   "record": "caption:loc2_script5_seq2_rec1-n18",
+   "record_text": "Turning dial",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e3",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The washing machine button is pressed to start the cycle.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd19"
+   ],
+   "matched": true,
+   "t0": 62.05,
+   "t1": 63.05,
+   "record": "caption:loc2_script5_seq2_rec1-n17",
+   "record_text": "Pressing button",
+   "score": 4.0,
+   "via": "caption"
+  }
+ ],
+ "n_events": 9,
+ "n_matched": 8,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 4
+}

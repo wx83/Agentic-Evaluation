@@ -1,0 +1,83 @@
+{
+ "video_id": "loc1_script1_seq3_rec1",
+ "seg_id": "loc1_script1_seq3_rec1__s1",
+ "method": "E_aea+audio_gap+enabling",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "clip": {
+  "goal": "Wind the cord and put away the vacuum cleaner",
+  "steps": [
+   "Untangle the vacuum cord",
+   "Wind the cord around the vacuum hooks",
+   "Wheel the vacuum to the closet",
+   "Open the closet door",
+   "Place the vacuum inside the closet"
+  ],
+  "clip_start_sec": 138.0,
+  "clip_end_sec": 179.0,
+  "clip_start_device_sec": 1672.324,
+  "clip_end_device_sec": 1713.324,
+  "spatial_audio_score": 0.325
+ },
+ "device_offset_s": 1534.324,
+ "audio_gaps": [],
+ "cues_shown": [],
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Wind the vacuum cleaner cord",
+   "action_ids": [
+    "loc1_script1_seq3_rec1-n22",
+    "loc1_script1_seq3_rec1-n23",
+    "loc1_script1_seq3_rec1-n24",
+    "loc1_script1_seq3_rec1-n25",
+    "loc1_script1_seq3_rec1-n26",
+    "loc1_script1_seq3_rec1-n27",
+    "loc1_script1_seq3_rec1-n28"
+   ],
+   "segment": "loc1_script1_seq3_rec1__s1",
+   "segment_summary": "Wind the cord and put away the vacuum cleaner",
+   "segment_overall_goal": "Wind the vacuum cleaner cord and store the appliance away",
+   "model_goal_id": "e1",
+   "start_s": 140.05,
+   "end_s": 150.05,
+   "n_actions": 7,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Open the door, store the vacuum cleaner, and close the door",
+   "action_ids": [
+    "loc1_script1_seq3_rec1-n34",
+    "loc1_script1_seq3_rec1-n35",
+    "loc1_script1_seq3_rec1-n36",
+    "loc1_script1_seq3_rec1-n37",
+    "loc1_script1_seq3_rec1-n38",
+    "loc1_script1_seq3_rec1-n39"
+   ],
+   "segment": "loc1_script1_seq3_rec1__s1",
+   "segment_summary": "Wind the cord and put away the vacuum cleaner",
+   "segment_overall_goal": "Wind the vacuum cleaner cord and store the appliance away",
+   "model_goal_id": "e2",
+   "start_s": 161.05,
+   "end_s": 179.05,
+   "n_actions": 6,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [
+  "loc1_script1_seq3_rec1-n20",
+  "loc1_script1_seq3_rec1-n21",
+  "loc1_script1_seq3_rec1-n29",
+  "loc1_script1_seq3_rec1-n30",
+  "loc1_script1_seq3_rec1-n31",
+  "loc1_script1_seq3_rec1-n32",
+  "loc1_script1_seq3_rec1-n33"
+ ],
+ "window_validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "verification_status": "candidate (provisional, not verified)"
+}

@@ -1,0 +1,137 @@
+{
+ "video_id": "loc1_script5_seq3_rec1",
+ "seg_id": "loc1_script5_seq3_rec1__s0",
+ "method": "E_aea+audio_gap+enabling",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "clip": {
+  "goal": "Unpack a suitcase",
+  "steps": [
+   "Open the suitcase.",
+   "Take clothes out of the suitcase.",
+   "Open the dresser drawer.",
+   "Transfer the clothes into the dresser drawer.",
+   "Close the dresser drawer.",
+   "Zip the empty suitcase closed.",
+   "Open the closet door.",
+   "Place the suitcase in the closet.",
+   "Close the closet door."
+  ],
+  "clip_start_sec": 5.0,
+  "clip_end_sec": 88.0,
+  "clip_start_device_sec": 4395.327,
+  "clip_end_device_sec": 4478.327,
+  "spatial_audio_score": 0.288
+ },
+ "device_offset_s": 4390.327,
+ "audio_gaps": [],
+ "cues_shown": [],
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Open the suitcase and take out clothes",
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n2",
+    "loc1_script5_seq3_rec1-n3",
+    "loc1_script5_seq3_rec1-n4"
+   ],
+   "segment": "loc1_script5_seq3_rec1__s0",
+   "segment_summary": "Unpack a suitcase",
+   "segment_overall_goal": "Unpack clothes from a suitcase into a drawer and store the empty suitcase",
+   "model_goal_id": "e1",
+   "start_s": 6.05,
+   "end_s": 28.05,
+   "n_actions": 3,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Open the drawer and remove existing clothes",
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n5",
+    "loc1_script5_seq3_rec1-n6",
+    "loc1_script5_seq3_rec1-n7"
+   ],
+   "segment": "loc1_script5_seq3_rec1__s0",
+   "segment_summary": "Unpack a suitcase",
+   "segment_overall_goal": "Unpack clothes from a suitcase into a drawer and store the empty suitcase",
+   "model_goal_id": "e2",
+   "start_s": 30.05,
+   "end_s": 34.05,
+   "n_actions": 3,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g3",
+   "description": "Sort and move clothes between the bed and dresser",
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n8",
+    "loc1_script5_seq3_rec1-n9",
+    "loc1_script5_seq3_rec1-n10",
+    "loc1_script5_seq3_rec1-n11",
+    "loc1_script5_seq3_rec1-n12",
+    "loc1_script5_seq3_rec1-n13",
+    "loc1_script5_seq3_rec1-n14",
+    "loc1_script5_seq3_rec1-n15",
+    "loc1_script5_seq3_rec1-n16"
+   ],
+   "segment": "loc1_script5_seq3_rec1__s0",
+   "segment_summary": "Unpack a suitcase",
+   "segment_overall_goal": "Unpack clothes from a suitcase into a drawer and store the empty suitcase",
+   "model_goal_id": "e3",
+   "start_s": 36.05,
+   "end_s": 54.05,
+   "n_actions": 9,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g4",
+   "description": "Put clothes into the drawer and close it",
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n17",
+    "loc1_script5_seq3_rec1-n18",
+    "loc1_script5_seq3_rec1-n19",
+    "loc1_script5_seq3_rec1-n20",
+    "loc1_script5_seq3_rec1-n21"
+   ],
+   "segment": "loc1_script5_seq3_rec1__s0",
+   "segment_summary": "Unpack a suitcase",
+   "segment_overall_goal": "Unpack clothes from a suitcase into a drawer and store the empty suitcase",
+   "model_goal_id": "e4",
+   "start_s": 57.05,
+   "end_s": 70.05,
+   "n_actions": 5,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g5",
+   "description": "Close the suitcase and store it in the closet",
+   "action_ids": [
+    "loc1_script5_seq3_rec1-n22",
+    "loc1_script5_seq3_rec1-n23",
+    "loc1_script5_seq3_rec1-n24",
+    "loc1_script5_seq3_rec1-n25",
+    "loc1_script5_seq3_rec1-n26",
+    "loc1_script5_seq3_rec1-n27"
+   ],
+   "segment": "loc1_script5_seq3_rec1__s0",
+   "segment_summary": "Unpack a suitcase",
+   "segment_overall_goal": "Unpack clothes from a suitcase into a drawer and store the empty suitcase",
+   "model_goal_id": "e5",
+   "start_s": 71.05,
+   "end_s": 87.05,
+   "n_actions": 6,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [],
+ "window_validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "verification_status": "candidate (provisional, not verified)"
+}

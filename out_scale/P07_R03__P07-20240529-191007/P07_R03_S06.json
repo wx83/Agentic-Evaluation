@@ -1,0 +1,47 @@
+{
+ "overall_goal": "Separate the dried mushrooms from their soaking liquid using a colander and saucepan",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Set up the saucepan and colander in the sink",
+   "action_ids": [
+    "P07-20240529-191007-368",
+    "P07-20240529-191007-369",
+    "P07-20240529-191007-370",
+    "P07-20240529-191007-371"
+   ],
+   "rationale": "The person retrieves a saucepan and places it in the sink with a colander on top to prepare for draining the mushrooms."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Drain the mushrooms by pouring them from the jug into the colander",
+   "action_ids": [
+    "P07-20240529-191007-372",
+    "P07-20240529-191007-373",
+    "P07-20240529-191007-374",
+    "P07-20240529-191007-375",
+    "P07-20240529-191007-376"
+   ],
+   "rationale": "The person pours the mushroom mixture into the colander, allowing the liquid to drain into the saucepan while keeping the mushrooms in the colander."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Transfer the drained mushrooms back to the jug and move the saucepan of liquid to the hob",
+   "action_ids": [
+    "P07-20240529-191007-377",
+    "P07-20240529-191007-378",
+    "P07-20240529-191007-379",
+    "P07-20240529-191007-380",
+    "P07-20240529-191007-381",
+    "P07-20240529-191007-382",
+    "P07-20240529-191007-383"
+   ],
+   "rationale": "The person returns the mushrooms to the jug, sets aside the colander, and places the saucepan containing the mushroom broth onto the hob."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

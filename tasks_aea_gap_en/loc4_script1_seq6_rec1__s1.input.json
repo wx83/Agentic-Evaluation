@@ -1,0 +1,111 @@
+{
+ "task_id": "loc4_script1_seq6_rec1__s1",
+ "goal": "Retrieve drinks from the refrigerator and place them on the table",
+ "clip_goal": "Fetch drinks from the refrigerator",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "loc4_script1_seq6_rec1",
+ "draft_steps": [
+  "Open the refrigerator.",
+  "Take a can from the refrigerator.",
+  "Close the refrigerator.",
+  "Carry the can to the table.",
+  "Place the can on the table.",
+  "Walk back to the refrigerator.",
+  "Open the refrigerator.",
+  "Take a second can from the refrigerator.",
+  "Close the refrigerator.",
+  "Carry the second can to the table.",
+  "Place the second can on the table."
+ ],
+ "clip_start_sec": 90.0,
+ "clip_end_sec": 121.0,
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Open the refrigerator, take out a can, and place it on the table",
+   "t0": 91.05,
+   "t1": 107.05,
+   "action_ids": [
+    "loc4_script1_seq6_rec1-n27",
+    "loc4_script1_seq6_rec1-n28",
+    "loc4_script1_seq6_rec1-n29",
+    "loc4_script1_seq6_rec1-n30",
+    "loc4_script1_seq6_rec1-n31"
+   ],
+   "method_e_goal_id": "E_g1",
+   "annotated_events": [
+    {
+     "id": "snd8",
+     "type": "sound",
+     "label": "Fridge opens",
+     "object": "fridge",
+     "direction": "front (6 deg off forward)"
+    },
+    {
+     "id": "snd9",
+     "type": "sound",
+     "label": "Object grabbed",
+     "object": "can",
+     "direction": "front (9 deg off forward)"
+    },
+    {
+     "id": "snd10",
+     "type": "sound",
+     "label": "Object placed",
+     "object": "can",
+     "direction": "front (9 deg off forward)"
+    }
+   ]
+  },
+  {
+   "idx": 2,
+   "text": "Open the refrigerator again, take out a second can, and place it on the table",
+   "t0": 110.05,
+   "t1": 120.05,
+   "action_ids": [
+    "loc4_script1_seq6_rec1-n32",
+    "loc4_script1_seq6_rec1-n33",
+    "loc4_script1_seq6_rec1-n34",
+    "loc4_script1_seq6_rec1-n35",
+    "loc4_script1_seq6_rec1-n36"
+   ],
+   "method_e_goal_id": "E_g2",
+   "annotated_events": [
+    {
+     "id": "snd11",
+     "type": "sound",
+     "label": "Fridge opens",
+     "object": "fridge",
+     "direction": "front (3 deg off forward)"
+    },
+    {
+     "id": "snd12",
+     "type": "sound",
+     "label": "Object grabbed",
+     "object": "can",
+     "direction": "front (6 deg off forward)"
+    },
+    {
+     "id": "snd13",
+     "type": "sound",
+     "label": "Object placed",
+     "object": "can",
+     "direction": "front (12 deg off forward)"
+    },
+    {
+     "id": "snd14",
+     "type": "sound",
+     "label": "chair slide",
+     "object": "chair",
+     "direction": "front (6 deg off forward)"
+    }
+   ]
+  }
+ ],
+ "sound_cues": [],
+ "source": {
+  "method": "E_aea+audio_gap+enabling",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out_aea_gap_en/loc4_script1_seq6_rec1__s1/merged.json"
+ }
+}

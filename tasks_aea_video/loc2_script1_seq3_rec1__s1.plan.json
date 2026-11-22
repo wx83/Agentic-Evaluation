@@ -1,0 +1,270 @@
+{
+ "task_id": "loc2_script1_seq3_rec1__s1",
+ "prompt_hash": "25a9990512",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-11T02:43:46",
+ "input": {
+  "task_id": "loc2_script1_seq3_rec1__s1",
+  "goal": "Sweep the living room floor and collect the dust",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Get the broom and walk to the living room",
+    "annotated_events": [
+     {
+      "id": "snd8",
+      "type": "sound",
+      "label": "Placing",
+      "direction": "side (111 deg off forward)"
+     },
+     {
+      "id": "snd9",
+      "type": "sound",
+      "label": "Music",
+      "object": "audio",
+      "direction": "side (48 deg off forward)",
+      "cue": true
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Sweep the floor, moving pillows out of the way",
+    "annotated_events": [
+     {
+      "id": "snd9",
+      "type": "sound",
+      "label": "Music",
+      "object": "audio",
+      "direction": "side (48 deg off forward)",
+      "cue": true
+     },
+     {
+      "id": "snd10",
+      "type": "sound",
+      "label": "Vacuum cleaner",
+      "object": "vacuum cleaner",
+      "direction": "side (81 deg off forward)",
+      "cue": true
+     }
+    ]
+   },
+   {
+    "idx": 3,
+    "text": "Get the dustpan and brush and sweep the dust into the dustpan",
+    "annotated_events": [
+     {
+      "id": "snd11",
+      "type": "sound",
+      "label": "brushing",
+      "object": "brush",
+      "direction": "front (18 deg off forward)"
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 3
+ },
+ "plan": {
+  "task_id": "loc2_script1_seq3_rec1__s1",
+  "goal": "Sweep the living room floor and collect the dust",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The person picks up the broom.",
+      "objects": [
+       "broom"
+      ],
+      "verbs": [
+       "pick up"
+      ],
+      "skills": [
+       "action_recognition",
+       "object_recognition"
+      ],
+      "relevance": "the broom is the tool needed to sweep the floor",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "walking to the living room is a transitional movement and not a goal-advancing event"
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person moves the pillows off the floor.",
+      "objects": [
+       "pillow",
+       "floor"
+      ],
+      "verbs": [
+       "move"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the pillows block the floor area that needs to be swept",
+      "source_ids": [],
+      "enables": "s2e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The person sweeps the floor with the broom.",
+      "objects": [
+       "broom",
+       "floor"
+      ],
+      "verbs": [
+       "sweep"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "sweeping gathers the scattered dust into a pile",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person picks up the dustpan and brush.",
+      "objects": [
+       "dustpan",
+       "brush"
+      ],
+      "verbs": [
+       "pick up"
+      ],
+      "skills": [
+       "action_recognition",
+       "object_recognition"
+      ],
+      "relevance": "the dustpan and brush are needed to collect the gathered dust pile",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The person sweeps the dust into the dustpan using the brush.",
+      "objects": [
+       "dust",
+       "dustpan",
+       "brush"
+      ],
+      "verbs": [
+       "sweep"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "this collects the dust off the floor for disposal",
+      "source_ids": [
+       "snd11"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e1",
+     "s2e2"
+    ],
+    "ask": "What tool is the person using to sweep the floor?",
+    "answer_hint": "The person picked up the broom in the previous step."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e2",
+     "s3e1"
+    ],
+    "ask": "Why does the person need to get the dustpan and brush now?",
+    "answer_hint": "The person just finished sweeping the floor, which gathered the dust into a pile that now needs to be collected."
+   },
+   {
+    "rel_id": "r3",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e2",
+     "s3e2"
+    ],
+    "ask": "How did the dust get concentrated in one spot to be swept into the dustpan?",
+    "answer_hint": "The person swept the floor with the broom to gather the dust into a pile in the previous step."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The person must decide where to begin sweeping and identify obstacles like the pillows that need to be moved out of the way first."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The person must decide that the dust is sufficiently gathered into a pile to stop using the broom and switch to the dustpan and brush."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "The person must decide that all the gathered dust has been successfully collected into the dustpan, completing the sweeping task."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2275,
+  "tok_out": 3815,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 4581,
+ "prompt_variant": "aea"
+}

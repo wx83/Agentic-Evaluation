@@ -1,0 +1,91 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc1_script5_seq2_rec1\nClip loc1_script5_seq2_rec1__s1\nSummary: Task clip: prepare and start the washing machine\n\nNarrations in this clip (16):\nloc1_script5_seq2_rec1-n9 [3.05-8.05s] opening washing machine\nloc1_script5_seq2_rec1-n10 [10.05-11.05s] Opens dryer door\nloc1_script5_seq2_rec1-n11 [11.05-12.05s] Removes clothes from dryer\nloc1_script5_seq2_rec1-n12 [12.05-13.05s] Places clothes in laundry basket\nloc1_script5_seq2_rec1-n13 [14.05-15.05s] Closes dryer door\nloc1_script5_seq2_rec1-n14 [25.05-26.05s] Grabs laundry detergent\nloc1_script5_seq2_rec1-n15 [29.05-30.05s] Removes detergent cap\nloc1_script5_seq2_rec1-n16 [30.05-31.05s] Pours detergent\nloc1_script5_seq2_rec1-n17 [34.05-35.05s] Places detergent and cap on dryer\nloc1_script5_seq2_rec1-n18 [35.05-36.05s] Opens dryer\nloc1_script5_seq2_rec1-n19 [38.05-39.05s] Closes dryer\nloc1_script5_seq2_rec1-n20 [39.05-41.05s] Holding detergent\nloc1_script5_seq2_rec1-n21 [41.05-42.05s] Moving detergent\nloc1_script5_seq2_rec1-n22 [42.05-45.05s] Pressing button on washing machine\nloc1_script5_seq2_rec1-n23 [45.05-46.05s] Moving detergent\nloc1_script5_seq2_rec1-n24 [46.05-47.05s] Holding detergent\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".\n\nThe video of this clip is attached; narration times are seconds from the start of the attached video. The narrations are automatic captions and can be wrong (wrong object or place, or the wrong direction, e.g. \"takes out\" when the person puts in). Treat the video as the ground truth:\n- write every subgoal description from what the video shows, not from a narration the video contradicts;\n- for every narration the video contradicts, add {{\"action_id\": \"...\", \"corrected\": \"<what actually happens, in the same short caption style>\"}} to \"caption_corrections\" (an empty list if none);\n- still put every action_id exactly once in a goal or in unrelated_action_ids.",
+ "response": {
+  "overall_goal": "Prepare and start the washing machine",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Open the washing machine, remove the clothes, and place them in a laundry basket.",
+    "action_ids": [
+     "loc1_script5_seq2_rec1-n9",
+     "loc1_script5_seq2_rec1-n10",
+     "loc1_script5_seq2_rec1-n11",
+     "loc1_script5_seq2_rec1-n12",
+     "loc1_script5_seq2_rec1-n13"
+    ],
+    "rationale": "The person empties the washing machine to prepare it for the next load."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Measure laundry detergent and pour it into the washing machine dispenser.",
+    "action_ids": [
+     "loc1_script5_seq2_rec1-n14",
+     "loc1_script5_seq2_rec1-n15",
+     "loc1_script5_seq2_rec1-n16",
+     "loc1_script5_seq2_rec1-n17",
+     "loc1_script5_seq2_rec1-n18",
+     "loc1_script5_seq2_rec1-n19"
+    ],
+    "rationale": "The person adds detergent to the washing machine for the wash cycle."
+   },
+   {
+    "goal_id": "e3",
+    "description": "Start the washing machine and return the detergent bottle to the shelf.",
+    "action_ids": [
+     "loc1_script5_seq2_rec1-n20",
+     "loc1_script5_seq2_rec1-n21",
+     "loc1_script5_seq2_rec1-n22",
+     "loc1_script5_seq2_rec1-n23",
+     "loc1_script5_seq2_rec1-n24"
+    ],
+    "rationale": "The person initiates the wash cycle and puts the detergent away."
+   }
+  ],
+  "caption_corrections": [
+   {
+    "action_id": "loc1_script5_seq2_rec1-n10",
+    "corrected": "Reaches into washing machine"
+   },
+   {
+    "action_id": "loc1_script5_seq2_rec1-n11",
+    "corrected": "Removes clothes from washing machine"
+   },
+   {
+    "action_id": "loc1_script5_seq2_rec1-n13",
+    "corrected": "Closes washing machine door"
+   },
+   {
+    "action_id": "loc1_script5_seq2_rec1-n16",
+    "corrected": "Pours detergent into cap"
+   },
+   {
+    "action_id": "loc1_script5_seq2_rec1-n17",
+    "corrected": "Pours detergent into washing machine dispenser"
+   },
+   {
+    "action_id": "loc1_script5_seq2_rec1-n18",
+    "corrected": "Closes washing machine dispenser drawer"
+   },
+   {
+    "action_id": "loc1_script5_seq2_rec1-n19",
+    "corrected": "Puts cap back on detergent bottle"
+   },
+   {
+    "action_id": "loc1_script5_seq2_rec1-n23",
+    "corrected": "Places detergent bottle on shelf"
+   },
+   {
+    "action_id": "loc1_script5_seq2_rec1-n24",
+    "corrected": "Places detergent bottle on shelf"
+   }
+  ],
+  "unassigned_action_ids": [],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ },
+ "video": "loc1_script5_seq2_rec1__s1.video.mp4",
+ "video_start_s": 21.0
+}

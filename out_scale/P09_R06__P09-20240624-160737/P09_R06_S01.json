@@ -1,0 +1,63 @@
+{
+ "overall_goal": "Wash and drain the beef in preparation for cutting",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Wash and rinse the beef in the sink",
+   "action_ids": [
+    "P09-20240624-160737-50",
+    "P09-20240624-160737-51",
+    "P09-20240624-160737-52",
+    "P09-20240624-160737-53",
+    "P09-20240624-160737-54",
+    "P09-20240624-160737-55",
+    "P09-20240624-160737-56",
+    "P09-20240624-160737-57"
+   ],
+   "rationale": "The person brings the bowl of beef to the sink, fills it with water, rinses the meat, and drains the water multiple times."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Wash a dropped piece of meat and drain the bowl",
+   "action_ids": [
+    "P09-20240624-160737-58",
+    "P09-20240624-160737-59",
+    "P09-20240624-160737-60",
+    "P09-20240624-160737-61",
+    "P09-20240624-160737-62",
+    "P09-20240624-160737-63"
+   ],
+   "rationale": "The person retrieves a piece of meat from the sink, washes it, places it back into the bowl, and drains the bowl again."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Inspect the meat and drain excess water",
+   "action_ids": [
+    "P09-20240624-160737-100",
+    "P09-20240624-160737-101",
+    "P09-20240624-160737-102",
+    "P09-20240624-160737-103",
+    "P09-20240624-160737-104"
+   ],
+   "rationale": "The person lifts and compacts the meat to check for and drain any remaining water in the bowl."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Rinse the bowl and return the meat to it",
+   "action_ids": [
+    "P09-20240624-160737-105",
+    "P09-20240624-160737-106",
+    "P09-20240624-160737-107",
+    "P09-20240624-160737-108",
+    "P09-20240624-160737-109",
+    "P09-20240624-160737-110"
+   ],
+   "rationale": "The person holds the meat while rinsing and emptying the bowl, then places the bowl on the counter and puts the meat back inside."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

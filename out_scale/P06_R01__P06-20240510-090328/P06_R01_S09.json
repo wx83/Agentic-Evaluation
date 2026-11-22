@@ -1,0 +1,34 @@
+{
+ "overall_goal": "Cook the uttapam pancake until done by pressing and flipping it",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Press the pancake to cook evenly, then flip it and press the vegetables into the surface",
+   "action_ids": [
+    "P06-20240510-090328-479",
+    "P06-20240510-090328-480",
+    "P06-20240510-090328-481",
+    "P06-20240510-090328-482",
+    "P06-20240510-090328-483",
+    "P06-20240510-090328-484"
+   ],
+   "rationale": "The person picks up the spatula, presses the pancake to cook it, and then flips it over to press the vegetables into the batter."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Flip the pancake again and press it to ensure it is cooked from all sides",
+   "action_ids": [
+    "P06-20240510-090328-488",
+    "P06-20240510-090328-489",
+    "P06-20240510-090328-490",
+    "P06-20240510-090328-491"
+   ],
+   "rationale": "The person picks up the spatula again, flips the pancake over, and presses it to finish cooking evenly."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

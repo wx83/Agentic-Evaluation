@@ -1,0 +1,97 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc1_script5_seq3_rec1\nClip loc1_script5_seq3_rec1__s0\nSummary: Task clip: Unpack a suitcase\n\nNarrations in this clip (26):\nloc1_script5_seq3_rec1-n2 [3.05-4.05s] opening suitcase\nloc1_script5_seq3_rec1-n3 [14.05-15.05s] taking clothes out of suitcase\nloc1_script5_seq3_rec1-n4 [24.05-25.05s] taking clothes out of suitcase\nloc1_script5_seq3_rec1-n5 [27.05-28.05s] opens drawer\nloc1_script5_seq3_rec1-n6 [29.05-30.05s] looks in drawer\nloc1_script5_seq3_rec1-n7 [30.05-31.05s] takes out clothes\nloc1_script5_seq3_rec1-n8 [33.05-34.05s] walks to bed\nloc1_script5_seq3_rec1-n9 [37.05-38.05s] picks up clothes\nloc1_script5_seq3_rec1-n10 [40.05-41.05s] walks to dresser\nloc1_script5_seq3_rec1-n11 [41.05-42.05s] puts clothes on bed\nloc1_script5_seq3_rec1-n12 [42.05-43.05s] puts clothes back\nloc1_script5_seq3_rec1-n13 [44.05-45.05s] grabs card\nloc1_script5_seq3_rec1-n14 [45.05-46.05s] grabs clothes\nloc1_script5_seq3_rec1-n15 [47.05-48.05s] grabs clothes\nloc1_script5_seq3_rec1-n16 [50.05-51.05s] puts clothes on bed\nloc1_script5_seq3_rec1-n17 [54.05-55.05s] grabs clothes\nloc1_script5_seq3_rec1-n18 [55.05-56.05s] puts clothes in drawer\nloc1_script5_seq3_rec1-n19 [57.05-58.05s] opens suitcase\nloc1_script5_seq3_rec1-n20 [60.05-61.05s] puts clothes in drawer\nloc1_script5_seq3_rec1-n21 [66.05-67.05s] closes drawer\nloc1_script5_seq3_rec1-n22 [68.05-69.05s] moves to bed\nloc1_script5_seq3_rec1-n23 [71.05-72.05s] closes suitcase\nloc1_script5_seq3_rec1-n24 [74.05-75.05s] moves suitcase\nloc1_script5_seq3_rec1-n25 [75.05-76.05s] opens closet\nloc1_script5_seq3_rec1-n26 [77.05-78.05s] places suitcase in closet\nloc1_script5_seq3_rec1-n27 [83.05-84.05s] closes closet\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".\n\nThe video of this clip is attached; narration times are seconds from the start of the attached video. The narrations are automatic captions and can be wrong (wrong object or place, or the wrong direction, e.g. \"takes out\" when the person puts in). Treat the video as the ground truth:\n- write every subgoal description from what the video shows, not from a narration the video contradicts;\n- for every narration the video contradicts, add {{\"action_id\": \"...\", \"corrected\": \"<what actually happens, in the same short caption style>\"}} to \"caption_corrections\" (an empty list if none);\n- still put every action_id exactly once in a goal or in unrelated_action_ids.",
+ "response": {
+  "overall_goal": "Unpack clothes from a suitcase and store the empty suitcase",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Open the suitcase and take out the clothes",
+    "action_ids": [
+     "loc1_script5_seq3_rec1-n2",
+     "loc1_script5_seq3_rec1-n3",
+     "loc1_script5_seq3_rec1-n4"
+    ],
+    "rationale": "The person unzips the suitcase and removes the clothes, placing them on the bed."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Transfer the clothes from the bed to the dresser drawer",
+    "action_ids": [
+     "loc1_script5_seq3_rec1-n5",
+     "loc1_script5_seq3_rec1-n6",
+     "loc1_script5_seq3_rec1-n7",
+     "loc1_script5_seq3_rec1-n8",
+     "loc1_script5_seq3_rec1-n9",
+     "loc1_script5_seq3_rec1-n10",
+     "loc1_script5_seq3_rec1-n11",
+     "loc1_script5_seq3_rec1-n12",
+     "loc1_script5_seq3_rec1-n13",
+     "loc1_script5_seq3_rec1-n14",
+     "loc1_script5_seq3_rec1-n15",
+     "loc1_script5_seq3_rec1-n16",
+     "loc1_script5_seq3_rec1-n17",
+     "loc1_script5_seq3_rec1-n18",
+     "loc1_script5_seq3_rec1-n19",
+     "loc1_script5_seq3_rec1-n20",
+     "loc1_script5_seq3_rec1-n21"
+    ],
+    "rationale": "The person repeatedly takes clothes from the bed and places them into the open dresser drawer, then closes it."
+   },
+   {
+    "goal_id": "e3",
+    "description": "Close the empty suitcase and store it in the closet",
+    "action_ids": [
+     "loc1_script5_seq3_rec1-n22",
+     "loc1_script5_seq3_rec1-n23",
+     "loc1_script5_seq3_rec1-n24",
+     "loc1_script5_seq3_rec1-n25",
+     "loc1_script5_seq3_rec1-n26",
+     "loc1_script5_seq3_rec1-n27"
+    ],
+    "rationale": "The person zips up the empty suitcase, carries it to the closet, and places it inside before closing the door."
+   }
+  ],
+  "caption_corrections": [
+   {
+    "action_id": "loc1_script5_seq3_rec1-n6",
+    "corrected": "puts clothes in drawer"
+   },
+   {
+    "action_id": "loc1_script5_seq3_rec1-n7",
+    "corrected": "puts clothes in drawer"
+   },
+   {
+    "action_id": "loc1_script5_seq3_rec1-n11",
+    "corrected": "puts clothes in drawer"
+   },
+   {
+    "action_id": "loc1_script5_seq3_rec1-n12",
+    "corrected": "puts clothes in drawer"
+   },
+   {
+    "action_id": "loc1_script5_seq3_rec1-n14",
+    "corrected": "puts card in drawer"
+   },
+   {
+    "action_id": "loc1_script5_seq3_rec1-n16",
+    "corrected": "grabs clothes from bed"
+   },
+   {
+    "action_id": "loc1_script5_seq3_rec1-n17",
+    "corrected": "puts clothes in drawer"
+   },
+   {
+    "action_id": "loc1_script5_seq3_rec1-n19",
+    "corrected": "grabs clothes from bed"
+   }
+  ],
+  "unassigned_action_ids": [],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ },
+ "video": "loc1_script5_seq3_rec1__s0.video.mp4",
+ "video_start_s": 3.0
+}

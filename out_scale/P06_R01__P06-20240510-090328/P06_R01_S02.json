@@ -1,0 +1,128 @@
+{
+ "overall_goal": "Clean the tomato, coriander, and onion, and dice the tomato and onion into small pieces",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve the tomatoes, coriander, and onion and place them on the chopping board",
+   "action_ids": [
+    "P06-20240510-090328-10",
+    "P06-20240510-090328-14",
+    "P06-20240510-090328-18",
+    "P06-20240510-090328-19",
+    "P06-20240510-090328-40",
+    "P06-20240510-090328-41",
+    "P06-20240510-090328-44",
+    "P06-20240510-090328-45",
+    "P06-20240510-090328-46",
+    "P06-20240510-090328-47",
+    "P06-20240510-090328-50",
+    "P06-20240510-090328-51"
+   ],
+   "rationale": "The person gathers the required vegetables from the refrigerator and drawer, and places them on the chopping board to prepare for washing and cutting."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Set up the chopping board on the tabletop",
+   "action_ids": [
+    "P06-20240510-090328-27",
+    "P06-20240510-090328-28",
+    "P06-20240510-090328-29",
+    "P06-20240510-090328-31"
+   ],
+   "rationale": "The person clears space on the tabletop and places the wooden chopping board down to create a workspace."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Peel and halve the onion",
+   "action_ids": [
+    "P06-20240510-090328-77",
+    "P06-20240510-090328-78",
+    "P06-20240510-090328-79",
+    "P06-20240510-090328-80",
+    "P06-20240510-090328-81",
+    "P06-20240510-090328-82",
+    "P06-20240510-090328-83",
+    "P06-20240510-090328-84",
+    "P06-20240510-090328-85",
+    "P06-20240510-090328-86",
+    "P06-20240510-090328-87",
+    "P06-20240510-090328-88",
+    "P06-20240510-090328-89",
+    "P06-20240510-090328-90"
+   ],
+   "rationale": "The person uses a knife to peel the outer layer of the onion and cuts it into halves and quarters on the chopping board."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Wash the tomato and coriander stems in the sink",
+   "action_ids": [
+    "P06-20240510-090328-112",
+    "P06-20240510-090328-113",
+    "P06-20240510-090328-114",
+    "P06-20240510-090328-115",
+    "P06-20240510-090328-116",
+    "P06-20240510-090328-117",
+    "P06-20240510-090328-118",
+    "P06-20240510-090328-119",
+    "P06-20240510-090328-120",
+    "P06-20240510-090328-121",
+    "P06-20240510-090328-122",
+    "P06-20240510-090328-123",
+    "P06-20240510-090328-124"
+   ],
+   "rationale": "The person takes the tomato and coriander to the sink, washes them under running water, and returns them to the chopping board."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Chop the onion into fine pieces",
+   "action_ids": [
+    "P06-20240510-090328-130",
+    "P06-20240510-090328-131",
+    "P06-20240510-090328-132",
+    "P06-20240510-090328-133",
+    "P06-20240510-090328-134",
+    "P06-20240510-090328-135",
+    "P06-20240510-090328-136",
+    "P06-20240510-090328-137",
+    "P06-20240510-090328-138",
+    "P06-20240510-090328-139"
+   ],
+   "rationale": "The person continues to peel and finely chop the onion pieces on the chopping board."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Chop the tomatoes and collect them on a plate",
+   "action_ids": [
+    "P06-20240510-090328-140",
+    "P06-20240510-090328-141",
+    "P06-20240510-090328-142",
+    "P06-20240510-090328-143",
+    "P06-20240510-090328-144",
+    "P06-20240510-090328-145",
+    "P06-20240510-090328-146",
+    "P06-20240510-090328-147",
+    "P06-20240510-090328-148",
+    "P06-20240510-090328-149",
+    "P06-20240510-090328-150",
+    "P06-20240510-090328-151",
+    "P06-20240510-090328-152"
+   ],
+   "rationale": "The person chops the tomatoes into small pieces on the chopping board and transfers the chopped pieces onto a plate."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P06-20240510-090328-11",
+  "P06-20240510-090328-12",
+  "P06-20240510-090328-13",
+  "P06-20240510-090328-15",
+  "P06-20240510-090328-16",
+  "P06-20240510-090328-17",
+  "P06-20240510-090328-39",
+  "P06-20240510-090328-42",
+  "P06-20240510-090328-43"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "overall_goal": "Open the pressure cooker, fluff the peas pulao, and serve it onto a plate",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Check the pressure and safely open the pressure cooker.",
+   "action_ids": [
+    "P04-20240415-184003-367",
+    "P04-20240415-184003-368",
+    "P04-20240415-184003-369",
+    "P04-20240415-184003-372",
+    "P04-20240415-184003-373",
+    "P04-20240415-184003-374",
+    "P04-20240415-184003-375",
+    "P04-20240415-184003-376",
+    "P04-20240415-184003-377",
+    "P04-20240415-184003-378",
+    "P04-20240415-184003-379",
+    "P04-20240415-184003-380",
+    "P04-20240415-184003-381",
+    "P04-20240415-184003-382",
+    "P04-20240415-184003-383"
+   ],
+   "rationale": "The person verifies that the pressure has dropped to avoid hazards, removes the regulator, and safely opens the pressure cooker lid."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Fluff the peas pulao.",
+   "action_ids": [
+    "P04-20240415-184003-384",
+    "P04-20240415-184003-385",
+    "P04-20240415-184003-386",
+    "P04-20240415-184003-387"
+   ],
+   "rationale": "The person uses a wooden spatula to gently stir and fluff the cooked rice."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Make space and get a serving plate.",
+   "action_ids": [
+    "P04-20240415-184003-388",
+    "P04-20240415-184003-389",
+    "P04-20240415-184003-390",
+    "P04-20240415-184003-391",
+    "P04-20240415-184003-392",
+    "P04-20240415-184003-393",
+    "P04-20240415-184003-394",
+    "P04-20240415-184003-395"
+   ],
+   "rationale": "The person moves the pressure cooker and lid to clear space, then retrieves a serving plate from the cabinet."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Tap the wooden spatula to remove stuck rice.",
+   "action_ids": [
+    "P04-20240415-184003-396",
+    "P04-20240415-184003-397",
+    "P04-20240415-184003-398",
+    "P04-20240415-184003-399"
+   ],
+   "rationale": "The person taps the wooden spatula against the cooker to drop any stuck rice grains back into the pot."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Search for and retrieve a serving spoon.",
+   "action_ids": [
+    "P04-20240415-184003-400",
+    "P04-20240415-184003-401",
+    "P04-20240415-184003-402",
+    "P04-20240415-184003-403",
+    "P04-20240415-184003-404",
+    "P04-20240415-184003-405",
+    "P04-20240415-184003-406",
+    "P04-20240415-184003-407",
+    "P04-20240415-184003-408",
+    "P04-20240415-184003-409",
+    "P04-20240415-184003-410",
+    "P04-20240415-184003-411",
+    "P04-20240415-184003-412",
+    "P04-20240415-184003-413",
+    "P04-20240415-184003-414"
+   ],
+   "rationale": "The person opens multiple drawers and searches through them until finding the correct white plastic serving spoon."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Scrape remaining rice off the wooden spatula.",
+   "action_ids": [
+    "P04-20240415-184003-415",
+    "P04-20240415-184003-416",
+    "P04-20240415-184003-417",
+    "P04-20240415-184003-418",
+    "P04-20240415-184003-419",
+    "P04-20240415-184003-420"
+   ],
+   "rationale": "The person uses the serving spoon to scrape the last grains of rice off the wooden spatula before putting it in the sink."
+  },
+  {
+   "goal_id": "e7",
+   "description": "Serve the peas pulao onto the plate.",
+   "action_ids": [
+    "P04-20240415-184003-421",
+    "P04-20240415-184003-422",
+    "P04-20240415-184003-423",
+    "P04-20240415-184003-424",
+    "P04-20240415-184003-425",
+    "P04-20240415-184003-426",
+    "P04-20240415-184003-427",
+    "P04-20240415-184003-428",
+    "P04-20240415-184003-429",
+    "P04-20240415-184003-430",
+    "P04-20240415-184003-431",
+    "P04-20240415-184003-432",
+    "P04-20240415-184003-433",
+    "P04-20240415-184003-434",
+    "P04-20240415-184003-435",
+    "P04-20240415-184003-436"
+   ],
+   "rationale": "The person repeatedly scoops rice from the pressure cooker onto the plate, spreading and fluffing it to let steam escape."
+  },
+  {
+   "goal_id": "e8",
+   "description": "Close and seal the pressure cooker.",
+   "action_ids": [
+    "P04-20240415-184003-437",
+    "P04-20240415-184003-438",
+    "P04-20240415-184003-439",
+    "P04-20240415-184003-440",
+    "P04-20240415-184003-441",
+    "P04-20240415-184003-442",
+    "P04-20240415-184003-443",
+    "P04-20240415-184003-444"
+   ],
+   "rationale": "The person puts the pressure cooker back on the cooling rack, seals the lid, and replaces the regulator."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P04-20240415-184003-366",
+  "P04-20240415-184003-370",
+  "P04-20240415-184003-371",
+  "P04-20240415-184003-445",
+  "P04-20240415-184003-446",
+  "P04-20240415-184003-447",
+  "P04-20240415-184003-448"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

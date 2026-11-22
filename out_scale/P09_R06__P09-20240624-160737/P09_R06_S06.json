@@ -1,0 +1,36 @@
+{
+ "overall_goal": "Bake the skewers in the oven and turn them over halfway through the cooking time",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Place the baking trays in the oven and turn it on",
+   "action_ids": [
+    "P09-20240624-160737-257",
+    "P09-20240624-160737-258",
+    "P09-20240624-160737-263",
+    "P09-20240624-160737-277",
+    "P09-20240624-160737-278"
+   ],
+   "rationale": "The person picks up the baking trays, places them inside the oven, turns the oven on, and closes the door to start cooking."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Use a napkin to pull out the hot baking tray, rotate the skewers, and return the tray to the oven",
+   "action_ids": [
+    "P09-20240624-160737-756",
+    "P09-20240624-160737-757",
+    "P09-20240624-160737-758",
+    "P09-20240624-160737-759",
+    "P09-20240624-160737-760"
+   ],
+   "rationale": "The person safely retrieves the hot tray using a napkin, turns the skewers over for even cooking, and pushes the tray back into the oven."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P09-20240624-160737-837"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

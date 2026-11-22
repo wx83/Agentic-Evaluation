@@ -1,0 +1,440 @@
+{
+ "video_id": "P05-20240423-172243",
+ "method": "E+audio_gap+bridge90",
+ "audio_gaps": {},
+ "bridged": {
+  "P05_R01_S02": [
+   "P05-20240423-172243-1",
+   "P05-20240423-172243-2",
+   "P05-20240423-172243-3",
+   "P05-20240423-172243-4",
+   "P05-20240423-172243-5",
+   "P05-20240423-172243-6",
+   "P05-20240423-172243-7",
+   "P05-20240423-172243-8",
+   "P05-20240423-172243-9",
+   "P05-20240423-172243-10",
+   "P05-20240423-172243-12",
+   "P05-20240423-172243-13"
+  ],
+  "P05_R01_S05": [
+   "P05-20240423-172243-14",
+   "P05-20240423-172243-15"
+  ],
+  "P05_R01_S06": [
+   "P05-20240423-172243-20",
+   "P05-20240423-172243-23",
+   "P05-20240423-172243-26",
+   "P05-20240423-172243-32",
+   "P05-20240423-172243-43"
+  ],
+  "P05_R01_S07": [
+   "P05-20240423-172243-49",
+   "P05-20240423-172243-62",
+   "P05-20240423-172243-63",
+   "P05-20240423-172243-69",
+   "P05-20240423-172243-70",
+   "P05-20240423-172243-71",
+   "P05-20240423-172243-74",
+   "P05-20240423-172243-75",
+   "P05-20240423-172243-76"
+  ],
+  "P05_R01_S01": [
+   "P05-20240423-172243-77"
+  ],
+  "P05_R01_S08": [
+   "P05-20240423-172243-80",
+   "P05-20240423-172243-81",
+   "P05-20240423-172243-82",
+   "P05-20240423-172243-83",
+   "P05-20240423-172243-84",
+   "P05-20240423-172243-85",
+   "P05-20240423-172243-86",
+   "P05-20240423-172243-87",
+   "P05-20240423-172243-88",
+   "P05-20240423-172243-89"
+  ]
+ },
+ "bridge_gaps_sec": 90.0,
+ "only_steps": [
+  "P05_R01_S01",
+  "P05_R01_S02",
+  "P05_R01_S05",
+  "P05_R01_S06",
+  "P05_R01_S07",
+  "P05_R01_S08"
+ ],
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "existing_label": "Chickpea and Spinach Curry with Rice (P05_R01)",
+ "recipe": "Chickpea and Spinach Curry with Rice (P05_R01)",
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Put on an oven glove and transfer the hot pan from the oven to the cooker.",
+   "action_ids": [
+    "P05-20240423-172243-2",
+    "P05-20240423-172243-3",
+    "P05-20240423-172243-4",
+    "P05-20240423-172243-5",
+    "P05-20240423-172243-6",
+    "P05-20240423-172243-7",
+    "P05-20240423-172243-8",
+    "P05-20240423-172243-9",
+    "P05-20240423-172243-13"
+   ],
+   "segment": "P05_R01_S02",
+   "segment_summary": "Recipe step S02: Add the onions and when they start to sizzle add the whole spices and chillies. Cook on a low heat until the onions are starting to brown.",
+   "segment_overall_goal": "Transfer the hot pan from the oven to the cooker and stir the curry.",
+   "model_goal_id": "e1",
+   "start_s": 7.65,
+   "end_s": 48.18,
+   "n_actions": 9,
+   "time_source": "copied from HD_EPIC_Narrations.pkl by code",
+   "n_interruptions_gt60s": 0,
+   "size_ok_4_20": true
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Stir the curry in the pan.",
+   "action_ids": [
+    "P05-20240423-172243-10",
+    "P05-20240423-172243-11",
+    "P05-20240423-172243-12"
+   ],
+   "segment": "P05_R01_S02",
+   "segment_summary": "Recipe step S02: Add the onions and when they start to sizzle add the whole spices and chillies. Cook on a low heat until the onions are starting to brown.",
+   "segment_overall_goal": "Transfer the hot pan from the oven to the cooker and stir the curry.",
+   "model_goal_id": "e2",
+   "start_s": 18.7,
+   "end_s": 46.54,
+   "n_actions": 3,
+   "time_source": "copied from HD_EPIC_Narrations.pkl by code",
+   "n_interruptions_gt60s": 0,
+   "size_ok_4_20": false
+  },
+  {
+   "goal_id": "E_g3",
+   "description": "Add the spices to the pan and stir to cook",
+   "action_ids": [
+    "P05-20240423-172243-14",
+    "P05-20240423-172243-15",
+    "P05-20240423-172243-16",
+    "P05-20240423-172243-17",
+    "P05-20240423-172243-18",
+    "P05-20240423-172243-19"
+   ],
+   "segment": "P05_R01_S05",
+   "segment_summary": "Recipe step S05: Add the curry Masala or ground spices to the pan and continue to cook on a low heat for 45 seconds",
+   "segment_overall_goal": "Add spices to the pan and cook them",
+   "model_goal_id": "e1",
+   "start_s": 48.77,
+   "end_s": 83.14,
+   "n_actions": 6,
+   "time_source": "copied from HD_EPIC_Narrations.pkl by code",
+   "n_interruptions_gt60s": 0,
+   "size_ok_4_20": true
+  },
+  {
+   "goal_id": "E_g4",
+   "description": "Open two tins of tomatoes and pour their contents into the pan.",
+   "action_ids": [
+    "P05-20240423-172243-20",
+    "P05-20240423-172243-21",
+    "P05-20240423-172243-22",
+    "P05-20240423-172243-23",
+    "P05-20240423-172243-24",
+    "P05-20240423-172243-25",
+    "P05-20240423-172243-26",
+    "P05-20240423-172243-27",
+    "P05-20240423-172243-28",
+    "P05-20240423-172243-29",
+    "P05-20240423-172243-30",
+    "P05-20240423-172243-31"
+   ],
+   "segment": "P05_R01_S06",
+   "segment_summary": "Recipe step S06: Add the diluted tomato puree, stir in and cook for 30 seconds or so.",
+   "segment_overall_goal": "Add two tins of tomatoes to the pan, rinse the tins with water to extract the remaining juice, and stir the curry.",
+   "model_goal_id": "e1",
+   "start_s": 83.47,
+   "end_s": 108.79,
+   "n_actions": 12,
+   "time_source": "copied from HD_EPIC_Narrations.pkl by code",
+   "n_interruptions_gt60s": 0,
+   "size_ok_4_20": true
+  },
+  {
+   "goal_id": "E_g5",
+   "description": "Rinse the empty tomato tins with hot water and add the liquid to the pan.",
+   "action_ids": [
+    "P05-20240423-172243-32",
+    "P05-20240423-172243-33",
+    "P05-20240423-172243-34",
+    "P05-20240423-172243-35",
+    "P05-20240423-172243-36",
+    "P05-20240423-172243-37",
+    "P05-20240423-172243-38",
+    "P05-20240423-172243-39",
+    "P05-20240423-172243-40"
+   ],
+   "segment": "P05_R01_S06",
+   "segment_summary": "Recipe step S06: Add the diluted tomato puree, stir in and cook for 30 seconds or so.",
+   "segment_overall_goal": "Add two tins of tomatoes to the pan, rinse the tins with water to extract the remaining juice, and stir the curry.",
+   "model_goal_id": "e2",
+   "start_s": 111.66,
+   "end_s": 128.67,
+   "n_actions": 9,
+   "time_source": "copied from HD_EPIC_Narrations.pkl by code",
+   "n_interruptions_gt60s": 0,
+   "size_ok_4_20": true
+  },
+  {
+   "goal_id": "E_g6",
+   "description": "Break up the whole tomatoes, stir the curry, and set aside the empty tin.",
+   "action_ids": [
+    "P05-20240423-172243-41",
+    "P05-20240423-172243-42",
+    "P05-20240423-172243-43"
+   ],
+   "segment": "P05_R01_S06",
+   "segment_summary": "Recipe step S06: Add the diluted tomato puree, stir in and cook for 30 seconds or so.",
+   "segment_overall_goal": "Add two tins of tomatoes to the pan, rinse the tins with water to extract the remaining juice, and stir the curry.",
+   "model_goal_id": "e3",
+   "start_s": 134.0,
+   "end_s": 154.28,
+   "n_actions": 3,
+   "time_source": "copied from HD_EPIC_Narrations.pkl by code",
+   "n_interruptions_gt60s": 0,
+   "size_ok_4_20": false
+  },
+  {
+   "goal_id": "E_g7",
+   "description": "Retrieve the mango chutney from the fridge and open it",
+   "action_ids": [
+    "P05-20240423-172243-44",
+    "P05-20240423-172243-45",
+    "P05-20240423-172243-46",
+    "P05-20240423-172243-47",
+    "P05-20240423-172243-48"
+   ],
+   "segment": "P05_R01_S07",
+   "segment_summary": "Recipe step S07: Add the tomatoes, mango chutney and salt, stir in and bring to a simmer. Turn the heat to the lowest you can (a heat diffuser on gas works a treat) and put the lid on. Leave to cook for around 20 minutes.",
+   "segment_overall_goal": "Add mango chutney to the curry, stir, break up the tomatoes, and taste for seasoning",
+   "model_goal_id": "e1",
+   "start_s": 159.11,
+   "end_s": 167.11,
+   "n_actions": 5,
+   "time_source": "copied from HD_EPIC_Narrations.pkl by code",
+   "n_interruptions_gt60s": 0,
+   "size_ok_4_20": true
+  },
+  {
+   "goal_id": "E_g8",
+   "description": "Measure and add the first batch of mango chutney to the curry",
+   "action_ids": [
+    "P05-20240423-172243-49",
+    "P05-20240423-172243-50",
+    "P05-20240423-172243-51",
+    "P05-20240423-172243-52",
+    "P05-20240423-172243-53",
+    "P05-20240423-172243-54",
+    "P05-20240423-172243-55",
+    "P05-20240423-172243-56"
+   ],
+   "segment": "P05_R01_S07",
+   "segment_summary": "Recipe step S07: Add the tomatoes, mango chutney and salt, stir in and bring to a simmer. Turn the heat to the lowest you can (a heat diffuser on gas works a treat) and put the lid on. Leave to cook for around 20 minutes.",
+   "segment_overall_goal": "Add mango chutney to the curry, stir, break up the tomatoes, and taste for seasoning",
+   "model_goal_id": "e2",
+   "start_s": 166.93,
+   "end_s": 188.8,
+   "n_actions": 8,
+   "time_source": "copied from HD_EPIC_Narrations.pkl by code",
+   "n_interruptions_gt60s": 0,
+   "size_ok_4_20": true
+  },
+  {
+   "goal_id": "E_g9",
+   "description": "Stir the curry, break up the tomatoes, and taste the mixture",
+   "action_ids": [
+    "P05-20240423-172243-57",
+    "P05-20240423-172243-58",
+    "P05-20240423-172243-59",
+    "P05-20240423-172243-60",
+    "P05-20240423-172243-61"
+   ],
+   "segment": "P05_R01_S07",
+   "segment_summary": "Recipe step S07: Add the tomatoes, mango chutney and salt, stir in and bring to a simmer. Turn the heat to the lowest you can (a heat diffuser on gas works a treat) and put the lid on. Leave to cook for around 20 minutes.",
+   "segment_overall_goal": "Add mango chutney to the curry, stir, break up the tomatoes, and taste for seasoning",
+   "model_goal_id": "e3",
+   "start_s": 188.9,
+   "end_s": 218.35,
+   "n_actions": 5,
+   "time_source": "copied from HD_EPIC_Narrations.pkl by code",
+   "n_interruptions_gt60s": 0,
+   "size_ok_4_20": true
+  },
+  {
+   "goal_id": "E_g10",
+   "description": "Measure and add additional mango chutney to the curry",
+   "action_ids": [
+    "P05-20240423-172243-62",
+    "P05-20240423-172243-63",
+    "P05-20240423-172243-64",
+    "P05-20240423-172243-65",
+    "P05-20240423-172243-66",
+    "P05-20240423-172243-67",
+    "P05-20240423-172243-68",
+    "P05-20240423-172243-69"
+   ],
+   "segment": "P05_R01_S07",
+   "segment_summary": "Recipe step S07: Add the tomatoes, mango chutney and salt, stir in and bring to a simmer. Turn the heat to the lowest you can (a heat diffuser on gas works a treat) and put the lid on. Leave to cook for around 20 minutes.",
+   "segment_overall_goal": "Add mango chutney to the curry, stir, break up the tomatoes, and taste for seasoning",
+   "model_goal_id": "e4",
+   "start_s": 220.0,
+   "end_s": 239.18,
+   "n_actions": 8,
+   "time_source": "copied from HD_EPIC_Narrations.pkl by code",
+   "n_interruptions_gt60s": 0,
+   "size_ok_4_20": true
+  },
+  {
+   "goal_id": "E_g11",
+   "description": "Close the mango chutney pot, stir, and taste the curry again",
+   "action_ids": [
+    "P05-20240423-172243-70",
+    "P05-20240423-172243-71",
+    "P05-20240423-172243-72",
+    "P05-20240423-172243-73",
+    "P05-20240423-172243-74",
+    "P05-20240423-172243-75"
+   ],
+   "segment": "P05_R01_S07",
+   "segment_summary": "Recipe step S07: Add the tomatoes, mango chutney and salt, stir in and bring to a simmer. Turn the heat to the lowest you can (a heat diffuser on gas works a treat) and put the lid on. Leave to cook for around 20 minutes.",
+   "segment_overall_goal": "Add mango chutney to the curry, stir, break up the tomatoes, and taste for seasoning",
+   "model_goal_id": "e5",
+   "start_s": 239.71,
+   "end_s": 257.2,
+   "n_actions": 6,
+   "time_source": "copied from HD_EPIC_Narrations.pkl by code",
+   "n_interruptions_gt60s": 0,
+   "size_ok_4_20": true
+  },
+  {
+   "goal_id": "E_g12",
+   "description": "Put on an oven glove and pick up a lid",
+   "action_ids": [
+    "P05-20240423-172243-77",
+    "P05-20240423-172243-78"
+   ],
+   "segment": "P05_R01_S01",
+   "segment_summary": "Recipe step S01: Heat the oil in a heavy bottomed pan; make sure you have a lid for it.",
+   "segment_overall_goal": "Prepare a lid for the heavy-bottomed pan",
+   "model_goal_id": "e1",
+   "start_s": 258.47,
+   "end_s": 265.35,
+   "n_actions": 2,
+   "time_source": "copied from HD_EPIC_Narrations.pkl by code",
+   "n_interruptions_gt60s": 0,
+   "size_ok_4_20": false
+  },
+  {
+   "goal_id": "E_g13",
+   "description": "Put the lid on the pan and place it in the oven to cook.",
+   "action_ids": [
+    "P05-20240423-172243-79",
+    "P05-20240423-172243-80",
+    "P05-20240423-172243-81",
+    "P05-20240423-172243-82",
+    "P05-20240423-172243-83",
+    "P05-20240423-172243-84",
+    "P05-20240423-172243-85"
+   ],
+   "segment": "P05_R01_S08",
+   "segment_summary": "Recipe step S08: Take the lid off and stir. If it looks a little dry add a splash of water. Add the Garam Masala. Stir in and put the lid back on. Leave to cook for another 15 minutes.",
+   "segment_overall_goal": "Put the lid on the curry pan and place it in the oven to cook.",
+   "model_goal_id": "e1",
+   "start_s": 268.29,
+   "end_s": 284.97,
+   "n_actions": 7,
+   "time_source": "copied from HD_EPIC_Narrations.pkl by code",
+   "n_interruptions_gt60s": 0,
+   "size_ok_4_20": true
+  }
+ ],
+ "unassigned_action_ids": [
+  "P05-20240423-172243-1",
+  "P05-20240423-172243-76",
+  "P05-20240423-172243-86",
+  "P05-20240423-172243-87",
+  "P05-20240423-172243-88",
+  "P05-20240423-172243-89",
+  "P05-20240423-172243-90",
+  "P05-20240423-172243-91",
+  "P05-20240423-172243-92",
+  "P05-20240423-172243-93",
+  "P05-20240423-172243-94",
+  "P05-20240423-172243-95",
+  "P05-20240423-172243-96",
+  "P05-20240423-172243-97",
+  "P05-20240423-172243-98",
+  "P05-20240423-172243-99",
+  "P05-20240423-172243-100",
+  "P05-20240423-172243-101",
+  "P05-20240423-172243-102",
+  "P05-20240423-172243-103",
+  "P05-20240423-172243-104",
+  "P05-20240423-172243-105",
+  "P05-20240423-172243-106",
+  "P05-20240423-172243-107",
+  "P05-20240423-172243-108",
+  "P05-20240423-172243-109",
+  "P05-20240423-172243-110",
+  "P05-20240423-172243-111",
+  "P05-20240423-172243-112",
+  "P05-20240423-172243-113",
+  "P05-20240423-172243-114",
+  "P05-20240423-172243-115",
+  "P05-20240423-172243-116",
+  "P05-20240423-172243-117",
+  "P05-20240423-172243-118",
+  "P05-20240423-172243-119"
+ ],
+ "window_validation": [
+  {
+   "segment": "P05_R01_S02",
+   "n": 13,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "segment": "P05_R01_S05",
+   "n": 6,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "segment": "P05_R01_S06",
+   "n": 24,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "segment": "P05_R01_S07",
+   "n": 33,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "segment": "P05_R01_S01",
+   "n": 2,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "segment": "P05_R01_S08",
+   "n": 11,
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "verification_status": "candidate (provisional, not verified)"
+}

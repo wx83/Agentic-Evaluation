@@ -104,3 +104,35 @@ Method E 和 planner 每个版本各自重跑(temperature 0,但调用之间仍�
 - Gemini 盲评(每次比两种分法哪个更好,46 段)里 E 输给 A(5 : 41)、B(3 : 43)、D(3 : 43)。主要原因是盲评按时间窗口比,而 E 按 recipe step 分组,一个 step 的时间本来就散在录像各处,所以被判「不连续 / 交错」;盲评也在各方法里都抓到描述里的幻觉。盲评结果只说明 E 的分组不按时间连续,不说明 goal 结构更差。
 
 对比页:Space `WitneyWW/hdepic-goal-gen-ab-1021`(私有,五种方法逐视频并排);E 的说明页:Space `WitneyWW/hdepic-method-e-1022`(私有)。
+
+## AEA 版(11-09):subset_solo20
+
+同一结构(sub-goal → task → planner → grounding)搬到 AEA(`WitneyWW/AEA-annotations` 的 `subset_solo20/`,20 个单人 task clip):
+
+```bash
+source /home/ubuntu/av_eval/p2env.sh; export METHOD_E_BACKEND=nvidia
+R=<AEA-annotations>/subset_solo20; S=loc1_script5_seq3_rec1__s0
+python3 aea_method_e.py --root $R --seg $S --audio-gaps --enabling-actions -o out_aea_gap_en                    # 1. sub-goal(不给 --seg 跑全部 20 个)
+python3 task_from_aea.py out_aea_gap_en/$S/merged.json -o tasks_aea_gap_en/$S.input.json                         # 2. task
+python3 planner.py tasks_aea_gap_en/$S.input.json -o tasks_aea_gap_en/$S.plan.json --backend nvidia --prompt aea  # 3. expected event
+python3 ground_events_aea.py tasks_aea_gap_en/$S.input.json tasks_aea_gap_en/$S.plan.json -o tasks_aea_gap_en/$S.grounded.json   # 4. 对到标注
+```
+
+和 HD-EPIC 的差别:
+
+| | HD-EPIC | AEA |
+|---|---|---|
+| 段 / summary | 官方 recipe step | 一个 task clip,summary = clip goal(选 clip 时 Gemini 写的,未核验) |
+| narration | 官方 narration | `legacy/narration.json` 自动 caption(稀疏,clip 内 3–28 条),每个 sub-goal 2–8 条为宜 |
+| `--audio-gaps` | step 窗口之间的外部 cue → 人回到这个 step | clip 开始前 30 s 内的外部 cue(音乐 / 吸尘器 / 家电 / 提示音,排除本人开关和开关门)→ 并进 [cue − 5 s, clip 开始] 的 caption;段内 cue 带 SRP-PHAT 方向(front / side / behind)列给模型 |
+| `--enabling-actions` | 戴手套、开烤箱门、开火 | 开冰箱门 / 抽屉、拉开拉链、插电 / 开开关、拔掉吸尘器再绕线 |
+| planner prompt | `prompts/hdepic.md` | `prompts/aea.md`:同一规则,家居例子;sub-goal 带 `annotated_events`(声音:类别 / 发声物体 / 方向;speech,去掉口头禅),planner 选中时写进 `source_ids`(pyramid2 sg.py 对 AEA 的做法) |
+| grounding | narration + HD-EPIC Sounds | caption(-ing 形式先还原)+ `source_ids` 指向的声音 / speech;action 对不上 caption 时用它引用的声音时间 |
+
+时间一律是 clip 视频秒(`index.json` 的 `clip_start_sec` 同一时间基)。examples:`examples/aea_*.json`(真实 Gemini 输入 + 原始返回 + 带时间的 sub-goal)。
+
+结果(20 个 clip,`--audio-gaps --enabling-actions`,Gemini 3.1 Pro,未人工核验):60 个 sub-goal(每 clip 1–5),257 条 caption 中 32 条判无关;135 个 event(action 117 / placement 16 / sound 1 / speech 1),其中 37 个 enabling;对上标注 109/135(caption 76,经 source_ids 的声音 33)。
+
+- 外部 cue 很少:20 个 clip 只有 2 个有(clip 1 开始前的音乐触发 audio gap 并进 2 条 caption;clip 2 侧面的音乐 / 吸尘器),planner 都判成背景、没写成 cue —— 单人录像里声音大多是本人手上发出的。
+- 声音主要通过 action event 的 `source_ids` 引用(80 个 event 引用了 147 条 annotated event 里的一部分),很少单独写 sound event。
+- 对不上的 26 个多是 caption 太稀疏(拔插头、坐下、关洗衣机门没有对应 caption)。

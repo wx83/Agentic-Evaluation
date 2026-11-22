@@ -1,0 +1,38 @@
+{
+ "overall_goal": "Simmer the soup and check the carrots for tenderness.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Lift the lid and stir the soup.",
+   "action_ids": [
+    "P01-20240203-135502-30",
+    "P01-20240203-135502-31"
+   ],
+   "rationale": "The person handles the lid and briefly stirs the contents of the pot."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Adjust the heat, stir the soup, and test a piece of carrot to check if it is cooked.",
+   "action_ids": [
+    "P01-20240203-135502-242",
+    "P01-20240203-135502-243",
+    "P01-20240203-135502-244",
+    "P01-20240203-135502-245",
+    "P01-20240203-135502-246",
+    "P01-20240203-135502-247",
+    "P01-20240203-135502-248",
+    "P01-20240203-135502-249",
+    "P01-20240203-135502-250",
+    "P01-20240203-135502-251",
+    "P01-20240203-135502-252",
+    "P01-20240203-135502-253"
+   ],
+   "rationale": "The person increases the heat, lifts the lid, stirs the soup, extracts a piece of carrot to break it on a plate to test its tenderness, and then returns the pieces to the pot."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

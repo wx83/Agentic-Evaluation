@@ -1,0 +1,191 @@
+{
+ "task_id": "loc2_script5_seq3_rec1__s0",
+ "prompt_hash": "ffe57d86c9",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-11T02:49:41",
+ "input": {
+  "task_id": "loc2_script5_seq3_rec1__s0",
+  "goal": "Move toiletries from the suitcase to the bathroom",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Open the suitcase and take out toiletries.",
+    "annotated_events": [
+     {
+      "id": "snd0",
+      "type": "sound",
+      "label": "Zipper",
+      "object": "suitcase",
+      "direction": "front (24 deg off forward)"
+     },
+     {
+      "id": "snd1",
+      "type": "sound",
+      "label": "Putting objects",
+      "object": "suitcase",
+      "direction": "front (0 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Walk to the bathroom and place the toiletries on the counter."
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 2
+ },
+ "plan": {
+  "task_id": "loc2_script5_seq3_rec1__s0",
+  "goal": "Move toiletries from the suitcase to the bathroom",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer unzips the suitcase.",
+      "objects": [
+       "suitcase",
+       "zipper"
+      ],
+      "verbs": [
+       "unzip"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the suitcase is zipped shut: it cannot be opened",
+      "source_ids": [
+       "snd0"
+      ],
+      "enables": "s1e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer opens the suitcase.",
+      "objects": [
+       "suitcase"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition"
+      ],
+      "relevance": "the suitcase is closed: the toiletries cannot be taken out",
+      "source_ids": [],
+      "enables": "s1e3",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s1e3",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer takes toiletries out of the suitcase.",
+      "objects": [
+       "toiletries",
+       "suitcase"
+      ],
+      "verbs": [
+       "take"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role",
+       "sound_action_binding"
+      ],
+      "relevance": "the toiletries must be removed from the suitcase to be moved",
+      "source_ids": [
+       "snd1"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "placement",
+      "description": "The wearer places the toiletries on the bathroom counter.",
+      "objects": [
+       "toiletries",
+       "counter"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the toiletries are placed at their destination",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": "walking to the bathroom is not an event"
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e3",
+     "s2e1"
+    ],
+    "ask": "what had to be done before the toiletries could be placed on the counter",
+    "answer_hint": "the toiletries were taken out of the suitcase"
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The wearer has finished taking the toiletries out of the suitcase and must decide where to take them next."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The wearer has placed the toiletries on the counter and completed the task, so they must decide what to do next."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2110,
+  "tok_out": 1467,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 3230,
+ "prompt_variant": "aea"
+}

@@ -1,0 +1,43 @@
+{
+ "overall_goal": "Cook the pancake on a low flame and gather garnishing ingredients",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Turn on the stove and adjust the flame to cook the pancake",
+   "action_ids": [
+    "P06-20240510-094438-2",
+    "P06-20240510-094438-3",
+    "P06-20240510-094438-51",
+    "P06-20240510-094438-53",
+    "P06-20240510-094438-54",
+    "P06-20240510-094438-55",
+    "P06-20240510-094438-56"
+   ],
+   "rationale": "The person turns on the gas stove, repeatedly adjusts the flame, and checks the pan to ensure the pancake cooks properly without burning."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Retrieve ketchup and other condiments from the cabinet",
+   "action_ids": [
+    "P06-20240510-094438-58",
+    "P06-20240510-094438-59",
+    "P06-20240510-094438-60",
+    "P06-20240510-094438-61",
+    "P06-20240510-094438-62",
+    "P06-20240510-094438-63",
+    "P06-20240510-094438-64"
+   ],
+   "rationale": "The person opens the cabinet and takes out ketchup, sauce, and sugar to prepare for garnishing the pancake."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P06-20240510-094438-1",
+  "P06-20240510-094438-4",
+  "P06-20240510-094438-52",
+  "P06-20240510-094438-57"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

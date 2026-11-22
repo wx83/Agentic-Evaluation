@@ -1,0 +1,291 @@
+{
+ "task_id": "loc2_script1_seq4_rec1__s0",
+ "prompt_hash": "3d70045259",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-11T02:49:48",
+ "input": {
+  "task_id": "loc2_script1_seq4_rec1__s0",
+  "goal": "Inflate and tie a balloon",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Pick up a balloon from the bag"
+   },
+   {
+    "idx": 2,
+    "text": "Inflate the balloon",
+    "annotated_events": [
+     {
+      "id": "snd0",
+      "type": "sound",
+      "label": "Air pump",
+      "object": "air pump",
+      "direction": "front (6 deg off forward)"
+     },
+     {
+      "id": "snd1",
+      "type": "sound",
+      "label": "Air pump",
+      "object": "air pump",
+      "direction": "front (15 deg off forward)"
+     },
+     {
+      "id": "snd2",
+      "type": "sound",
+      "label": "Balloon inflation sound",
+      "object": "Balloon",
+      "direction": "front (12 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 3,
+    "text": "Tie the balloon",
+    "annotated_events": [
+     {
+      "id": "snd3",
+      "type": "sound",
+      "label": "Balloon tying sound",
+      "object": "Balloon",
+      "direction": "front (6 deg off forward)"
+     },
+     {
+      "id": "snd4",
+      "type": "sound",
+      "label": "Balloon squeak",
+      "object": "balloon",
+      "direction": "front (9 deg off forward)"
+     },
+     {
+      "id": "snd5",
+      "type": "sound",
+      "label": "Balloon squeak",
+      "object": "balloon",
+      "direction": "front (3 deg off forward)"
+     },
+     {
+      "id": "snd6",
+      "type": "sound",
+      "label": "Balloon squeak",
+      "object": "balloon",
+      "direction": "behind (153 deg off forward)"
+     },
+     {
+      "id": "snd7",
+      "type": "sound",
+      "label": "Balloon squeak",
+      "object": "balloon",
+      "direction": "front (15 deg off forward)"
+     },
+     {
+      "id": "sp4",
+      "type": "speech",
+      "text": "Alright. I hope that by the time you come to that."
+     }
+    ]
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 3
+ },
+ "plan": {
+  "task_id": "loc2_script1_seq4_rec1__s0",
+  "goal": "Inflate and tie a balloon",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The bag of balloons is opened.",
+      "objects": [
+       "bag"
+      ],
+      "verbs": [
+       "open"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the bag must be open to access a balloon",
+      "source_ids": [],
+      "enables": "s1e2",
+      "enabling_kind": "access"
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "An uninflated balloon is taken out of the bag.",
+      "objects": [
+       "balloon",
+       "bag"
+      ],
+      "verbs": [
+       "take"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the balloon is the main object to be inflated",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The neck of the balloon is attached to the nozzle of the air pump.",
+      "objects": [
+       "balloon",
+       "air pump"
+      ],
+      "verbs": [
+       "attach"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the balloon must be connected to the pump to receive air",
+      "source_ids": [],
+      "enables": "s2e2",
+      "enabling_kind": "setup"
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The air pump is operated, making pumping sounds and inflating the balloon.",
+      "objects": [
+       "air pump",
+       "balloon"
+      ],
+      "verbs": [
+       "operate",
+       "inflate"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding",
+       "event_object_role"
+      ],
+      "relevance": "fills the balloon with air",
+      "source_ids": [
+       "snd0",
+       "snd1",
+       "snd2"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "A knot is tied in the neck of the inflated balloon, producing squeaking sounds.",
+      "objects": [
+       "balloon"
+      ],
+      "verbs": [
+       "tie"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "seals the air inside the balloon so it stays inflated",
+      "source_ids": [
+       "snd3",
+       "snd4",
+       "snd5",
+       "snd6",
+       "snd7"
+      ]
+     }
+    ],
+    "irrelevant": "The speech 'Alright. I hope that by the time you come to that' is filler and unrelated to the physical goal."
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e1"
+    ],
+    "ask": "Why was the balloon attached to the air pump?",
+    "answer_hint": "The balloon was taken from the bag in the previous step to be inflated."
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e2",
+     "s3e1"
+    ],
+    "ask": "Why is the balloon being tied?",
+    "answer_hint": "The balloon was just filled with air using the pump and needs to be sealed."
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "After retrieving the balloon, the person must decide to move to the air pump and begin the inflation process."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The person must judge when the balloon is sufficiently inflated to stop pumping and decide to tie it off."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "Once the knot is tied, the balloon is finished, and the person decides the task is complete."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2392,
+  "tok_out": 2435,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 4418,
+ "prompt_variant": "aea"
+}

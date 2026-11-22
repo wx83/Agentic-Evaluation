@@ -1,0 +1,208 @@
+{
+ "task_id": "loc2_script5_seq6_rec1__s0",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person takes the purple shirt out of the dryer.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [
+    "snd5"
+   ],
+   "matched": true,
+   "t0": 59.05,
+   "t1": 60.05,
+   "record": "caption:loc2_script5_seq6_rec1-n14",
+   "record_text": "picking up and shaking the purple shirt",
+   "score": 6.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person buttons the purple shirt.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd3",
+    "snd6"
+   ],
+   "matched": true,
+   "t0": 68.05,
+   "t1": 72.05,
+   "record": "caption:loc2_script5_seq6_rec1-n19",
+   "record_text": "Buttoning shirt",
+   "score": 6.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e3",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person folds the purple shirt.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd2",
+    "snd4",
+    "snd7"
+   ],
+   "matched": true,
+   "t0": 65.05,
+   "t1": 66.05,
+   "record": "caption:loc2_script5_seq6_rec1-n16",
+   "record_text": "Folding shirt",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person takes the black shirt out of the dryer.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [
+    "snd8"
+   ],
+   "matched": true,
+   "t0": 89.05,
+   "t1": 90.05,
+   "record": "caption:loc2_script5_seq6_rec1-n27",
+   "record_text": "taking a black shirt out of the dryer",
+   "score": 9.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The person places the black shirt on top of the dryer.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd11",
+    "snd12"
+   ],
+   "matched": true,
+   "t0": 94.05,
+   "t1": 95.05,
+   "record": "caption:loc2_script5_seq6_rec1-n31",
+   "record_text": "Placing shirt on dryer",
+   "score": 6.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person takes the socks out of the dryer.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 96.05,
+   "t1": 97.05,
+   "record": "caption:loc2_script5_seq6_rec1-n32",
+   "record_text": "Removing remaining clothes from dryer",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e2",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person folds the socks.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd15"
+   ],
+   "matched": true,
+   "t0": 97.92,
+   "t1": 100.36,
+   "record": "sound:snd15",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s4e1",
+   "sub_goal": 4,
+   "type": "action",
+   "description": "The person folds the grey shirt.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd18"
+   ],
+   "matched": true,
+   "t0": 102.05,
+   "t1": 103.05,
+   "record": "caption:loc2_script5_seq6_rec1-n35",
+   "record_text": "folding a grey shirt",
+   "score": 6.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s5e1",
+   "sub_goal": 5,
+   "type": "action",
+   "description": "The person closes the dryer door.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd20"
+   ],
+   "matched": true,
+   "t0": 111.43,
+   "t1": 111.96,
+   "record": "sound:snd20",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s5e2",
+   "sub_goal": 5,
+   "type": "action",
+   "description": "The person gathers the folded laundry items.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [
+    "snd21"
+   ],
+   "matched": true,
+   "t0": 110.05,
+   "t1": 111.05,
+   "record": "caption:loc2_script5_seq6_rec1-n38",
+   "record_text": "Grabbing laundry bag",
+   "score": 3.5,
+   "via": "caption"
+  }
+ ],
+ "n_events": 10,
+ "n_matched": 10,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 0
+}

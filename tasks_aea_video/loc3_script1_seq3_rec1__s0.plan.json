@@ -1,0 +1,391 @@
+{
+ "task_id": "loc3_script1_seq3_rec1__s0",
+ "prompt_hash": "e87425994c",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "created": "2026-11-11T02:44:07",
+ "input": {
+  "task_id": "loc3_script1_seq3_rec1__s0",
+  "goal": "Tidy the living room couch",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "text": "Adjust the pillows and remove the blue blanket from the couch.",
+    "annotated_events": [
+     {
+      "id": "snd2",
+      "type": "sound",
+      "label": "Throwing",
+      "direction": "side (114 deg off forward)"
+     },
+     {
+      "id": "snd3",
+      "type": "sound",
+      "label": "Throwing",
+      "direction": "side (114 deg off forward)"
+     },
+     {
+      "id": "snd4",
+      "type": "sound",
+      "label": "Throwing",
+      "direction": "side (108 deg off forward)"
+     },
+     {
+      "id": "snd5",
+      "type": "sound",
+      "label": "Thump",
+      "object": "Object",
+      "direction": "front (3 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 2,
+    "text": "Pick up a pillow and fold a blanket from the floor to place on the couch.",
+    "annotated_events": [
+     {
+      "id": "snd6",
+      "type": "sound",
+      "label": "Throwing",
+      "direction": "side (96 deg off forward)"
+     },
+     {
+      "id": "snd7",
+      "type": "sound",
+      "label": "Thump",
+      "object": "Object",
+      "direction": "front (12 deg off forward)"
+     },
+     {
+      "id": "snd8",
+      "type": "sound",
+      "label": "Throwing",
+      "direction": "front (6 deg off forward)"
+     },
+     {
+      "id": "snd9",
+      "type": "sound",
+      "label": "Thump",
+      "object": "Object",
+      "direction": "front (15 deg off forward)"
+     }
+    ]
+   },
+   {
+    "idx": 3,
+    "text": "Pick up another pillow and a toy from the floor to place on the couch."
+   }
+  ],
+  "skills": {
+   "object_recognition": "L1: which object is in hand / being handled at the moment of the event",
+   "spatial_near": "L3: at the moment of the event, which of the listed objects is nearest to a reference object (3D positions from the dataset)",
+   "spatial_side": "L3: at the moment of the event, which listed object is leftmost / rightmost from the wearer's viewpoint",
+   "action_recognition": "L2: what action (verb + object) the event is",
+   "event_object_role": "L2: which object is acted on, with which tool, to which destination in the event",
+   "action_temporal_order": "L2: the order of two actions shown close together inside one sub-goal",
+   "sound_action_binding": "L2: which action / object produced the sound heard",
+   "sound_movement_binding": "L2: which object movement coincides with the sound",
+   "sound_anchored_spatial_near": "L3: at the moment of a sound, which listed object is nearest to a reference object",
+   "sound_anchored_spatial_side": "L3: at the moment of a sound, which listed object is leftmost / rightmost for the wearer"
+  },
+  "l3_relation_types": {
+   "causal_prerequisite": "the earlier event is a physical prerequisite of the later one (could not be done without it)",
+   "hidden_state": "an appliance / container state was set in the earlier event and is not visible in the later segment; what is its state at the end of the later segment"
+  },
+  "n_sub_goals": 3
+ },
+ "plan": {
+  "task_id": "loc3_script1_seq3_rec1__s0",
+  "goal": "Tidy the living room couch",
+  "sub_goals": [
+   {
+    "idx": 1,
+    "events": [
+     {
+      "event_id": "s1e1",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer adjusts the pillows on the couch.",
+      "objects": [
+       "pillow",
+       "couch"
+      ],
+      "verbs": [
+       "adjust"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the pillows need to be arranged neatly",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e2",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer picks up the blue blanket from the couch.",
+      "objects": [
+       "blue blanket",
+       "couch"
+      ],
+      "verbs": [
+       "pick up"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the blanket must be removed to tidy the couch",
+      "source_ids": []
+     },
+     {
+      "event_id": "s1e3",
+      "sub_goal": 1,
+      "type": "action",
+      "description": "The wearer throws the blue blanket off the couch.",
+      "objects": [
+       "blue blanket"
+      ],
+      "verbs": [
+       "throw"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding"
+      ],
+      "relevance": "the blanket is cleared from the couch area",
+      "source_ids": [
+       "snd2",
+       "snd3",
+       "snd4"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 2,
+    "events": [
+     {
+      "event_id": "s2e1",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The wearer picks up a pillow from the floor.",
+      "objects": [
+       "pillow",
+       "floor"
+      ],
+      "verbs": [
+       "pick up"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "the pillow needs to be moved from the floor to the couch",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e2",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The wearer places the pillow on the couch.",
+      "objects": [
+       "pillow",
+       "couch"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding",
+       "event_object_role"
+      ],
+      "relevance": "the pillow is returned to its proper place",
+      "source_ids": [
+       "snd7"
+      ]
+     },
+     {
+      "event_id": "s2e3",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The wearer picks up a blanket from the floor and folds it.",
+      "objects": [
+       "blanket",
+       "floor"
+      ],
+      "verbs": [
+       "pick up",
+       "fold"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "the blanket must be folded before being placed on the couch",
+      "source_ids": []
+     },
+     {
+      "event_id": "s2e4",
+      "sub_goal": 2,
+      "type": "action",
+      "description": "The wearer places the folded blanket on the couch.",
+      "objects": [
+       "blanket",
+       "couch"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "action_recognition",
+       "sound_action_binding",
+       "event_object_role"
+      ],
+      "relevance": "the folded blanket is stored neatly on the couch",
+      "source_ids": [
+       "snd9"
+      ]
+     }
+    ],
+    "irrelevant": ""
+   },
+   {
+    "idx": 3,
+    "events": [
+     {
+      "event_id": "s3e1",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The wearer picks up another pillow from the floor.",
+      "objects": [
+       "pillow",
+       "floor"
+      ],
+      "verbs": [
+       "pick up"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "the second pillow needs to be moved from the floor",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e2",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The wearer places the second pillow on the couch.",
+      "objects": [
+       "pillow",
+       "couch"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the second pillow is returned to its proper place",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e3",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The wearer picks up a toy from the floor.",
+      "objects": [
+       "toy",
+       "floor"
+      ],
+      "verbs": [
+       "pick up"
+      ],
+      "skills": [
+       "object_recognition",
+       "action_recognition"
+      ],
+      "relevance": "the toy needs to be cleared from the floor",
+      "source_ids": []
+     },
+     {
+      "event_id": "s3e4",
+      "sub_goal": 3,
+      "type": "action",
+      "description": "The wearer places the toy on the couch.",
+      "objects": [
+       "toy",
+       "couch"
+      ],
+      "verbs": [
+       "place"
+      ],
+      "skills": [
+       "action_recognition",
+       "event_object_role"
+      ],
+      "relevance": "the toy is placed out of the way on the couch",
+      "source_ids": []
+     }
+    ],
+    "irrelevant": ""
+   }
+  ],
+  "relations": [
+   {
+    "rel_id": "r1",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s1e2",
+     "s2e4"
+    ],
+    "ask": "why the folded blanket can be placed neatly on the couch",
+    "answer_hint": "the messy blue blanket was removed from the couch earlier"
+   },
+   {
+    "rel_id": "r2",
+    "type": "causal_prerequisite",
+    "skill": "causal_prerequisite_reasoning",
+    "events": [
+     "s2e2",
+     "s3e2"
+    ],
+    "ask": "why the second pillow is placed in its specific spot on the couch",
+    "answer_hint": "the first pillow was already placed on the couch, taking up space"
+   }
+  ],
+  "decision_points": [
+   {
+    "idx": 2,
+    "real": true,
+    "why": "The wearer has finished clearing the couch and must decide which items from the floor to pick up and place on the couch next."
+   },
+   {
+    "idx": 3,
+    "real": true,
+    "why": "The wearer has placed the first set of items and must decide to pick up the remaining items (pillow and toy) from the floor."
+   },
+   {
+    "idx": 4,
+    "real": true,
+    "why": "The wearer has placed all items on the couch and must decide if the couch is tidy enough to finish the task."
+   }
+  ]
+ },
+ "warnings": [],
+ "usage": {
+  "tok_in": 2355,
+  "tok_out": 3248,
+  "finish_reason": "stop",
+  "model": "gcp/google/gemini-3.1-pro-preview"
+ },
+ "status": "ok",
+ "raw_len": 7093,
+ "prompt_variant": "aea"
+}

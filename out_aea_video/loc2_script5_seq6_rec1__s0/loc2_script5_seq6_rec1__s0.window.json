@@ -1,0 +1,105 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc2_script5_seq6_rec1\nClip loc2_script5_seq6_rec1__s0\nSummary: Task clip: fold a pile of laundry\n\nNarrations in this clip (28):\nloc2_script5_seq6_rec1-n12 [3.05-4.05s] putting red shirt in the machine\nloc2_script5_seq6_rec1-n13 [4.05-24.05s] handling purple shirt\nloc2_script5_seq6_rec1-n14 [24.05-25.05s] putting purple shirt in the machine\nloc2_script5_seq6_rec1-n15 [25.05-30.05s] Holding shirt\nloc2_script5_seq6_rec1-n16 [30.05-31.05s] Folding shirt\nloc2_script5_seq6_rec1-n17 [31.05-32.05s] Holding shirt\nloc2_script5_seq6_rec1-n18 [32.05-33.05s] Folding shirt\nloc2_script5_seq6_rec1-n19 [33.05-37.05s] Buttoning shirt\nloc2_script5_seq6_rec1-n20 [37.05-41.05s] Holding shirt\nloc2_script5_seq6_rec1-n21 [41.05-42.05s] Folding shirt\nloc2_script5_seq6_rec1-n22 [42.05-48.05s] Buttoning shirt\nloc2_script5_seq6_rec1-n23 [48.05-49.05s] Folding shirt\nloc2_script5_seq6_rec1-n24 [49.05-51.05s] Holding shirt\nloc2_script5_seq6_rec1-n25 [51.05-53.05s] Folding shirt\nloc2_script5_seq6_rec1-n26 [53.05-54.05s] Folding clothes\nloc2_script5_seq6_rec1-n27 [54.05-55.05s] Folding shirt\nloc2_script5_seq6_rec1-n28 [55.05-56.05s] Removing clothes from dryer\nloc2_script5_seq6_rec1-n29 [56.05-57.05s] Sorting clothes\nloc2_script5_seq6_rec1-n30 [57.05-58.05s] Examining shirt\nloc2_script5_seq6_rec1-n31 [59.05-60.05s] Placing shirt on dryer\nloc2_script5_seq6_rec1-n32 [61.05-62.05s] Removing remaining clothes from dryer\nloc2_script5_seq6_rec1-n33 [62.05-63.05s] Folding clothes\nloc2_script5_seq6_rec1-n34 [65.05-66.05s] Placing clothes\nloc2_script5_seq6_rec1-n35 [67.05-68.05s] Sorting clothes\nloc2_script5_seq6_rec1-n36 [71.05-72.05s] Folding clothes\nloc2_script5_seq6_rec1-n37 [74.05-75.05s] Grabbing phone\nloc2_script5_seq6_rec1-n38 [75.05-76.05s] Grabbing laundry bag\nloc2_script5_seq6_rec1-n39 [78.05-79.05s] Putting laundry on dryer\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".\n\nThe video of this clip is attached; narration times are seconds from the start of the attached video. The narrations are automatic captions and can be wrong (wrong object or place, or the wrong direction, e.g. \"takes out\" when the person puts in). Treat the video as the ground truth:\n- write every subgoal description from what the video shows, not from a narration the video contradicts;\n- for every narration the video contradicts, add {{\"action_id\": \"...\", \"corrected\": \"<what actually happens, in the same short caption style>\"}} to \"caption_corrections\" (an empty list if none);\n- still put every action_id exactly once in a goal or in unrelated_action_ids.",
+ "response": {
+  "overall_goal": "Fold a pile of laundry from the dryer",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Take out, button, and fold the purple shirt.",
+    "action_ids": [
+     "loc2_script5_seq6_rec1-n12",
+     "loc2_script5_seq6_rec1-n13",
+     "loc2_script5_seq6_rec1-n14",
+     "loc2_script5_seq6_rec1-n15",
+     "loc2_script5_seq6_rec1-n16",
+     "loc2_script5_seq6_rec1-n17",
+     "loc2_script5_seq6_rec1-n18",
+     "loc2_script5_seq6_rec1-n19",
+     "loc2_script5_seq6_rec1-n20",
+     "loc2_script5_seq6_rec1-n21",
+     "loc2_script5_seq6_rec1-n22",
+     "loc2_script5_seq6_rec1-n23",
+     "loc2_script5_seq6_rec1-n24",
+     "loc2_script5_seq6_rec1-n25"
+    ],
+    "rationale": "The person takes a purple shirt from the dryer, buttons it, and folds it."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Take out and place the black shirt.",
+    "action_ids": [
+     "loc2_script5_seq6_rec1-n26",
+     "loc2_script5_seq6_rec1-n27",
+     "loc2_script5_seq6_rec1-n28",
+     "loc2_script5_seq6_rec1-n29",
+     "loc2_script5_seq6_rec1-n30",
+     "loc2_script5_seq6_rec1-n31"
+    ],
+    "rationale": "The person takes a black shirt from the dryer and places it on the washing machine."
+   },
+   {
+    "goal_id": "e3",
+    "description": "Take out and fold the socks.",
+    "action_ids": [
+     "loc2_script5_seq6_rec1-n32",
+     "loc2_script5_seq6_rec1-n33",
+     "loc2_script5_seq6_rec1-n34"
+    ],
+    "rationale": "The person takes a pair of socks from the dryer, folds them, and places them on the washing machine."
+   },
+   {
+    "goal_id": "e4",
+    "description": "Fold the grey shirt.",
+    "action_ids": [
+     "loc2_script5_seq6_rec1-n35",
+     "loc2_script5_seq6_rec1-n36"
+    ],
+    "rationale": "The person folds a grey shirt on the washing machine."
+   },
+   {
+    "goal_id": "e5",
+    "description": "Close the dryer and gather items.",
+    "action_ids": [
+     "loc2_script5_seq6_rec1-n37",
+     "loc2_script5_seq6_rec1-n38",
+     "loc2_script5_seq6_rec1-n39"
+    ],
+    "rationale": "The person grabs their phone, closes the dryer door, and places a laundry bag on the washing machine."
+   }
+  ],
+  "caption_corrections": [
+   {
+    "action_id": "loc2_script5_seq6_rec1-n12",
+    "corrected": "reaching into the dryer"
+   },
+   {
+    "action_id": "loc2_script5_seq6_rec1-n14",
+    "corrected": "picking up and shaking the purple shirt"
+   },
+   {
+    "action_id": "loc2_script5_seq6_rec1-n26",
+    "corrected": "reaching into the dryer"
+   },
+   {
+    "action_id": "loc2_script5_seq6_rec1-n27",
+    "corrected": "taking a black shirt out of the dryer"
+   },
+   {
+    "action_id": "loc2_script5_seq6_rec1-n35",
+    "corrected": "folding a grey shirt"
+   },
+   {
+    "action_id": "loc2_script5_seq6_rec1-n39",
+    "corrected": "putting a laundry bag on the washing machine"
+   }
+  ],
+  "unassigned_action_ids": [],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ },
+ "video": "loc2_script5_seq6_rec1__s0.video.mp4",
+ "video_start_s": 35.0
+}

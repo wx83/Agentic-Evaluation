@@ -1,0 +1,38 @@
+{
+ "overall_goal": "Transfer the hot pan from the oven to the cooker and stir the curry.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Put on an oven glove and transfer the hot pan from the oven to the cooker.",
+   "action_ids": [
+    "P05-20240423-172243-2",
+    "P05-20240423-172243-3",
+    "P05-20240423-172243-4",
+    "P05-20240423-172243-5",
+    "P05-20240423-172243-6",
+    "P05-20240423-172243-7",
+    "P05-20240423-172243-8",
+    "P05-20240423-172243-9",
+    "P05-20240423-172243-13"
+   ],
+   "rationale": "The person puts on an oven glove to safely move the hot pan from the oven to the cooker, then removes and sets aside the glove."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Stir the curry in the pan.",
+   "action_ids": [
+    "P05-20240423-172243-10",
+    "P05-20240423-172243-11",
+    "P05-20240423-172243-12"
+   ],
+   "rationale": "The person picks up a wooden spoon, stirs the curry in the pan, and leaves the spoon in the pan."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P05-20240423-172243-1"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

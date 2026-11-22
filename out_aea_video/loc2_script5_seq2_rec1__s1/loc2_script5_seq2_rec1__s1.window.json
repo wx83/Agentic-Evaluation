@@ -1,0 +1,46 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc2_script5_seq2_rec1\nClip loc2_script5_seq2_rec1__s1\nSummary: Task clip: Start a load of laundry\n\nNarrations in this clip (8):\nloc2_script5_seq2_rec1-n11 [3.05-4.05s] puts clothes in washing machine\nloc2_script5_seq2_rec1-n12 [8.05-9.05s] opens cabinet\nloc2_script5_seq2_rec1-n13 [9.05-10.05s] grabs detergent\nloc2_script5_seq2_rec1-n14 [15.05-16.05s] adds detergent to washer\nloc2_script5_seq2_rec1-n15 [21.05-22.05s] puts detergent away\nloc2_script5_seq2_rec1-n16 [22.05-23.05s] Closing washing machine\nloc2_script5_seq2_rec1-n17 [24.05-25.05s] Pressing button\nloc2_script5_seq2_rec1-n18 [28.05-29.05s] Turning dial\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".\n\nThe video of this clip is attached; narration times are seconds from the start of the attached video. The narrations are automatic captions and can be wrong (wrong object or place, or the wrong direction, e.g. \"takes out\" when the person puts in). Treat the video as the ground truth:\n- write every subgoal description from what the video shows, not from a narration the video contradicts;\n- for every narration the video contradicts, add {{\"action_id\": \"...\", \"corrected\": \"<what actually happens, in the same short caption style>\"}} to \"caption_corrections\" (an empty list if none);\n- still put every action_id exactly once in a goal or in unrelated_action_ids.",
+ "response": {
+  "overall_goal": "Load and start the washing machine",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Load clothes into the washing machine",
+    "action_ids": [
+     "loc2_script5_seq2_rec1-n11"
+    ],
+    "rationale": "The person places the laundry into the washing machine."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Retrieve detergent, add it to the washer, and put it away",
+    "action_ids": [
+     "loc2_script5_seq2_rec1-n12",
+     "loc2_script5_seq2_rec1-n13",
+     "loc2_script5_seq2_rec1-n14",
+     "loc2_script5_seq2_rec1-n15"
+    ],
+    "rationale": "The person opens the cabinet, gets the detergent, adds a pod to the laundry, and returns the container to the cabinet."
+   },
+   {
+    "goal_id": "e3",
+    "description": "Close the washing machine and set the cycle to start",
+    "action_ids": [
+     "loc2_script5_seq2_rec1-n16",
+     "loc2_script5_seq2_rec1-n17",
+     "loc2_script5_seq2_rec1-n18"
+    ],
+    "rationale": "The person closes the lid, turns on the machine, and selects the washing cycle."
+   }
+  ],
+  "caption_corrections": [],
+  "unassigned_action_ids": [],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ },
+ "video": "loc2_script5_seq2_rec1__s1.video.mp4",
+ "video_start_s": 38.0
+}

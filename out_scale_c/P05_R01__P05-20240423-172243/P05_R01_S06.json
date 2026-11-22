@@ -1,0 +1,55 @@
+{
+ "overall_goal": "Add two tins of tomatoes to the pan, rinse the tins with water to extract the remaining juice, and stir the curry.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Open two tins of tomatoes and pour their contents into the pan.",
+   "action_ids": [
+    "P05-20240423-172243-20",
+    "P05-20240423-172243-21",
+    "P05-20240423-172243-22",
+    "P05-20240423-172243-23",
+    "P05-20240423-172243-24",
+    "P05-20240423-172243-25",
+    "P05-20240423-172243-26",
+    "P05-20240423-172243-27",
+    "P05-20240423-172243-28",
+    "P05-20240423-172243-29",
+    "P05-20240423-172243-30",
+    "P05-20240423-172243-31"
+   ],
+   "rationale": "The person shakes, opens, and empties two consecutive tins of tomatoes into the cooking pan."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Rinse the empty tomato tins with hot water and add the liquid to the pan.",
+   "action_ids": [
+    "P05-20240423-172243-32",
+    "P05-20240423-172243-33",
+    "P05-20240423-172243-34",
+    "P05-20240423-172243-35",
+    "P05-20240423-172243-36",
+    "P05-20240423-172243-37",
+    "P05-20240423-172243-38",
+    "P05-20240423-172243-39",
+    "P05-20240423-172243-40"
+   ],
+   "rationale": "The person uses hot water from the kettle to rinse out the remaining tomato juice from both tins and pours the resulting liquid into the pan."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Break up the whole tomatoes, stir the curry, and set aside the empty tin.",
+   "action_ids": [
+    "P05-20240423-172243-41",
+    "P05-20240423-172243-42",
+    "P05-20240423-172243-43"
+   ],
+   "rationale": "The person uses a wooden spoon to break down the plum tomatoes and stir the mixture, then puts the last empty tin down on the counter."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

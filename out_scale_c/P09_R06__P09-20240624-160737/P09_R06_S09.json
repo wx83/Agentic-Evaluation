@@ -1,0 +1,194 @@
+{
+ "overall_goal": "Transfer the fried potatoes to plates and season them with peri-peri seasoning",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Retrieve a plate and a fork from the cupboard",
+   "action_ids": [
+    "P09-20240624-160737-389",
+    "P09-20240624-160737-390",
+    "P09-20240624-160737-391",
+    "P09-20240624-160737-392"
+   ],
+   "rationale": "The person gets a plate and a fork to prepare for transferring the fried potatoes."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Search for and retrieve peri-peri seasoning from the spice basket",
+   "action_ids": [
+    "P09-20240624-160737-408",
+    "P09-20240624-160737-409",
+    "P09-20240624-160737-410",
+    "P09-20240624-160737-411",
+    "P09-20240624-160737-412",
+    "P09-20240624-160737-413",
+    "P09-20240624-160737-414",
+    "P09-20240624-160737-415",
+    "P09-20240624-160737-416",
+    "P09-20240624-160737-417",
+    "P09-20240624-160737-418",
+    "P09-20240624-160737-419",
+    "P09-20240624-160737-420",
+    "P09-20240624-160737-421",
+    "P09-20240624-160737-422",
+    "P09-20240624-160737-423"
+   ],
+   "rationale": "The person rummages through the spice basket to find the peri-peri seasoning needed for the fries."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Retrieve a bowl and a teaspoon",
+   "action_ids": [
+    "P09-20240624-160737-424",
+    "P09-20240624-160737-425",
+    "P09-20240624-160737-426",
+    "P09-20240624-160737-427",
+    "P09-20240624-160737-428",
+    "P09-20240624-160737-429",
+    "P09-20240624-160737-431",
+    "P09-20240624-160737-430"
+   ],
+   "rationale": "The person gets a bowl from the cupboard and a teaspoon from the drawer to mix the seasoning."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Add peri-peri seasoning to the bowl",
+   "action_ids": [
+    "P09-20240624-160737-432",
+    "P09-20240624-160737-433",
+    "P09-20240624-160737-434",
+    "P09-20240624-160737-435",
+    "P09-20240624-160737-436",
+    "P09-20240624-160737-437",
+    "P09-20240624-160737-438",
+    "P09-20240624-160737-439",
+    "P09-20240624-160737-440",
+    "P09-20240624-160737-441",
+    "P09-20240624-160737-442",
+    "P09-20240624-160737-443",
+    "P09-20240624-160737-444"
+   ],
+   "rationale": "The person opens the peri-peri seasoning bottle and scoops some into the bowl."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Mash clumps, add more seasoning, and mix the contents of the bowl",
+   "action_ids": [
+    "P09-20240624-160737-445",
+    "P09-20240624-160737-446",
+    "P09-20240624-160737-447",
+    "P09-20240624-160737-448",
+    "P09-20240624-160737-449",
+    "P09-20240624-160737-450",
+    "P09-20240624-160737-451",
+    "P09-20240624-160737-452",
+    "P09-20240624-160737-453",
+    "P09-20240624-160737-454",
+    "P09-20240624-160737-455",
+    "P09-20240624-160737-456",
+    "P09-20240624-160737-457",
+    "P09-20240624-160737-458",
+    "P09-20240624-160737-459"
+   ],
+   "rationale": "The person breaks up clumps in the seasoning, adds more spices, mixes them together, and puts the bottles away."
+  },
+  {
+   "goal_id": "e6",
+   "description": "Transfer fries to the plate, season them, and inspect them",
+   "action_ids": [
+    "P09-20240624-160737-559",
+    "P09-20240624-160737-560",
+    "P09-20240624-160737-561",
+    "P09-20240624-160737-562",
+    "P09-20240624-160737-563",
+    "P09-20240624-160737-578",
+    "P09-20240624-160737-579"
+   ],
+   "rationale": "The person uses the fork to move fried potatoes from the saucepan to the plate, sprinkles the prepared seasoning on them, and inspects the result."
+  },
+  {
+   "goal_id": "e7",
+   "description": "Retrieve and rinse a wider plate",
+   "action_ids": [
+    "P09-20240624-160737-585",
+    "P09-20240624-160737-586",
+    "P09-20240624-160737-587",
+    "P09-20240624-160737-588",
+    "P09-20240624-160737-589",
+    "P09-20240624-160737-590",
+    "P09-20240624-160737-591",
+    "P09-20240624-160737-592",
+    "P09-20240624-160737-593",
+    "P09-20240624-160737-594"
+   ],
+   "rationale": "The person gets a wider plate from the cupboard and rinses it under the tap to use for the rest of the fries."
+  },
+  {
+   "goal_id": "e8",
+   "description": "Retrieve the washed wider plate and prepare it on the counter",
+   "action_ids": [
+    "P09-20240624-160737-660",
+    "P09-20240624-160737-661",
+    "P09-20240624-160737-662",
+    "P09-20240624-160737-663",
+    "P09-20240624-160737-664",
+    "P09-20240624-160737-665"
+   ],
+   "rationale": "The person takes the wider plate from the draining rack, places it on the counter, and checks that it is dry."
+  },
+  {
+   "goal_id": "e9",
+   "description": "Transfer the remaining fries from the saucepan to the wider plate",
+   "action_ids": [
+    "P09-20240624-160737-677",
+    "P09-20240624-160737-678",
+    "P09-20240624-160737-679",
+    "P09-20240624-160737-680",
+    "P09-20240624-160737-681",
+    "P09-20240624-160737-682",
+    "P09-20240624-160737-683",
+    "P09-20240624-160737-684",
+    "P09-20240624-160737-685",
+    "P09-20240624-160737-686",
+    "P09-20240624-160737-687"
+   ],
+   "rationale": "The person uses the fork to move the rest of the fried potatoes from the saucepan onto the wider plate and then returns the saucepan to the hob."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P09-20240624-160737-381",
+  "P09-20240624-160737-382",
+  "P09-20240624-160737-383",
+  "P09-20240624-160737-384",
+  "P09-20240624-160737-385",
+  "P09-20240624-160737-386",
+  "P09-20240624-160737-387",
+  "P09-20240624-160737-388",
+  "P09-20240624-160737-460",
+  "P09-20240624-160737-548",
+  "P09-20240624-160737-549",
+  "P09-20240624-160737-550",
+  "P09-20240624-160737-551",
+  "P09-20240624-160737-552",
+  "P09-20240624-160737-553",
+  "P09-20240624-160737-554",
+  "P09-20240624-160737-555",
+  "P09-20240624-160737-556",
+  "P09-20240624-160737-557",
+  "P09-20240624-160737-558",
+  "P09-20240624-160737-575",
+  "P09-20240624-160737-576",
+  "P09-20240624-160737-577",
+  "P09-20240624-160737-580",
+  "P09-20240624-160737-581",
+  "P09-20240624-160737-582",
+  "P09-20240624-160737-583",
+  "P09-20240624-160737-584",
+  "P09-20240624-160737-666",
+  "P09-20240624-160737-667"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

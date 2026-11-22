@@ -1,0 +1,60 @@
+{
+ "overall_goal": "Top the pancake with chopped vegetables and clear used utensils.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Add chopped vegetables to the pancake and wipe hands.",
+   "action_ids": [
+    "P06-20240510-090328-434",
+    "P06-20240510-090328-435",
+    "P06-20240510-090328-436",
+    "P06-20240510-090328-437",
+    "P06-20240510-090328-438"
+   ],
+   "rationale": "The person picks up the plate of vegetables, mixes them, places them on the pancake, puts the plate down, and wipes their hands."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Clear used utensils and plates to the sink.",
+   "action_ids": [
+    "P06-20240510-090328-569",
+    "P06-20240510-090328-570",
+    "P06-20240510-090328-579",
+    "P06-20240510-090328-580",
+    "P06-20240510-090328-581",
+    "P06-20240510-090328-582"
+   ],
+   "rationale": "The person gathers a butter knife, spoon, and plate onto a chopping board and moves them all to the sink."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Add chopped vegetables to another pancake and adjust the toppings.",
+   "action_ids": [
+    "P06-20240510-090328-571",
+    "P06-20240510-090328-572",
+    "P06-20240510-090328-573",
+    "P06-20240510-090328-574",
+    "P06-20240510-090328-578"
+   ],
+   "rationale": "The person picks up the vegetables, spreads them over the pancake, puts the plate down, and repositions a piece of tomato."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Set up a plate and spatula next to the stove.",
+   "action_ids": [
+    "P06-20240510-090328-575",
+    "P06-20240510-090328-576",
+    "P06-20240510-090328-577"
+   ],
+   "rationale": "The person moves a plate and a spatula to the side of the gas stove to prepare for the cooked pancake."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P06-20240510-090328-439",
+  "P06-20240510-090328-440"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

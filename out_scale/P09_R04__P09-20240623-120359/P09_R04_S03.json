@@ -1,0 +1,64 @@
+{
+ "overall_goal": "Add spices and water to the pan and stir the mixture",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Add red chili powder to the bowl",
+   "action_ids": [
+    "P09-20240623-120359-36-1",
+    "P09-20240623-120359-36-2",
+    "P09-20240623-120359-36-3",
+    "P09-20240623-120359-36-4",
+    "P09-20240623-120359-36-5",
+    "P09-20240623-120359-36-6",
+    "P09-20240623-120359-36-7",
+    "P09-20240623-120359-36-8"
+   ],
+   "rationale": "The person opens the jar of red chili powder, scoops out two spoonfuls into the bowl, and closes the jar."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Add turmeric powder to the bowl",
+   "action_ids": [
+    "P09-20240623-120359-37",
+    "P09-20240623-120359-38",
+    "P09-20240623-120359-39",
+    "P09-20240623-120359-39-1",
+    "P09-20240623-120359-39-2",
+    "P09-20240623-120359-39-3",
+    "P09-20240623-120359-39-4",
+    "P09-20240623-120359-39-5"
+   ],
+   "rationale": "The person opens the turmeric jar and adds two spoonfuls of turmeric powder to the bowl."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Fill the kettle with water",
+   "action_ids": [
+    "P09-20240623-120359-125",
+    "P09-20240623-120359-125-1",
+    "P09-20240623-120359-125-2",
+    "P09-20240623-120359-125-3",
+    "P09-20240623-120359-125-4",
+    "P09-20240623-120359-126"
+   ],
+   "rationale": "The person opens the kettle, fills it with water from the tap, and places it on its charging dock."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Stir the contents of the pan and pour in water",
+   "action_ids": [
+    "P09-20240623-120359-204-7",
+    "P09-20240623-120359-204-8",
+    "P09-20240623-120359-207",
+    "P09-20240623-120359-252"
+   ],
+   "rationale": "The person stirs the spices into the pan and then pours water from the kettle into the saucepan."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

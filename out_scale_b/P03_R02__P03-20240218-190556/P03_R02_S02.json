@@ -1,0 +1,82 @@
+{
+ "overall_goal": "Boil the potatoes in a saucepan until soft.",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Transfer the potato chunks into a saucepan, fill it with hot water, and turn on the hob to boil.",
+   "action_ids": [
+    "P03-20240218-190556-221",
+    "P03-20240218-190556-222",
+    "P03-20240218-190556-223",
+    "P03-20240218-190556-224",
+    "P03-20240218-190556-225",
+    "P03-20240218-190556-226",
+    "P03-20240218-190556-227",
+    "P03-20240218-190556-228",
+    "P03-20240218-190556-229",
+    "P03-20240218-190556-230",
+    "P03-20240218-190556-231",
+    "P03-20240218-190556-232",
+    "P03-20240218-190556-233",
+    "P03-20240218-190556-234"
+   ],
+   "rationale": "The person places the potatoes in a saucepan, fills it with hot water, and turns on the hob to start boiling them."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Wash and dry hands to remove potato starch.",
+   "action_ids": [
+    "P03-20240218-190556-235",
+    "P03-20240218-190556-236",
+    "P03-20240218-190556-237",
+    "P03-20240218-190556-238",
+    "P03-20240218-190556-239",
+    "P03-20240218-190556-240"
+   ],
+   "rationale": "The person washes their hands under the tap and dries them with a cloth to clean off the starch from handling the potatoes."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Turn down the hob heat, get a wooden spoon from the drawer, and stir the potatoes.",
+   "action_ids": [
+    "P03-20240218-190556-454",
+    "P03-20240218-190556-455",
+    "P03-20240218-190556-456",
+    "P03-20240218-190556-457",
+    "P03-20240218-190556-458",
+    "P03-20240218-190556-459",
+    "P03-20240218-190556-461",
+    "P03-20240218-190556-460",
+    "P03-20240218-190556-462",
+    "P03-20240218-190556-463",
+    "P03-20240218-190556-464",
+    "P03-20240218-190556-466"
+   ],
+   "rationale": "The person finishes drying their hands, lowers the hob temperature, retrieves a wooden spoon, and stirs the boiling potatoes."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Stir the potatoes to check if they are soft and turn off the hob.",
+   "action_ids": [
+    "P03-20240218-190556-773",
+    "P03-20240218-190556-774",
+    "P03-20240218-190556-775",
+    "P03-20240218-190556-776",
+    "P03-20240218-190556-794",
+    "P03-20240218-190556-795",
+    "P03-20240218-190556-796",
+    "P03-20240218-190556-797",
+    "P03-20240218-190556-798"
+   ],
+   "rationale": "The person repeatedly stirs and presses the potatoes to check for doneness, then turns off the hob once they are ready."
+  }
+ ],
+ "unassigned_action_ids": [
+  "P03-20240218-190556-241",
+  "P03-20240218-190556-465"
+ ],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "seg_id": "loc2_script1_seq3_rec1__s1",
+ "clip_goal": "sweep the living room floor",
+ "method": "E_aea+audio_gap+enabling",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "gemini_input": {
+  "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+  "user": "Recording: loc2_script1_seq3_rec1\nClip loc2_script1_seq3_rec1__s1\nSummary: Task clip: sweep the living room floor\n\nNarrations in this clip (15):\nloc2_script1_seq3_rec1-n24 [102.05-103.05s] done placing\nloc2_script1_seq3_rec1-n25 [103.05-120.05s] walking with broom\nloc2_script1_seq3_rec1-n26 [120.05-134.05s] Sweeping floor\nloc2_script1_seq3_rec1-n27 [134.05-137.05s] Moving pillow\nloc2_script1_seq3_rec1-n28 [137.05-143.05s] Sweeping floor\nloc2_script1_seq3_rec1-n29 [143.05-146.05s] Holding pillow\nloc2_script1_seq3_rec1-n30 [146.05-150.05s] Sweeping floor\nloc2_script1_seq3_rec1-n31 [152.05-153.05s] Holding mop\nloc2_script1_seq3_rec1-n32 [161.05-162.05s] Walking to shelf\nloc2_script1_seq3_rec1-n33 [162.05-163.05s] Grabbing dustpan\nloc2_script1_seq3_rec1-n34 [164.05-165.05s] Grabbing brush\nloc2_script1_seq3_rec1-n35 [167.05-168.05s] Sweeping\nloc2_script1_seq3_rec1-n36 [171.05-172.05s] Sweeping\nloc2_script1_seq3_rec1-n37 [175.05-176.05s] Sweeping\nloc2_script1_seq3_rec1-n38 [178.05-179.05s] Walking\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nSound cues heard in this clip that the person's hands did not make at that moment (dataset sound annotations; direction from the 7-microphone array relative to where the wearer faces):\nMusic (audio) [120.09-152.37s], from the side (48 deg off forward)\nVacuum cleaner [148.53-150.21s], from the side (81 deg off forward)\nIf a subgoal starts because of one of these sounds (music starting, an appliance running or stopping, a beep), say so in its description, e.g. \"Hear the washing machine stop and open its door\".\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\"."
+ },
+ "gemini_raw_response": {
+  "overall_goal": "Sweep the living room floor",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Walk with the broom to the area to be swept",
+    "action_ids": [
+     "loc2_script1_seq3_rec1-n25"
+    ],
+    "rationale": "The person walks with the broom to start sweeping."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Sweep the floor while moving a pillow out of the way",
+    "action_ids": [
+     "loc2_script1_seq3_rec1-n26",
+     "loc2_script1_seq3_rec1-n27",
+     "loc2_script1_seq3_rec1-n28",
+     "loc2_script1_seq3_rec1-n29",
+     "loc2_script1_seq3_rec1-n30"
+    ],
+    "rationale": "The person sweeps the floor, moving and holding a pillow to clean underneath it."
+   },
+   {
+    "goal_id": "e3",
+    "description": "Walk to the shelf and grab the dustpan and brush",
+    "action_ids": [
+     "loc2_script1_seq3_rec1-n31",
+     "loc2_script1_seq3_rec1-n32",
+     "loc2_script1_seq3_rec1-n33",
+     "loc2_script1_seq3_rec1-n34"
+    ],
+    "rationale": "The person walks to a shelf to retrieve the dustpan and brush needed to collect the swept dirt."
+   },
+   {
+    "goal_id": "e4",
+    "description": "Sweep the gathered dirt into the dustpan",
+    "action_ids": [
+     "loc2_script1_seq3_rec1-n35",
+     "loc2_script1_seq3_rec1-n36",
+     "loc2_script1_seq3_rec1-n37"
+    ],
+    "rationale": "The person uses the brush to sweep the dirt into the dustpan."
+   }
+  ],
+  "unassigned_action_ids": [
+   "loc2_script1_seq3_rec1-n24",
+   "loc2_script1_seq3_rec1-n38"
+  ],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ },
+ "sub_goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Walk with the broom to the area to be swept",
+   "action_ids": [
+    "loc2_script1_seq3_rec1-n25"
+   ],
+   "segment": "loc2_script1_seq3_rec1__s1",
+   "segment_summary": "sweep the living room floor",
+   "segment_overall_goal": "Sweep the living room floor",
+   "model_goal_id": "e1",
+   "start_s": 103.05,
+   "end_s": 120.05,
+   "n_actions": 1,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Sweep the floor while moving a pillow out of the way",
+   "action_ids": [
+    "loc2_script1_seq3_rec1-n26",
+    "loc2_script1_seq3_rec1-n27",
+    "loc2_script1_seq3_rec1-n28",
+    "loc2_script1_seq3_rec1-n29",
+    "loc2_script1_seq3_rec1-n30"
+   ],
+   "segment": "loc2_script1_seq3_rec1__s1",
+   "segment_summary": "sweep the living room floor",
+   "segment_overall_goal": "Sweep the living room floor",
+   "model_goal_id": "e2",
+   "start_s": 120.05,
+   "end_s": 150.05,
+   "n_actions": 5,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g3",
+   "description": "Walk to the shelf and grab the dustpan and brush",
+   "action_ids": [
+    "loc2_script1_seq3_rec1-n31",
+    "loc2_script1_seq3_rec1-n32",
+    "loc2_script1_seq3_rec1-n33",
+    "loc2_script1_seq3_rec1-n34"
+   ],
+   "segment": "loc2_script1_seq3_rec1__s1",
+   "segment_summary": "sweep the living room floor",
+   "segment_overall_goal": "Sweep the living room floor",
+   "model_goal_id": "e3",
+   "start_s": 152.05,
+   "end_s": 165.05,
+   "n_actions": 4,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g4",
+   "description": "Sweep the gathered dirt into the dustpan",
+   "action_ids": [
+    "loc2_script1_seq3_rec1-n35",
+    "loc2_script1_seq3_rec1-n36",
+    "loc2_script1_seq3_rec1-n37"
+   ],
+   "segment": "loc2_script1_seq3_rec1__s1",
+   "segment_summary": "sweep the living room floor",
+   "segment_overall_goal": "Sweep the living room floor",
+   "model_goal_id": "e4",
+   "start_s": 167.05,
+   "end_s": 176.05,
+   "n_actions": 3,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [
+  "loc2_script1_seq3_rec1-n24",
+  "loc2_script1_seq3_rec1-n38"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "video_id": "loc2_script1_seq4_rec1",
+ "seg_id": "loc2_script1_seq4_rec1__s0",
+ "method": "E_aea+audio_gap+enabling+video",
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "caption_corrections": [],
+ "merged_duplicates": [],
+ "clip": {
+  "goal": "inflate and tie a balloon",
+  "steps": [
+   "Pick up a deflated balloon",
+   "Blow into the balloon to inflate it",
+   "Stretch the neck of the inflated balloon",
+   "Tie a knot in the neck of the balloon"
+  ],
+  "clip_start_sec": 10.0,
+  "clip_end_sec": 88.0,
+  "clip_start_device_sec": 964.306,
+  "clip_end_device_sec": 1042.306,
+  "spatial_audio_score": 0.066
+ },
+ "device_offset_s": 954.306,
+ "audio_gaps": [],
+ "cues_shown": [],
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Pick up a balloon from the bag",
+   "action_ids": [
+    "loc2_script1_seq4_rec1-n2",
+    "loc2_script1_seq4_rec1-n3"
+   ],
+   "segment": "loc2_script1_seq4_rec1__s0",
+   "segment_summary": "inflate and tie a balloon",
+   "segment_overall_goal": "Inflate and tie a balloon",
+   "model_goal_id": "e1",
+   "start_s": 10.05,
+   "end_s": 12.05,
+   "n_actions": 2,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Inflate the balloon",
+   "action_ids": [
+    "loc2_script1_seq4_rec1-n4",
+    "loc2_script1_seq4_rec1-n5",
+    "loc2_script1_seq4_rec1-n6"
+   ],
+   "segment": "loc2_script1_seq4_rec1__s0",
+   "segment_summary": "inflate and tie a balloon",
+   "segment_overall_goal": "Inflate and tie a balloon",
+   "model_goal_id": "e2",
+   "start_s": 22.05,
+   "end_s": 46.05,
+   "n_actions": 3,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  },
+  {
+   "goal_id": "E_g3",
+   "description": "Tie the balloon",
+   "action_ids": [
+    "loc2_script1_seq4_rec1-n7",
+    "loc2_script1_seq4_rec1-n8",
+    "loc2_script1_seq4_rec1-n9"
+   ],
+   "segment": "loc2_script1_seq4_rec1__s0",
+   "segment_summary": "inflate and tie a balloon",
+   "segment_overall_goal": "Inflate and tie a balloon",
+   "model_goal_id": "e3",
+   "start_s": 46.05,
+   "end_s": 87.05,
+   "n_actions": 3,
+   "n_interruptions_gt60s": 0,
+   "time_source": "copied from legacy/narration.json by code (clip video seconds)"
+  }
+ ],
+ "unassigned_action_ids": [],
+ "window_validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "verification_status": "candidate (provisional, not verified)"
+}

@@ -1,0 +1,102 @@
+{
+ "task_id": "loc3_script1_seq3_rec1__s0",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person moves a pillow on the couch.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd5"
+   ],
+   "matched": true,
+   "t0": 33.05,
+   "t1": 34.05,
+   "record": "caption:loc3_script1_seq3_rec1-n6",
+   "record_text": "moving pillow",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The person picks up the blanket.",
+   "skills": [
+    "action_recognition",
+    "object_recognition"
+   ],
+   "source_ids": [],
+   "matched": false,
+   "miss_kind": "unmatched_wording"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "placement",
+   "description": "The person places the blanket on the couch.",
+   "skills": [
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd9"
+   ],
+   "matched": true,
+   "t0": 55.05,
+   "t1": 56.05,
+   "record": "caption:loc3_script1_seq3_rec1-n11",
+   "record_text": "placing blanket",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person adjusts a pillow on the couch.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 63.05,
+   "t1": 64.05,
+   "record": "caption:loc3_script1_seq3_rec1-n14",
+   "record_text": "adjusting pillow",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s4e1",
+   "sub_goal": 4,
+   "type": "action",
+   "description": "The person picks up a toy from the couch.",
+   "skills": [
+    "action_recognition",
+    "object_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 66.05,
+   "t1": 67.05,
+   "record": "caption:loc3_script1_seq3_rec1-n15",
+   "record_text": "grabbing toy",
+   "score": 3.5,
+   "via": "caption"
+  }
+ ],
+ "n_events": 5,
+ "n_matched": 4,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 0
+}

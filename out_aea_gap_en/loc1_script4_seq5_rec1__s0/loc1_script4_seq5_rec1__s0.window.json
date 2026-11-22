@@ -1,0 +1,41 @@
+{
+ "system": "You extract task goals from one clip of an egocentric household video (Aria Everyday Activities), in the way EgoPlan-Bench2 built goals from Ego4D segment summaries.\n\nYou receive a SUMMARY of the clip (the task the clip was cut for) and the timestamped narrations inside the clip. The narrations are automatic short captions, roughly one per second where something changes; they can be terse, repeated or noisy (e.g. \"Tilting camera\", \"standing\").\n\nExtract:\n1. overall_goal: what this clip accomplishes, in your own short imperative phrase (do not just copy the summary).\n2. goals: the subgoals, each a short imperative phrase for one clear purpose, each with its action_ids in chronological order. Prefer 2 to 8 narrations per goal; avoid single-narration goals unless that one narration is a whole purpose (e.g. pressing the start button), and do not merge different purposes to reach a count.\n3. unrelated_action_ids: narrations that do not serve the summary's purpose (camera movement, standing or looking around, an unrelated activity before or after the task). Do not force them into a goal.\n\nRules: use only the given narrations; never invent actions, objects or steps; refer to narrations only by action_id; NEVER write times, durations or frame numbers in any output field. Every input action_id must appear exactly once, in a goal or in unrelated_action_ids. Return only JSON.",
+ "user": "Recording: loc1_script4_seq5_rec1\nClip loc1_script4_seq5_rec1__s0\nSummary: Task clip: serve food and sit at the table\n\nNarrations in this clip (6):\nloc1_script4_seq5_rec1-n0 [4.05-5.05s] Opens drawer\nloc1_script4_seq5_rec1-n1 [6.05-7.05s] Gets fork\nloc1_script4_seq5_rec1-n2 [10.05-11.05s] Picks up plate\nloc1_script4_seq5_rec1-n3 [13.05-14.05s] Walks with plate\nloc1_script4_seq5_rec1-n4 [19.05-20.05s] Puts plate down\nloc1_script4_seq5_rec1-n5 [24.05-25.05s] Sits down\n\nReturn JSON: {\"overall_goal\": \"...\", \"goals\": [{\"goal_id\": \"e1\", \"description\": \"...\", \"action_ids\": [\"...\"], \"rationale\": \"<one sentence, no times>\"}], \"unrelated_action_ids\": [\"...\"]}\n\nEnabling and safety actions (opening the fridge door or a drawer before taking something out, unzipping the suitcase, plugging in or switching on an appliance, unplugging the vacuum before winding its cord) serve the purpose they make possible or safe: keep them in that subgoal, not in unrelated_action_ids, and name them in its description, e.g. \"Open the fridge and take out two soda cans\".",
+ "response": {
+  "overall_goal": "Serve food and sit at the table",
+  "goals": [
+   {
+    "goal_id": "e1",
+    "description": "Open the drawer and get a fork",
+    "action_ids": [
+     "loc1_script4_seq5_rec1-n0",
+     "loc1_script4_seq5_rec1-n1"
+    ],
+    "rationale": "The person opens the drawer to retrieve a fork for eating."
+   },
+   {
+    "goal_id": "e2",
+    "description": "Carry the plate to the table and put it down",
+    "action_ids": [
+     "loc1_script4_seq5_rec1-n2",
+     "loc1_script4_seq5_rec1-n3",
+     "loc1_script4_seq5_rec1-n4"
+    ],
+    "rationale": "The person picks up the plate of food, walks with it, and places it on the table."
+   },
+   {
+    "goal_id": "e3",
+    "description": "Sit down at the table",
+    "action_ids": [
+     "loc1_script4_seq5_rec1-n5"
+    ],
+    "rationale": "The person sits down to prepare to eat."
+   }
+  ],
+  "unassigned_action_ids": [],
+  "_validation": {
+   "errors": [],
+   "warnings": []
+  }
+ }
+}

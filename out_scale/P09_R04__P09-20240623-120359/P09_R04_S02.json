@@ -1,0 +1,83 @@
+{
+ "overall_goal": "Chop the onion, set half aside, and fry the rest in the saucepan",
+ "goals": [
+  {
+   "goal_id": "e1",
+   "description": "Prepare the workspace and peel the onion",
+   "action_ids": [
+    "P09-20240623-120359-119",
+    "P09-20240623-120359-119-1",
+    "P09-20240623-120359-119-2",
+    "P09-20240623-120359-119-3",
+    "P09-20240623-120359-120-2",
+    "P09-20240623-120359-120-3",
+    "P09-20240623-120359-120-4",
+    "P09-20240623-120359-120-5",
+    "P09-20240623-120359-120-6",
+    "P09-20240623-120359-121",
+    "P09-20240623-120359-121-1",
+    "P09-20240623-120359-122"
+   ],
+   "rationale": "The person sets up the chopping board, removes the root and ends of the onion, and peels off its skin."
+  },
+  {
+   "goal_id": "e2",
+   "description": "Chop and slice the onion",
+   "action_ids": [
+    "P09-20240623-120359-123",
+    "P09-20240623-120359-124",
+    "P09-20240623-120359-126-2",
+    "P09-20240623-120359-127",
+    "P09-20240623-120359-128",
+    "P09-20240623-120359-129",
+    "P09-20240623-120359-130"
+   ],
+   "rationale": "The person uses a knife to chop and slice the peeled onion on the chopping board, switching knives in the process."
+  },
+  {
+   "goal_id": "e3",
+   "description": "Set aside some chopped onion in a bowl and continue chopping",
+   "action_ids": [
+    "P09-20240623-120359-130-1",
+    "P09-20240623-120359-130-2",
+    "P09-20240623-120359-130-3",
+    "P09-20240623-120359-131",
+    "P09-20240623-120359-132",
+    "P09-20240623-120359-133"
+   ],
+   "rationale": "The person transfers a portion of the chopped onion into a bowl to set aside, then resumes chopping the remaining onion."
+  },
+  {
+   "goal_id": "e4",
+   "description": "Add the remaining chopped onions to the saucepan",
+   "action_ids": [
+    "P09-20240623-120359-190",
+    "P09-20240623-120359-191",
+    "P09-20240623-120359-192",
+    "P09-20240623-120359-193",
+    "P09-20240623-120359-194",
+    "P09-20240623-120359-195",
+    "P09-20240623-120359-196",
+    "P09-20240623-120359-197",
+    "P09-20240623-120359-198"
+   ],
+   "rationale": "The person gathers the rest of the chopped onions from the chopping board and counter and places them into the saucepan."
+  },
+  {
+   "goal_id": "e5",
+   "description": "Stir the onions in the saucepan and handle spices",
+   "action_ids": [
+    "P09-20240623-120359-203-1",
+    "P09-20240623-120359-203-2",
+    "P09-20240623-120359-204-4",
+    "P09-20240623-120359-204-5"
+   ],
+   "rationale": "The person stirs the onions frying in the saucepan and moves a bowl of spices nearby."
+  }
+ ],
+ "unassigned_action_ids": [],
+ "_validation": {
+  "errors": [],
+  "warnings": []
+ }
+}

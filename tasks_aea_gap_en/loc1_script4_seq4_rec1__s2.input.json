@@ -1,0 +1,167 @@
+{
+ "task_id": "loc1_script4_seq4_rec1__s2",
+ "goal": "Add various seasonings to the eggs",
+ "clip_goal": "Season the eggs",
+ "goal_source": "method_e.overall_goal",
+ "video_id": "loc1_script4_seq4_rec1",
+ "draft_steps": [
+  "Open the cabinet and take out the salt",
+  "Sprinkle salt over the eggs",
+  "Return the salt and take out the pepper",
+  "Sprinkle pepper over the eggs",
+  "Return the pepper and close the cabinet"
+ ],
+ "clip_start_sec": 172.0,
+ "clip_end_sec": 216.0,
+ "sub_goals": [
+  {
+   "idx": 1,
+   "text": "Retrieve the first seasoning from the cabinet",
+   "t0": 173.05,
+   "t1": 183.05,
+   "action_ids": [
+    "loc1_script4_seq4_rec1-n58",
+    "loc1_script4_seq4_rec1-n59",
+    "loc1_script4_seq4_rec1-n60",
+    "loc1_script4_seq4_rec1-n61",
+    "loc1_script4_seq4_rec1-n62"
+   ],
+   "method_e_goal_id": "E_g1",
+   "annotated_events": [
+    {
+     "id": "snd12",
+     "type": "sound",
+     "label": "Cabinet opening",
+     "object": "Cabinet",
+     "direction": "front (9 deg off forward)"
+    },
+    {
+     "id": "sp7",
+     "type": "speech",
+     "text": "Okay, we also"
+    }
+   ]
+  },
+  {
+   "idx": 2,
+   "text": "Move to the stovetop and season the eggs",
+   "t0": 184.05,
+   "t1": 186.05,
+   "action_ids": [
+    "loc1_script4_seq4_rec1-n63",
+    "loc1_script4_seq4_rec1-n64"
+   ],
+   "method_e_goal_id": "E_g2"
+  },
+  {
+   "idx": 3,
+   "text": "Retrieve and prepare pepper from the cabinet",
+   "t0": 191.05,
+   "t1": 199.05,
+   "action_ids": [
+    "loc1_script4_seq4_rec1-n65",
+    "loc1_script4_seq4_rec1-n66",
+    "loc1_script4_seq4_rec1-n67",
+    "loc1_script4_seq4_rec1-n68",
+    "loc1_script4_seq4_rec1-n69"
+   ],
+   "method_e_goal_id": "E_g3",
+   "annotated_events": [
+    {
+     "id": "snd13",
+     "type": "sound",
+     "label": "Cabinet closing",
+     "object": "Cabinet",
+     "direction": "side (117 deg off forward)"
+    },
+    {
+     "id": "snd14",
+     "type": "sound",
+     "label": "Cabinet opening",
+     "object": "Cabinet",
+     "direction": "front (27 deg off forward)"
+    }
+   ]
+  },
+  {
+   "idx": 4,
+   "text": "Move to the stovetop and season the eggs with pepper",
+   "t0": 200.05,
+   "t1": 203.05,
+   "action_ids": [
+    "loc1_script4_seq4_rec1-n70",
+    "loc1_script4_seq4_rec1-n71"
+   ],
+   "method_e_goal_id": "E_g4"
+  },
+  {
+   "idx": 5,
+   "text": "Retrieve an additional spice from the cabinet",
+   "t0": 208.05,
+   "t1": 215.05,
+   "action_ids": [
+    "loc1_script4_seq4_rec1-n72",
+    "loc1_script4_seq4_rec1-n73",
+    "loc1_script4_seq4_rec1-n74",
+    "loc1_script4_seq4_rec1-n75",
+    "loc1_script4_seq4_rec1-n76"
+   ],
+   "method_e_goal_id": "E_g5",
+   "annotated_events": [
+    {
+     "id": "snd15",
+     "type": "sound",
+     "label": "Cabinet closing",
+     "object": "Cabinet",
+     "direction": "behind (159 deg off forward)"
+    },
+    {
+     "id": "snd16",
+     "type": "sound",
+     "label": "Cabinet opening",
+     "object": "Cabinet",
+     "direction": "front (39 deg off forward)"
+    },
+    {
+     "id": "snd17",
+     "type": "sound",
+     "label": "Cabinet closing",
+     "object": "Cabinet",
+     "direction": "front (21 deg off forward)"
+    },
+    {
+     "id": "snd18",
+     "type": "sound",
+     "label": "cabinet opening",
+     "object": "cabinet",
+     "direction": "front (3 deg off forward)"
+    },
+    {
+     "id": "snd19",
+     "type": "sound",
+     "label": "pulling out spices",
+     "object": "spice rack",
+     "direction": "front (9 deg off forward)"
+    },
+    {
+     "id": "snd20",
+     "type": "sound",
+     "label": "cabinet closing",
+     "object": "cabinet",
+     "direction": "front (12 deg off forward)"
+    },
+    {
+     "id": "sp8",
+     "type": "speech",
+     "text": "put some chili flakes on."
+    }
+   ]
+  }
+ ],
+ "sound_cues": [],
+ "source": {
+  "method": "E_aea+audio_gap+enabling",
+  "model": "gcp/google/gemini-3.1-pro-preview",
+  "merged": "out_aea_gap_en/loc1_script4_seq4_rec1__s2/merged.json"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "task_id": "loc2_script1_seq6_rec1__s1",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The refrigerator door is opened.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd30",
+    "snd31"
+   ],
+   "matched": true,
+   "t0": 116.05,
+   "t1": 117.05,
+   "record": "caption:loc2_script1_seq6_rec1-n34",
+   "record_text": "opens refrigerator",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "Soda cans are taken out of the refrigerator.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd32",
+    "snd33"
+   ],
+   "matched": true,
+   "t0": 121.12,
+   "t1": 121.37,
+   "record": "sound:snd32",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s1e3",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The refrigerator door is shut.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd34"
+   ],
+   "matched": true,
+   "t0": 128.84,
+   "t1": 129.05,
+   "record": "sound:snd34",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "placement",
+   "description": "A soda can is placed on the table.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding",
+    "sound_anchored_spatial_near"
+   ],
+   "source_ids": [
+    "snd35"
+   ],
+   "matched": true,
+   "t0": 141.42,
+   "t1": 141.6,
+   "record": "sound:snd35",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "placement",
+   "description": "Another soda can is placed on the table.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role",
+    "sound_action_binding",
+    "sound_anchored_spatial_near"
+   ],
+   "source_ids": [
+    "snd36"
+   ],
+   "matched": true,
+   "t0": 144.06,
+   "t1": 144.29,
+   "record": "sound:snd36",
+   "via": "sound_via_source"
+  }
+ ],
+ "n_events": 5,
+ "n_matched": 5,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 1
+}

@@ -1,0 +1,126 @@
+{
+ "video_id": "P05-20240423-175745",
+ "method": "E+audio_gap+bridge90",
+ "audio_gaps": {},
+ "bridged": {
+  "P05_R01_S08": [
+   "P05-20240423-175745-1",
+   "P05-20240423-175745-2",
+   "P05-20240423-175745-3",
+   "P05-20240423-175745-4",
+   "P05-20240423-175745-5",
+   "P05-20240423-175745-6",
+   "P05-20240423-175745-7",
+   "P05-20240423-175745-8",
+   "P05-20240423-175745-9",
+   "P05-20240423-175745-10",
+   "P05-20240423-175745-21",
+   "P05-20240423-175745-22",
+   "P05-20240423-175745-23",
+   "P05-20240423-175745-24",
+   "P05-20240423-175745-25",
+   "P05-20240423-175745-26",
+   "P05-20240423-175745-27"
+  ]
+ },
+ "bridge_gaps_sec": 90.0,
+ "only_steps": [
+  "P05_R01_S08"
+ ],
+ "model": "gcp/google/gemini-3.1-pro-preview",
+ "existing_label": "Chickpea and Spinach Curry with Rice (P05_R01)",
+ "recipe": "Chickpea and Spinach Curry with Rice (P05_R01)",
+ "goals": [
+  {
+   "goal_id": "E_g1",
+   "description": "Put on an oven glove and take the hot pan out of the oven",
+   "action_ids": [
+    "P05-20240423-175745-2",
+    "P05-20240423-175745-3",
+    "P05-20240423-175745-4",
+    "P05-20240423-175745-5",
+    "P05-20240423-175745-6",
+    "P05-20240423-175745-7",
+    "P05-20240423-175745-8"
+   ],
+   "segment": "P05_R01_S08",
+   "segment_summary": "Recipe step S08: Take the lid off and stir. If it looks a little dry add a splash of water. Add the Garam Masala. Stir in and put the lid back on. Leave to cook for another 15 minutes.",
+   "segment_overall_goal": "Take the pan out of the oven, stir the curry, and return it to the oven to cook further",
+   "model_goal_id": "e1",
+   "start_s": 6.01,
+   "end_s": 16.96,
+   "n_actions": 7,
+   "time_source": "copied from HD_EPIC_Narrations.pkl by code",
+   "n_interruptions_gt60s": 0,
+   "size_ok_4_20": true
+  },
+  {
+   "goal_id": "E_g2",
+   "description": "Remove the lid, stir and taste the curry",
+   "action_ids": [
+    "P05-20240423-175745-9",
+    "P05-20240423-175745-10",
+    "P05-20240423-175745-11",
+    "P05-20240423-175745-12",
+    "P05-20240423-175745-13",
+    "P05-20240423-175745-14",
+    "P05-20240423-175745-15",
+    "P05-20240423-175745-16",
+    "P05-20240423-175745-17",
+    "P05-20240423-175745-18",
+    "P05-20240423-175745-19",
+    "P05-20240423-175745-20",
+    "P05-20240423-175745-21"
+   ],
+   "segment": "P05_R01_S08",
+   "segment_summary": "Recipe step S08: Take the lid off and stir. If it looks a little dry add a splash of water. Add the Garam Masala. Stir in and put the lid back on. Leave to cook for another 15 minutes.",
+   "segment_overall_goal": "Take the pan out of the oven, stir the curry, and return it to the oven to cook further",
+   "model_goal_id": "e2",
+   "start_s": 18.36,
+   "end_s": 73.7,
+   "n_actions": 13,
+   "time_source": "copied from HD_EPIC_Narrations.pkl by code",
+   "n_interruptions_gt60s": 0,
+   "size_ok_4_20": true
+  },
+  {
+   "goal_id": "E_g3",
+   "description": "Put the lid back on and place the pan into the top oven",
+   "action_ids": [
+    "P05-20240423-175745-22",
+    "P05-20240423-175745-23",
+    "P05-20240423-175745-24",
+    "P05-20240423-175745-25",
+    "P05-20240423-175745-26",
+    "P05-20240423-175745-27"
+   ],
+   "segment": "P05_R01_S08",
+   "segment_summary": "Recipe step S08: Take the lid off and stir. If it looks a little dry add a splash of water. Add the Garam Masala. Stir in and put the lid back on. Leave to cook for another 15 minutes.",
+   "segment_overall_goal": "Take the pan out of the oven, stir the curry, and return it to the oven to cook further",
+   "model_goal_id": "e3",
+   "start_s": 74.05,
+   "end_s": 89.46,
+   "n_actions": 6,
+   "time_source": "copied from HD_EPIC_Narrations.pkl by code",
+   "n_interruptions_gt60s": 0,
+   "size_ok_4_20": true
+  }
+ ],
+ "unassigned_action_ids": [
+  "P05-20240423-175745-1",
+  "P05-20240423-175745-28",
+  "P05-20240423-175745-29",
+  "P05-20240423-175745-30",
+  "P05-20240423-175745-31",
+  "P05-20240423-175745-32"
+ ],
+ "window_validation": [
+  {
+   "segment": "P05_R01_S08",
+   "n": 27,
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "verification_status": "candidate (provisional, not verified)"
+}

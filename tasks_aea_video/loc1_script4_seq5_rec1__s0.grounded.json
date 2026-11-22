@@ -1,0 +1,139 @@
+{
+ "task_id": "loc1_script4_seq5_rec1__s0",
+ "events": [
+  {
+   "event_id": "s1e1",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The drawer is opened.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd0"
+   ],
+   "matched": true,
+   "t0": 4.05,
+   "t1": 5.05,
+   "record": "caption:loc1_script4_seq5_rec1-n0",
+   "record_text": "Opens drawer",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e2",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "A fork is taken out of the drawer.",
+   "skills": [
+    "object_recognition",
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 6.05,
+   "t1": 7.05,
+   "record": "caption:loc1_script4_seq5_rec1-n1",
+   "record_text": "Gets fork",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s1e3",
+   "sub_goal": 1,
+   "type": "action",
+   "description": "The drawer is closed.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding"
+   ],
+   "source_ids": [
+    "snd1"
+   ],
+   "matched": true,
+   "t0": 7.74,
+   "t1": 8.55,
+   "record": "sound:snd1",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s2e1",
+   "sub_goal": 2,
+   "type": "action",
+   "description": "The plate of food is picked up.",
+   "skills": [
+    "object_recognition",
+    "action_recognition"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 10.05,
+   "t1": 11.05,
+   "record": "caption:loc1_script4_seq5_rec1-n2",
+   "record_text": "Picks up plate",
+   "score": 4.0,
+   "via": "caption"
+  },
+  {
+   "event_id": "s2e2",
+   "sub_goal": 2,
+   "type": "placement",
+   "description": "The plate of food is placed on the dining table.",
+   "skills": [
+    "action_recognition",
+    "event_object_role"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 19.05,
+   "t1": 20.05,
+   "record": "caption:loc1_script4_seq5_rec1-n4",
+   "record_text": "Puts plate down",
+   "score": 3.5,
+   "via": "caption"
+  },
+  {
+   "event_id": "s3e1",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "A chair is pulled out from the table.",
+   "skills": [
+    "action_recognition",
+    "sound_action_binding",
+    "sound_movement_binding"
+   ],
+   "source_ids": [
+    "snd2"
+   ],
+   "matched": true,
+   "t0": 25.08,
+   "t1": 28.36,
+   "record": "sound:snd2",
+   "via": "sound_via_source"
+  },
+  {
+   "event_id": "s3e2",
+   "sub_goal": 3,
+   "type": "action",
+   "description": "The person sits down on the chair.",
+   "skills": [
+    "action_recognition"
+   ],
+   "source_ids": [],
+   "matched": true,
+   "t0": 24.05,
+   "t1": 25.05,
+   "record": "caption:loc1_script4_seq5_rec1-n5",
+   "record_text": "Sits down",
+   "score": 1.5,
+   "via": "caption"
+  }
+ ],
+ "n_events": 7,
+ "n_matched": 7,
+ "n_sound_speech": 0,
+ "n_sound_speech_matched": 0,
+ "n_enabling": 2
+}
